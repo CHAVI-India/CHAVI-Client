@@ -3,6 +3,8 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 
 window.addEventListener("load", () => {
+	initJSONSchemaEditor();
+
 	fileInputUpdatePath();
 
 	dateTimeShortcutsOverlay();
@@ -122,6 +124,38 @@ function openPopupInModal() {
 }
 
 /*************************************************************
+ * JSON Schema Editor
+ *************************************************************/
+function initJSONSchemaEditor() {
+	document.querySelectorAll(".jsonschema-container").forEach((container) => {
+		const el = document.getElementById(container.dataset.targetId);
+
+		const instance = new Jedison.Create({
+			container: container,
+			theme: new ThemeUnfold(
+				JSON.parse(document.getElementById("formClasses").textContent),
+			),
+			schema: JSON.parse(
+				document.getElementById(container.dataset.schemaId).textContent,
+			),
+			enablePropertiesToggle: true,
+		});
+
+		const parsedValue = JSON.parse(el.value);
+		if (
+			parsedValue &&
+			(typeof parsedValue !== "object" || Object.keys(parsedValue).length > 0)
+		) {
+			instance.setValue(parsedValue);
+		}
+
+		instance.on("change", () => {
+			el.value = JSON.stringify(instance.getValue());
+		});
+	});
+}
+
+/*************************************************************
  * Switch theme
  *************************************************************/
 function isFilterModalOpen() {
@@ -135,6 +169,8 @@ function isFilterModalOpen() {
 }
 
 function theme(defaultTheme = "auto") {
+	const themeLocked = defaultTheme !== "auto";
+
 	return {
 		sidebarWidth: localStorage.getItem("sidebarWidth") || 288,
 		sidebarOpen() {
@@ -164,7 +200,9 @@ function theme(defaultTheme = "auto") {
 		filterOpen: false,
 		filterModalOpen: false,
 		openAllApplications: false,
-		adminTheme: Alpine.$persist(defaultTheme).as("adminTheme"),
+		adminTheme: themeLocked
+			? defaultTheme
+			: localStorage.getItem("adminTheme") || defaultTheme,
 		init() {
 			this.$watch("filterOpen", (value) => {
 				if (isFilterModalOpen()) {
@@ -173,7 +211,12 @@ function theme(defaultTheme = "auto") {
 			});
 		},
 		switchTheme(theme) {
+			if (themeLocked) {
+				return;
+			}
+
 			this.adminTheme = theme;
+			localStorage.setItem("adminTheme", theme);
 		},
 		themeBindings: {
 			["x-resize.window"]() {
@@ -187,8 +230,7 @@ function theme(defaultTheme = "auto") {
 			["x-bind:class"]() {
 				if (
 					this.adminTheme === "dark" ||
-					(this.adminTheme === "auto" &&
-						window.matchMedia("(prefers-color-scheme: dark)").matches)
+					(this.adminTheme === "auto" && window.parent.matchMedia("(prefers-color-scheme: dark)").matches)
 				) {
 					return "dark";
 				}
@@ -243,13 +285,13 @@ function theme(defaultTheme = "auto") {
 				}
 
 				if ((event.metaKey || event.ctrlKey) && event.key === "e") {
+					if (themeLocked) {
+						return;
+					}
+
 					event.preventDefault();
 
-					if (this.adminTheme === "light") {
-						this.adminTheme = "dark";
-					} else {
-						this.adminTheme = "light";
-					}
+					this.switchTheme(this.adminTheme === "light" ? "dark" : "light");
 				}
 			},
 		},
@@ -357,6 +399,7 @@ function sortRecords(e) {
 	e.from.querySelectorAll(`.form-group.original`).forEach((row, index) => {
 		input = row.querySelector(`input[name$=-${e.from.dataset.orderingField}]`);
 		input.value = index;
+		input.dispatchEvent(new Event("input", { bubbles: true }));
 	});
 
 	e.from
@@ -365,6 +408,7 @@ function sortRecords(e) {
 		)
 		.forEach((input, index) => {
 			input.value = index;
+			input.dispatchEvent(new Event("input", { bubbles: true }));
 		});
 }
 
@@ -438,14 +482,12 @@ function searchCommand() {
 			this.currentIndex = 0;
 		},
 		handleContentLoaded(event) {
-			if (
-				event.target.id !== "command-results" &&
-				event.target.id !== "command-results-list"
-			) {
+
+			if (event.target.id !== "search-input-command") {
 				return;
 			}
 
-			this.hasResponse = event.detail.xhr.response.length > 0;
+			this.hasResponse = event.detail.ctx.text.length > 0;
 
 			const commandResultsList = document.getElementById(
 				"command-results-list",
@@ -501,6 +543,10 @@ function searchCommand() {
 			}
 		},
 		selectItem(addHistory, openInNewTab = false) {
+			if (this.currentIndex === 0) {
+				return;
+			}
+
 			const link = this.items[this.currentIndex - 1].querySelector("a");
 			const data = {
 				title: link.dataset.title,
@@ -606,18 +652,24 @@ const warnWithoutSaving = () => {
 /*************************************************************
  * Filter form
  *************************************************************/
-const filterForm = () => {
-	const filterForm = document.getElementById("filter-form");
+function filterForm() {
+	function removeEmptyFilterFields(formId) {
+		const filterForm = document.getElementById(formId);
 
-	if (!filterForm) {
-		return;
+		if (!filterForm) {
+			return;
+		}
+
+		filterForm.addEventListener("formdata", (event) => {
+			Array.from(event.formData.entries()).forEach(([key, value]) => {
+				if (value === "") event.formData.delete(key);
+			});
+		});
 	}
 
-	filterForm.addEventListener("formdata", (event) => {
-		Array.from(event.formData.entries()).forEach(([key, value]) => {
-			if (value === "") event.formData.delete(key);
-		});
-	});
+	removeEmptyFilterFields("filter-form");
+
+	removeEmptyFilterFields("vertical-filter-form");
 };
 
 /*************************************************************
@@ -630,6 +682,8 @@ function numericRangeFilter() {
 			const inputTo = wrapper.querySelectorAll("input[type=number]")[1];
 			const inputFrom = wrapper.querySelectorAll("input[type=number]")[0];
 			const rangeTo = wrapper.querySelectorAll("input[type=range]")[1];
+			const gradientDirection =
+				getComputedStyle(rangeTo).direction === "rtl" ? "left" : "right";
 
 			function recalculateActiveRange() {
 				const rangeDistance = inputTo.max - inputTo.min;
@@ -637,7 +691,7 @@ function numericRangeFilter() {
 				const toPosition = inputTo.value - inputTo.min;
 
 				rangeTo.style.background = `linear-gradient(
-				to right,
+				to ${gradientDirection},
 				transparent 0%,
 				transparent ${(fromPosition / rangeDistance) * 100}%,
 				var(--color-primary-500) ${(fromPosition / rangeDistance) * 100}%,
@@ -1261,7 +1315,7 @@ function updateStackedCounter(rowsParent) {
 /*************************************************************
  * Reinitialize inlines after pagination AJAX request
  *************************************************************/
-document.addEventListener("htmx:afterSettle", (e) => {
+document.addEventListener("htmx:after:swap", (e) => {
 	e.target.querySelectorAll(".form-row").forEach((formRow) => {
 		formRow.dispatchEvent(
 			new CustomEvent("formset:added", {
