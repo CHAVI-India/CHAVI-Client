@@ -16,6 +16,93 @@
     {% component "search_bar" name="search" placeholder="Enter patient ID to search..." value=search_term %}
     {% endcomponent %}
 
+    <!-- Filters Section -->
+    {% component "filter_bar" clear_url="/patient-search/" %}
+        {% fill "fields" %}
+            <input type="hidden" name="search" value="{{ search_term }}">
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Gender</label>
+                <select name="gender" class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+                    <option value="">All</option>
+                    {% for value, label in gender_choices %}
+                        <option value="{{ value }}" {% if filter_params.gender == value %}selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Project</label>
+                <select name="project" class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+                    <option value="">All</option>
+                    {% for project in projects %}
+                        <option value="{{ project.project_name }}" {% if filter_params.project == project.project_name %}selected{% endif %}>{{ project.project_name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Cancer System</label>
+                <select name="cancer_system" class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+                    <option value="">All</option>
+                    {% for category in cancer_categories %}
+                        <option value="{{ category.code }}" {% if filter_params.cancer_system == category.code %}selected{% endif %}>{{ category.label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Diagnosis (ICD)</label>
+                <input type="text" name="diagnosis" value="{{ filter_params.diagnosis }}" placeholder="Search diagnosis code/label..."
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">CHAVI Consent</label>
+                <select name="consent" class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+                    <option value="">All</option>
+                    <option value="yes" {% if filter_params.consent == 'yes' %}selected{% endif %}>Yes</option>
+                    <option value="no" {% if filter_params.consent == 'no' %}selected{% endif %}>No</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">DOB From</label>
+                <input type="date" name="dob_from" value="{{ filter_params.dob_from }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">DOB To</label>
+                <input type="date" name="dob_to" value="{{ filter_params.dob_to }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Registration From</label>
+                <input type="date" name="reg_from" value="{{ filter_params.reg_from }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Registration To</label>
+                <input type="date" name="reg_to" value="{{ filter_params.reg_to }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Created From</label>
+                <input type="date" name="created_from" value="{{ filter_params.created_from }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Created To</label>
+                <input type="date" name="created_to" value="{{ filter_params.created_to }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Updated From</label>
+                <input type="date" name="updated_from" value="{{ filter_params.updated_from }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+            <div>
+                <label class="block text-xs font-medium text-gray-600 mb-1">Updated To</label>
+                <input type="date" name="updated_to" value="{{ filter_params.updated_to }}"
+                       class="w-full text-sm border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-chavi-primary focus:border-chavi-primary">
+            </div>
+        {% endfill %}
+    {% endcomponent %}
+
     {% if error %}
         {% component "alert" style="danger" %}{{ error }}{% endcomponent %}
     {% endif %}
@@ -48,7 +135,7 @@
                     {% endfill %}
                 {% endcomponent %}
 
-                {% component "pagination" page_obj=patients search_term=search_term %}{% endcomponent %}
+                {% component "pagination" page_obj=patients query_string=filter_query_string %}{% endcomponent %}
             {% else %}
                 {% component "empty_state" icon="fas fa-search" title="No patients found" description="Try adjusting your search criteria or add a new patient." %}
                     {% fill "action" %}

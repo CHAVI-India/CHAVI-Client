@@ -354,24 +354,85 @@ class PatientSearchView(RbacPermissionRequiredMixin, TemplateView):
     template_name = "client_app/patient_search.html"
     permission_required = 'client_app.view_patient'
     patients_per_page = 20
-    
+
+    #: Query-string parameters recognised by the filter bar (used to build
+    #: the pagination query string and to echo values back into the form).
+    FILTER_PARAMS = (
+        'search', 'gender', 'project', 'diagnosis', 'cancer_system', 'consent',
+        'dob_from', 'dob_to', 'reg_from', 'reg_to',
+        'created_from', 'created_to', 'updated_from', 'updated_to',
+    )
+
+    def _apply_filters(self, queryset, params):
+        """Apply the patient search/filter query-string parameters to a Patient queryset."""
+        distinct = False
+        if params.get('search'):
+            queryset = queryset.filter(patient_id__icontains=params['search'])
+        if params.get('gender'):
+            queryset = queryset.filter(gender=params['gender'])
+        if params.get('project'):
+            queryset = queryset.filter(patient_project__project_name__icontains=params['project'])
+            distinct = True
+        if params.get('diagnosis'):
+            queryset = queryset.filter(diagnosis__diagnosis__label__icontains=params['diagnosis'])
+            distinct = True
+        if params.get('cancer_system'):
+            queryset = queryset.filter(diagnosis__cancer_system__code=params['cancer_system'])
+            distinct = True
+        if params.get('consent') == 'yes':
+            queryset = queryset.filter(chavi_consent=True)
+        elif params.get('consent') == 'no':
+            queryset = queryset.filter(chavi_consent=False)
+        for field, from_key, to_key in (
+            ('date_of_birth', 'dob_from', 'dob_to'),
+            ('date_of_registration', 'reg_from', 'reg_to'),
+            ('created_at', 'created_from', 'created_to'),
+            ('updated_at', 'updated_from', 'updated_to'),
+        ):
+            queryset = self._apply_date_range(queryset, field, params, from_key, to_key)
+        if distinct:
+            queryset = queryset.distinct()
+        return queryset
+
+    @staticmethod
+    def _apply_date_range(queryset, field, params, from_key, to_key):
+        """Apply an inclusive from/to date range to *field* (Date or DateTime)."""
+        date_from = (params.get(from_key) or '').strip()
+        date_to = (params.get(to_key) or '').strip()
+        if not (date_from or date_to):
+            return queryset
+        lookups = {}
+        # Truncate DatetimeFields to the date part so end-of-day is included.
+        suffix = '__date' if field in ('created_at', 'updated_at') else ''
+        if date_from:
+            lookups[f'{field}{suffix}__gte'] = date_from
+        if date_to:
+            lookups[f'{field}{suffix}__lte'] = date_to
+        try:
+            return queryset.filter(**lookups)
+        except Exception:
+            # Invalid date value in the query string — ignore that filter.
+            return queryset
+
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['title'] = "Patient Search"
-        
+
         search_term = self.request.GET.get('search', '')
         page = self.request.GET.get('page', 1)
-        
-        # Get the queryset based on search term
+        filter_params = {k: v for k, v in self.request.GET.items() if k in self.FILTER_PARAMS}
+
+        # Get the filtered queryset
+        patient_list = self._apply_filters(Patient.objects.all(), filter_params)
         if search_term:
-            patient_list = Patient.objects.filter(patient_id__icontains=search_term).order_by('patient_id')
+            patient_list = patient_list.order_by('patient_id')
         else:
             # Otherwise show most recent patients
-            patient_list = Patient.objects.all().order_by('-created_at')
-        
+            patient_list = patient_list.order_by('-created_at')
+
         # Set up pagination
         paginator = Paginator(patient_list, self.patients_per_page)
-        
+
         try:
             patients = paginator.page(page)
         except PageNotAnInteger:
@@ -380,11 +441,21 @@ class PatientSearchView(RbacPermissionRequiredMixin, TemplateView):
         except EmptyPage:
             # If page is out of range, deliver last page
             patients = paginator.page(paginator.num_pages)
-            
+
+        # Query string carrying the active filters (without `page`) for pagination links.
+        active_params = self.request.GET.copy()
+        active_params.pop('page', None)
+
         context.update({
             'patients': patients,
             'search_term': search_term,
-            'total_patients': patient_list.count()
+            'total_patients': patient_list.count(),
+            'filter_query_string': active_params.urlencode(),
+            'filter_params': filter_params,
+            'gender_choices': Patient.Gender.choices,
+            'projects': Project.objects.order_by('project_name'),
+            'cancer_categories': LookupMajorCancerCategory.objects.order_by('label'),
+            'has_active_filters': bool(active_params),
         })
         return context
     
