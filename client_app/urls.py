@@ -1,4 +1,4 @@
-from django.urls import path, include
+from django.urls import path, re_path, include
 from . import views
 from . import form_views
 from . import list_views
@@ -9,7 +9,9 @@ urlpatterns = [
     path('', views.HomePageView.as_view(), name='homepage'),
     path('patient-search/', views.PatientSearchView.as_view(), name='patient_search'),
     path('patient/add/', form_views.PatientCreateView.as_view(), name='patient_add'),
-    path('patient/<str:pk>/edit/', form_views.PatientUpdateView.as_view(), name='patient_edit'),
+    # Patient IDs may contain slashes (e.g. MR/25/004771), so use a greedy
+    # capture group instead of <str:pk> (which rejects '/').
+    re_path(r'^patient/(?P<pk>.+)/edit/$', form_views.PatientUpdateView.as_view(), name='patient_edit'),
     path('patient-summary/', views.PatientSummaryView.as_view(), name='patient_summary'),
     path('patient-data-export/', views.PatientDataExportView.as_view(), name='patient_data_export'),
     path('dicom-data-export/', views.DICOMDataExportView.as_view(), name='dicom_data_export'),

@@ -258,7 +258,10 @@ class PatientUpdateView(LoginRequiredMixin, ModelPermissionMixin, UpdateView):
         return super().form_valid(form)
 
     def get_success_url(self):
-        return reverse('client_app:patient_summary') + f'?patient_id={self.object.patient_id}'
+        # Fall back to the home page if the user cannot view the summary.
+        if self.request.user.has_perm('client_app.view_patient'):
+            return reverse('client_app:patient_summary') + f'?patient_id={self.object.patient_id}'
+        return reverse('client_app:homepage')
 
 
 class ComorbidityCreateView(BaseFormView):
