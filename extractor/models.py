@@ -377,6 +377,61 @@ class TextDeidentificationPipelineConfig(models.Model):
         return self.display_name
 
 
+class PdfConversionMethod(models.Model):
+    '''
+    A selectable PDF -> Markdown conversion method.
+
+    The catalog lives in the DB (not settings) so the default method is
+    chosen from the UI and persists for future workflows. `code` is the
+    technical key that binds a row to its implementation in
+    extractor.services.pdf_converters (the registry); `config` carries
+    engine-specific parameters (e.g. {'tier': 'basic'} for MinerU).
+    Adding a new engine = new registry function + new row (optionally
+    seeded by a data migration) — no changes to callers.
+    '''
+    code = models.CharField(max_length=50, unique=True,
+        help_text="Technical id matching the converter registry, e.g. "
+                  "'markitdown' or 'mineru_basic'. Do not change once in "
+                  "use — processed-file rows reference it.")
+    name = models.CharField(max_length=100, help_text="Display label shown in the UI, e.g. 'MinerU (Basic)'.")
+    description = models.TextField(blank=True,
+        help_text="Short note shown in the method picker about what this "
+                  "engine is good at and any setup it needs.")
+    is_default = models.BooleanField(default=False,
+        help_text="Method new PDF uploads are converted with. Only one "
+                  "method may be the default.")
+    is_enabled = models.BooleanField(default=True,
+        help_text="Disabled methods are hidden from pickers; existing "
+                  "processed files keep their method label.")
+    config = models.JSONField(default=dict, blank=True,
+        help_text="Engine-specific parameters, e.g. {'tier': 'basic'} for "
+                  "MinerU. Unknown keys are ignored by other engines.")
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ['is_default', 'code']
+
+    def clean(self):
+        super().clean()
+        if self.is_default and PdfConversionMethod.objects.exclude(
+                pk=self.pk).filter(is_default=True).exists():
+            raise ValidationError({'is_default':
+                'Another conversion method is already the default. '
+                'Unset its "default" flag first.'})
+
+    @property
+    def engine_code(self):
+        """Registry key, derived from code: 'mineru_basic' -> 'mineru'.
+        The first hyphen-free token family selects the implementation;
+        the suffix (tier/variant) is engine configuration, not a new
+        implementation."""
+        return self.code.split('_')[0]
+
+    def __str__(self):
+        return f"{self.name} (default)" if self.is_default else self.name
+
+
 def file_upload_path(instance, filename):
     '''
     Store uploads under an opaque generated name so the original filename
@@ -404,6 +459,10 @@ class FileUpload(models.Model):
     csv_deid_review_required = models.BooleanField(default=False, help_text="Require manual deidentification review before extracting CSV rows (optional; default off).")
     csv_auto_extract = models.BooleanField(default=False, help_text="Automatically run the two-stage LLM extraction (mining -> extraction) for each row without the manual approval clicks; the extracted-data review remains manual.")
     csv_unmatched_rows = models.JSONField(default=list, blank=True, help_text="CSV rows whose patient id had no exact match: [{'row': 3, 'value': 'P-999'}].")
+    conversion_method = models.ForeignKey('PdfConversionMethod', null=True, blank=True,
+        on_delete=models.SET_NULL, related_name='file_uploads',
+        help_text="PDF -> Markdown conversion method chosen for this upload "
+                  "(PDF uploads only). Empty = use the site default.")
     processing_status = models.CharField(max_length=100, choices=ProcessingStatusChoices.choices, default=ProcessingStatusChoices.PENDING)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -467,6 +526,11 @@ class ProcessedText(models.Model):
     version = models.IntegerField(default=1, help_text="Processing version; increments on reprocessing.")
     is_source_alias = models.BooleanField(default=False, help_text="True when this row points at the original upload rather than a derived file.")
     ocr_applied = models.BooleanField(default=False, help_text="True when this version's text was produced by OCR rather than direct text extraction.")
+    conversion_method = models.ForeignKey('PdfConversionMethod', null=True, blank=True,
+        on_delete=models.SET_NULL, related_name='processed_texts',
+        help_text="The conversion method that produced this version "
+                  "(PDF versions only); mirrors the deid_pipeline snapshot "
+                  "pattern so downstream workflows know the provenance.")
     deidentified = models.BooleanField(default=False, help_text="True when this version's content was produced by the deidentification pipeline.")
     deidentified_source = models.ForeignKey('self', null=True, blank=True, on_delete=models.SET_NULL, related_name='deid_derivatives', help_text="The ProcessedText version this deidentified version was derived from.")
     deid_engine = models.CharField(max_length=20, blank=True, help_text="'full' (all recognizers incl. HF model), 'degraded' (spaCy+rules only) or 'llm' (rule-based recognizers + local LLM NER).")

@@ -6,8 +6,8 @@ from pathlib import Path
 from typing import Dict, Any
 from logging import getLogger
 from django.conf import settings
-from markitdown import MarkItDown
 from extractor.models import FileUpload, ProcessedText, FileTypeChoices, ProcessingStatusChoices
+from extractor.services import pdf_converters
 
 log = getLogger(__name__)
 
@@ -48,7 +48,8 @@ def _get_easyocr_reader():
 class FileProcessorService:
     """
     Service to process uploaded files and convert them to usable formats.
-    - PDF -> Markdown (using markitdown)
+    - PDF -> Markdown (conversion method selected per upload from the DB
+      catalog; see extractor.services.pdf_converters)
     - CSV -> No processing (direct use)
     - Excel -> Multiple CSV files (one per sheet)
     """
@@ -71,9 +72,13 @@ class FileProcessorService:
         return output_dir
 
     @classmethod
-    def process_file(cls, file_upload: FileUpload, user=None) -> Dict[str, Any]:
+    def process_file(cls, file_upload: FileUpload, user=None, method=None) -> Dict[str, Any]:
         """
         Process an uploaded file based on its type.
+
+        `method` (PdfConversionMethod) selects the PDF -> Markdown engine;
+        ignored for CSV/Excel. None = use the upload's saved choice or the
+        DB default method.
 
         Returns:
             dict with keys: success, message, processed_files, errors, warnings
@@ -91,7 +96,7 @@ class FileProcessorService:
             file_upload.save()
 
             if file_upload.file_type == FileTypeChoices.PDF:
-                result = cls._process_pdf(file_upload, user)
+                result = cls._process_pdf(file_upload, user, method=method)
             elif file_upload.file_type == FileTypeChoices.CSV:
                 result = cls._process_csv(file_upload, user)
             elif file_upload.file_type == FileTypeChoices.EXCEL:
@@ -120,9 +125,10 @@ class FileProcessorService:
         return result
 
     @classmethod
-    def _process_pdf(cls, file_upload: FileUpload, user=None) -> Dict[str, Any]:
+    def _process_pdf(cls, file_upload: FileUpload, user=None, method=None) -> Dict[str, Any]:
         """
-        Convert PDF to Markdown using markitdown.
+        Convert PDF to Markdown using the selected conversion method
+        (PdfConversionMethod from the DB; default method when none given).
         """
         result = {
             'success': False,
@@ -136,14 +142,33 @@ class FileProcessorService:
             pdf_path = file_upload.file.path
             version = cls._next_version(file_upload)
 
+            # Resolve which engine produces this version: explicit > upload's
+            # saved choice > DB default. Persist the choice on the upload so
+            # reprocessing without an explicit choice keeps the engine.
+            chosen = pdf_converters.resolve_method(explicit=method, file_upload=file_upload)
+            if method is not None and method.pk != file_upload.conversion_method_id:
+                file_upload.conversion_method = method
+                file_upload.save(update_fields=['conversion_method', 'updated_at'])
+            elif chosen is not None and file_upload.conversion_method_id is None:
+                file_upload.conversion_method = chosen
+                file_upload.save(update_fields=['conversion_method', 'updated_at'])
+
             output_dir = cls._versioned_output_dir('pdf', file_upload, version)
             output_filename = f"{file_upload.id}.md"
             output_path = output_dir / output_filename
 
-            # Convert PDF to Markdown
-            md = MarkItDown()
-            markdown_result = md.convert(pdf_path)
-            text_content = markdown_result.text_content or ''
+            # Convert PDF to Markdown via the selected engine. Migrations
+            # 0040/0041 guarantee method rows exist, but a manually purged
+            # DB should still degrade to the built-in engine, not fail.
+            try:
+                if chosen is None:
+                    text_content = pdf_converters.convert_with_markitdown(pdf_path, None)
+                else:
+                    text_content = pdf_converters.convert_pdf(pdf_path, chosen)
+            except pdf_converters.PdfConversionError as e:
+                result['errors'].append(str(e))
+                log.error(f"PDF conversion failed for upload {file_upload.id}: {e}")
+                return result
 
             # Page coverage: image-only pages produce no text
             page_count = 0
@@ -171,10 +196,13 @@ class FileProcessorService:
                 content_length=len(text_content.strip()),
                 processing_warning=warning,
                 version=version,
+                conversion_method=chosen,
             )
 
             result['success'] = True
-            result['message'] = f"PDF converted to Markdown ({page_count} page(s), {len(text_content.strip())} chars)"
+            engine = chosen.name if chosen else 'markitdown'
+            result['message'] = (f"PDF converted to Markdown with {engine} "
+                                 f"({page_count} page(s), {len(text_content.strip())} chars)")
             if warning:
                 result['warnings'].append(
                     "PDF produced little or no text; it may be scanned/image-only and require OCR."

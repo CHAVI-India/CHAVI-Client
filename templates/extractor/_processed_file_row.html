@@ -27,6 +27,9 @@
                 <i class="fas fa-folder mr-1"></i>
                 <span class="truncate">{{ processed.processed_file_path }}</span>
                 <span class="ml-2 text-gray-500">v{{ processed.version }}</span>
+                {% if processed.conversion_method %}
+                    <span class="text-gray-500 ml-1" title="PDF conversion method">{{ processed.conversion_method.name }}</span>
+                {% endif %}
                 {% if processed.ocr_applied %}
                     {% component "badge" style="accent" extra_class="ml-2" %}OCR{% endcomponent %}
                 {% endif %}

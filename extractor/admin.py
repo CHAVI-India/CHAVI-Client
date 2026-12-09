@@ -22,6 +22,7 @@ from .models import (
     ExtractionReviewBatch,
     EmbeddingConfiguration,
     LookupEmbedding,
+    PdfConversionMethod,
 )
 from allauth.account.decorators import secure_admin_login
 
@@ -113,9 +114,17 @@ class ClientConfigurationAdmin(ModelAdmin):
     )
 
 
+@admin.register(PdfConversionMethod)
+class PdfConversionMethodAdmin(ModelAdmin):
+    list_display = ['name', 'code', 'is_default', 'is_enabled', 'updated_at']
+    list_filter = ['is_default', 'is_enabled']
+    search_fields = ['name', 'code']
+    readonly_fields = ['code', 'created_at', 'updated_at']
+
+
 @admin.register(FileUpload)
 class FileUploadAdmin(ModelAdmin):
-    list_display = ['file', 'file_type', 'patient_id', 'processing_status', 'created_at']
+    list_display = ['file', 'file_type', 'patient_id', 'processing_status', 'conversion_method', 'created_at']
     list_filter = [
         ('processing_status', ChoicesDropdownFilter),
         ('file_type', ChoicesDropdownFilter),
@@ -126,7 +135,7 @@ class FileUploadAdmin(ModelAdmin):
     readonly_fields = ['file_type', 'created_at', 'updated_at']
     fieldsets = (
         ('File', {
-            'fields': ['file', 'file_type', 'patient_id']
+            'fields': ['file', 'file_type', 'patient_id', 'conversion_method']
         }),
         ('Status', {
             'fields': ['processing_status']

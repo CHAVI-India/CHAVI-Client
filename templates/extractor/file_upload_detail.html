@@ -12,8 +12,19 @@
             {% if perms.extractor.change_fileupload %}
             {% if file_upload.processing_status == 'pending' or file_upload.processing_status == 'failed' %}
             {% if file_upload.file_type != 'csv' %}
-            <form method="post" action="{% url 'extractor:file_upload_process' file_upload.id %}" class="inline">
+            <form method="post" action="{% url 'extractor:file_upload_process' file_upload.id %}" class="inline-flex items-center gap-2">
                 {% csrf_token %}
+                {% if file_upload.file_type == 'pdf' and conversion_methods %}
+                <select name="conversion_method"
+                        class="px-2 py-1.5 border border-gray-300 rounded-lg text-sm bg-white"
+                        title="PDF conversion method">
+                    {% for m in conversion_methods %}
+                    <option value="{{ m.id }}" {% if m.pk == file_upload.conversion_method_id or m.is_default and not file_upload.conversion_method_id %}selected{% endif %}>
+                        {{ m.name }}{% if m.is_default %} (default){% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+                {% endif %}
                 {% component "button" style="primary" type="submit" icon="fas fa-cogs" %}Process File{% endcomponent %}
             </form>
             {% endif %}

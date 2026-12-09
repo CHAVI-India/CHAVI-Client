@@ -35,7 +35,7 @@ from extractor.services.review import (
 )
 from extractor.forms import ReviewApprovalForm
 from extractor.tasks import advance_extraction_job
-from extractor.models import FileUpload, ProcessedText, TextDeidentificationPipelineConfig
+from extractor.models import FileUpload, ProcessedText, TextDeidentificationPipelineConfig, PdfConversionMethod
 
 log = getLogger(__name__)
 
@@ -976,6 +976,7 @@ def file_upload_list(request):
     
     context = {
         'files': files,
+        'conversion_methods': list(PdfConversionMethod.objects.all()),
     }
     
     return render(request, 'extractor/file_upload_list.html', context)
@@ -1037,6 +1038,15 @@ def file_upload_create(request):
                 file_type=file_type,
             )
 
+            # Optional PDF conversion method choice (applied when the file
+            # is processed; stored on the upload so reprocessing keeps it).
+            if file_type == FileTypeChoices.PDF:
+                selection = _selected_conversion_method(request)
+                if selection == 'invalid':
+                    messages.warning(request, "Unknown conversion method selected; the default will be used.")
+                else:
+                    file_upload.conversion_method = selection
+
             if patient_id:
                 from client_app.models import Patient
                 try:
@@ -1068,6 +1078,7 @@ def file_upload_create(request):
     
     context = {
         'patients': patients,
+        'conversion_methods': list(PdfConversionMethod.objects.filter(is_enabled=True)),
     }
     
     return render(request, 'extractor/file_upload_create.html', context)
@@ -1092,6 +1103,7 @@ def file_upload_detail(request, file_id):
         'dependent_jobs_count': dependent_jobs.count(),
         'dependent_results_count': dependent_results.count(),
         'deid_enabled': getattr(settings, 'EXTRACTOR_DEID_ENABLED', True),
+        'conversion_methods': list(PdfConversionMethod.objects.filter(is_enabled=True)),
     }
     if file_upload.file_type == 'csv':
         from client_app.models import Patient
@@ -1143,6 +1155,59 @@ def file_upload_detail(request, file_id):
     return render(request, 'extractor/file_upload_detail.html', context)
 
 
+def _selected_conversion_method(request, param='conversion_method'):
+    """Read a PdfConversionMethod choice from POST. Returns the (enabled)
+    method, None when no value was submitted, or the string 'invalid' when
+    the value names a missing/disabled method."""
+    raw = (request.POST.get(param) or '').strip()
+    if not raw:
+        return None
+    method = (PdfConversionMethod.objects
+              .filter(is_enabled=True, pk=raw).first())
+    return method or 'invalid'
+
+
+@login_required
+@permission_required('extractor.change_fileupload', raise_exception=True)
+@require_http_methods(["POST"])
+def pdf_conversion_method_set_default(request, method_id):
+    """Make a conversion method the site default (persisted in the DB, like
+    the deid-pipeline default)."""
+    method = get_object_or_404(PdfConversionMethod, id=method_id)
+    if not method.is_enabled:
+        messages.error(request, f"'{method.name}' is disabled; enable it before making it the default.")
+    else:
+        with transaction.atomic():
+            PdfConversionMethod.objects.exclude(pk=method.pk).filter(is_default=True).update(is_default=False)
+            method.is_default = True
+            method.save(update_fields=['is_default', 'updated_at'])
+        messages.success(request, f"'{method.name}' is now the default PDF conversion method.")
+    return redirect('extractor:file_upload_list')
+
+
+@login_required
+@permission_required('extractor.change_pdfconversionmethod', raise_exception=True)
+@require_http_methods(["POST"])
+def pdf_conversion_method_toggle(request, method_id):
+    """Enable/disable a conversion method (disabled methods leave the pickers;
+    already-processed files keep their label)."""
+    method = get_object_or_404(PdfConversionMethod, id=method_id)
+    method.is_enabled = not method.is_enabled
+    if not method.is_enabled and method.is_default:
+        # A disabled default would break new uploads; hand the default to the
+        # first remaining enabled method (oldest code first).
+        next_default = (PdfConversionMethod.objects
+                        .filter(is_enabled=True)
+                        .exclude(pk=method.pk).order_by('code').first())
+        if next_default:
+            next_default.is_default = True
+            next_default.save(update_fields=['is_default', 'updated_at'])
+            method.is_default = False
+    method.save(update_fields=['is_enabled', 'is_default', 'updated_at'])
+    messages.success(request, f"'{method.name}' {'enabled' if method.is_enabled else 'disabled'}.")
+    return redirect('extractor:file_upload_list')
+
+
 @login_required
 @permission_required('extractor.change_fileupload', raise_exception=True)
 @require_http_methods(["POST"])
@@ -1159,7 +1224,18 @@ def file_upload_process(request, file_id):
         if file_upload.file_type == FileTypeChoices.CSV:
             return _process_csv_rows(file_upload, request)
 
-        result = FileProcessorService.process_file(file_upload, user=request.user)
+        # PDF uploads can pick the conversion method on this form (or have it
+        # from the upload page); non-PDF types ignore the field.
+        conversion_method = None
+        if file_upload.file_type == FileTypeChoices.PDF:
+            selection = _selected_conversion_method(request)
+            if selection == 'invalid':
+                messages.error(request, "The chosen conversion method no longer exists or is disabled; using the default.")
+            else:
+                conversion_method = selection
+
+        result = FileProcessorService.process_file(file_upload, user=request.user,
+                                                   method=conversion_method)
 
         if result['success']:
             messages.success(request, result['message'])

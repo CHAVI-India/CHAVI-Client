@@ -83,6 +83,17 @@ for filename, url, md5 in URLS:
 print("easyocr models seeded into", store)
 PY
  
+# Pre-download the MinerU "basic" tier models (ONNX, ~0.8 GB) so PDF
+# conversion with MinerU works offline at runtime. Same rationale as the
+# EasyOCR store above: the download happens once per build layer and the
+# runtime image only receives finished files. The runtime sets MINERU_HOME
+# to this directory so the parser finds the weights instead of downloading
+# them. To slim the image, delete this block and the matching COPY/ENV in
+# the production stage — the MinerU option then needs one-time model
+# download on the server (e.g. `mineru-kit models download --tier basic`).
+ENV MINERU_HOME=/opt/mineru-home
+RUN mineru-kit models download --tier basic
+ 
 # Stage 2: Production stage
 FROM python:3.13-slim-bookworm
  
@@ -109,6 +120,15 @@ COPY --from=builder /install /usr/local
 # chavi_client/settings.py), so the pixel-scrubbing OCR never attempts a
 # runtime download; override the env var to seed models elsewhere.
 COPY --from=builder --chown=appuser:appuser /opt/easyocr-model /opt/easyocr-model
+ 
+# MinerU model store seeded in the builder stage; MINERU_HOME points here so
+# the "basic" tier PDF conversion never attempts a runtime model download.
+COPY --from=builder --chown=appuser:appuser /opt/mineru-home /opt/mineru-home
+ENV MINERU_HOME=/opt/mineru-home
+# MinerU's small-model backend: 'onnx' (default) runs the basic tier on CPU,
+# which works in every container. Set to 'torch' on GPU-reserved workers to
+# use CUDA (the torch build in requirements.txt must match the GPU arch).
+ENV MINERU_MODEL_SMALL_BACKEND=onnx
  
 # Set the working directory
 WORKDIR /app

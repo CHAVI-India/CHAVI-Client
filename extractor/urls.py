@@ -36,6 +36,8 @@ urlpatterns = [
     
     path('files/', views.file_upload_list, name='file_upload_list'),
     path('files/upload/', views.file_upload_create, name='file_upload_create'),
+    path('files/conversion-methods/<int:method_id>/set-default/', views.pdf_conversion_method_set_default, name='pdf_conversion_method_set_default'),
+    path('files/conversion-methods/<int:method_id>/toggle/', views.pdf_conversion_method_toggle, name='pdf_conversion_method_toggle'),
     path('files/<int:file_id>/', views.file_upload_detail, name='file_upload_detail'),
     path('files/<int:file_id>/process/', views.file_upload_process, name='file_upload_process'),
     path('files/<int:file_id>/delete/', views.file_upload_delete, name='file_upload_delete'),

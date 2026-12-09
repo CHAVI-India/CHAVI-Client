@@ -83,6 +83,50 @@
         {% endcomponent %}
     {% endfill %}{% endcomponent %}
     {% endif %}
+
+    {% if conversion_methods %}
+    {% component "card" title="PDF Conversion Methods" extra_class="mt-8" %}
+        {% fill "body" %}
+        <p class="text-sm text-gray-600 mb-3">
+            PDF uploads are converted to Markdown with the method chosen on the upload or
+            processing form. The default below is used when no method is picked.
+        </p>
+        <div class="space-y-2">
+            {% for m in conversion_methods %}
+            <div class="flex items-center justify-between border border-gray-200 rounded-lg p-3">
+                <div class="min-w-0">
+                    <div class="text-sm font-medium text-gray-900">
+                        {{ m.name }}
+                        {% if m.is_default %}{% component "badge" style="success" %}default{% endcomponent %}{% endif %}
+                        {% if not m.is_enabled %}{% component "badge" style="gray" %}disabled{% endcomponent %}{% endif %}
+                    </div>
+                    {% if m.description %}
+                    <div class="text-xs text-gray-500 mt-1">{{ m.description }}</div>
+                    {% endif %}
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    {% if perms.extractor.change_fileupload %}
+                    {% if not m.is_default %}
+                    <form method="post" action="{% url 'extractor:pdf_conversion_method_set_default' m.id %}"
+                          onsubmit="return confirm('Make \"{{ m.name|escapejs }}\" the default PDF conversion method?')">
+                        {% csrf_token %}
+                        {% component "button" style="accent" type="submit" size="sm" icon="fas fa-star" %}Set default{% endcomponent %}
+                    </form>
+                    {% endif %}
+                    {% endif %}
+                    {% if perms.extractor.change_pdfconversionmethod %}
+                    <form method="post" action="{% url 'extractor:pdf_conversion_method_toggle' m.id %}">
+                        {% csrf_token %}
+                        {% component "button" style="{% if m.is_enabled %}outline{% else %}primary{% endif %}" type="submit" size="sm" icon="fas fa-{% if m.is_enabled %}ban{% else %}check{% endif %}" %}{% if m.is_enabled %}Disable{% else %}Enable{% endif %}{% endcomponent %}
+                    </form>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endfill %}
+    {% endcomponent %}
+    {% endif %}
 </div>
 
 <!-- Hidden form for delete -->

@@ -11,7 +11,7 @@
         {% fill "title" %}Supported formats:{% endfill %}
         {% fill "default" %}
         <ul class="list-disc list-inside mt-1">
-            <li><strong>PDF</strong> - Will be converted to Markdown using markitdown</li>
+            <li><strong>PDF</strong> - Will be converted to Markdown with the conversion method you choose below (MarkItDown or MinerU)</li>
             <li><strong>CSV</strong> - Used directly without conversion</li>
             <li><strong>Excel (.xlsx)</strong> - Each sheet will be converted to a separate CSV file</li>
         </ul>
@@ -38,6 +38,20 @@
                     {% endfor %}
                 </select>
             {% endcomponent %}
+
+            {% if conversion_methods %}
+            {% component "form_field" label="PDF Conversion Method" field_id="conversion_method" help_text="How PDF files are converted to Markdown. Applies to PDF uploads only; you can change it on the file's detail page before processing."
+                 %}
+                <select id="conversion_method" name="conversion_method"
+                        class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-chavi-primary focus:border-chavi-primary rounded-md">
+                    {% for m in conversion_methods %}
+                    <option value="{{ m.id }}" {% if m.is_default %}selected{% endif %}>
+                        {{ m.name }}{% if m.is_default %} (default){% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+            {% endcomponent %}
+            {% endif %}
 
             <div class="flex justify-between items-center pt-6 border-t border-gray-200">
                 {% component "back_link" href=list_url %}Back to Files{% endcomponent %}
