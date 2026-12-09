@@ -1,20 +1,32 @@
+# syntax=docker/dockerfile:1
+
 # Stage 1: Base build stage
-FROM python:3.13-slim-bookworm AS builder
- 
-# Create the app directory
-RUN mkdir /app
- 
-# Set the working directory
+FROM python:3.14-slim-bookworm AS builder
+
+# uv binary (pin a version for reproducible builds; bump as needed)
+COPY --from=ghcr.io/astral-sh/uv:0.9 /uv /uvx /usr/local/bin/
+
 WORKDIR /app
 
-# Set environment variables to optimize Python
-ENV PYTHONDONTWRITEBYTECODE=1
-ENV PYTHONUNBUFFERED=1 
+# Set environment variables to optimize Python / uv
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    UV_COMPILE_BYTECODE=1 \
+    UV_LINK_MODE=copy \
+    VIRTUAL_ENV=/opt/venv \
+    PATH="/opt/venv/bin:$PATH"
 
-# Install dependencies first for caching benefit
-COPY requirements.txt /app/ 
-RUN pip install --upgrade pip && \
-    pip install --no-cache-dir --prefix=/install -r requirements.txt
+# Create the virtualenv that will be copied into the production stage.
+# Both stages use the same base image (python:3.14-slim-bookworm), so the
+# interpreter path the venv points at (/usr/local/bin/python3.14) is identical.
+RUN uv venv /opt/venv
+
+# Install dependencies first for caching benefit.
+# The cache mount keeps downloaded wheels (torch, CUDA libs, etc.) between
+# builds, even when requirements.txt changes.
+COPY requirements.txt /app/
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv pip install -r requirements.txt
 
 # Pre-download the EasyOCR detection + recognition weights into a dedicated,
 # on-prem model store so the deid pipeline can use them offline at runtime
@@ -82,7 +94,7 @@ for filename, url, md5 in URLS:
     print(f"seeded {filename} ({os.path.getsize(dest)} bytes)")
 print("easyocr models seeded into", store)
 PY
- 
+
 # Pre-download the MinerU "basic" tier models (ONNX, ~0.8 GB) so PDF
 # conversion with MinerU works offline at runtime. Same rationale as the
 # EasyOCR store above: the download happens once per build layer and the
@@ -93,13 +105,13 @@ PY
 # download on the server (e.g. `mineru-kit models download --tier basic`).
 ENV MINERU_HOME=/opt/mineru-home
 RUN mineru-kit models download --tier basic
- 
+
 # Stage 2: Production stage
-FROM python:3.13-slim-bookworm
- 
+FROM python:3.14-slim-bookworm
+
 RUN useradd -m -r appuser && \
-   mkdir /app && \
-   chown -R appuser /app
+    mkdir /app && \
+    chown -R appuser /app
 
 # Install system packages required by pytesseract / Presidio / pydicom
 # tesseract-ocr: OCR engine; poppler-utils: pdftoppm (pdf2image PDF→image rendering)
@@ -112,15 +124,18 @@ RUN apt-get update && \
     && \
     rm -rf /var/lib/apt/lists/*
 
-# Copy the Python dependencies from the builder stage
-COPY --from=builder /install /usr/local
+# Copy the virtualenv (all Python dependencies) from the builder stage.
+# Same path as in the builder, so shebangs and the interpreter symlink stay valid.
+COPY --from=builder /opt/venv /opt/venv
+ENV VIRTUAL_ENV=/opt/venv \
+    PATH="/opt/venv/bin:$PATH"
 
 # Copy the pre-downloaded EasyOCR model store seeded in the builder stage.
 # settings.DEID_EASYOCR_MODEL_STORE defaults to this path (see
 # chavi_client/settings.py), so the pixel-scrubbing OCR never attempts a
 # runtime download; override the env var to seed models elsewhere.
 COPY --from=builder --chown=appuser:appuser /opt/easyocr-model /opt/easyocr-model
- 
+
 # MinerU model store seeded in the builder stage; MINERU_HOME points here so
 # the "basic" tier PDF conversion never attempts a runtime model download.
 COPY --from=builder --chown=appuser:appuser /opt/mineru-home /opt/mineru-home
@@ -129,18 +144,18 @@ ENV MINERU_HOME=/opt/mineru-home
 # which works in every container. Set to 'torch' on GPU-reserved workers to
 # use CUDA (the torch build in requirements.txt must match the GPU arch).
 ENV MINERU_MODEL_SMALL_BACKEND=onnx
- 
+
 # Set the working directory
 WORKDIR /app
- 
+
 # Copy application code and config files
 COPY --chown=appuser:appuser . .
 COPY --chown=appuser:appuser gunicorn.conf.py /app/gunicorn.conf.py
- 
+
 # Set environment variables to optimize Python
-ENV PYTHONDONTWRITEBYTECODE=1
-ENV PYTHONUNBUFFERED=1 
- 
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
 # Make entry file and scripts executable (before switching user)
 RUN chmod +x /app/entrypoint.docker.sh && \
     chmod +x /app/scripts/diagnose-migrations.sh && \
@@ -151,6 +166,6 @@ USER appuser
 
 # Expose the application port
 EXPOSE 8000
- 
+
 # Start the application using the entrypoint script
 CMD ["/app/entrypoint.docker.sh"]
