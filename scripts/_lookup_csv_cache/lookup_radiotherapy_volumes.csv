@@ -1,0 +1,295 @@
+code,label
+RTVOL001,2nd Toe
+RTVOL002,3rd Toe
+RTVOL003,4th Toe
+RTVOL004,5th Toe
+RTVOL005,Abdominal Wall
+RTVOL006,Adrenal Gland
+RTVOL007,Anal Canal
+RTVOL008,Ankle
+RTVOL009,Anterior Compartment Group (VI)
+RTVOL010,Anterior Diaphragmatic Lymph Nodes
+RTVOL011,Anterior Jugular Nodes (VIA)
+RTVOL012,Anterior Mediastinum
+RTVOL013,Arm
+RTVOL014,Ascending Colon
+RTVOL015,Axilla Level I Lymph Nodes
+RTVOL016,Axilla Level II Lymph Nodes
+RTVOL017,Axilla Level III Lymph Nodes
+RTVOL018,Axillary Lymph Nodes
+RTVOL019,Base of Tongue
+RTVOL020,Bile Ducts
+RTVOL021,Brain
+RTVOL022,Brainstem
+RTVOL023,Breast
+RTVOL024,Buccal Mucosa
+RTVOL025,Bucco-facial Lymph Nodes (IX)
+RTVOL026,Buttocks
+RTVOL027,C1 Vertebra
+RTVOL028,C2 Vertebra
+RTVOL029,C3 Vertebra
+RTVOL030,C4 Vertebra
+RTVOL031,C5 Vertebra
+RTVOL032,C6 Vertebra
+RTVOL033,C7 Vertebra
+RTVOL034,Caecum
+RTVOL035,Cardio-esophgaeal Lymph Nodes
+RTVOL036,Cardiophrenic Lymph Nodes
+RTVOL037,Cauda equina
+RTVOL038,Caval Lymph Nodes
+RTVOL039,Cerebellum
+RTVOL040,Cervical Lymph Nodes
+RTVOL041,Cervical Spinal Cord
+RTVOL042,Cervical Vertebrae
+RTVOL043,Cervix
+RTVOL044,Cheek
+RTVOL045,Chest Wall
+RTVOL046,Coccyx
+RTVOL047,Coeliac Lymph Nodes
+RTVOL048,Common Hepatic Lymph Nodes
+RTVOL049,Descending Colon
+RTVOL050,Doral (Thoracic) Vertebrae
+RTVOL051,Ear
+RTVOL052,Elbow
+RTVOL053,Esophagus
+RTVOL054,Ethomoid Sinus
+RTVOL055,External Iliac Lymph Nodes
+RTVOL056,Eye
+RTVOL057,Face
+RTVOL058,Fallopian Tube
+RTVOL059,Femur
+RTVOL060,Fibula
+RTVOL061,Fingers
+RTVOL062,Floor of Mouth
+RTVOL063,Foot
+RTVOL064,Forearm
+RTVOL065,Frontal Lobe
+RTVOL066,Frontal Sinus
+RTVOL067,Gall Bladder
+RTVOL068,Gastro-esophageal Lymph Nodes
+RTVOL069,Gastroduodenal Lymph Nodes
+RTVOL070,Gastroepiploic Lymph Nodes
+RTVOL071,Glottic Larynx
+RTVOL072,Great Toe
+RTVOL073,Greater Omental Lymph Nodes
+RTVOL074,Hand
+RTVOL075,Hard Palate
+RTVOL076,Heart
+RTVOL077,Hepatoduodenal Ligament Lymph Nodes
+RTVOL078,Hilar Lymph Nodes (10)
+RTVOL079,Hip
+RTVOL080,Hip Bone
+RTVOL081,Humerus
+RTVOL082,Hypopharynx
+RTVOL083,Ileocolic Lymph Nodes
+RTVOL084,Index Finger
+RTVOL085,Inferior Diaphragmatic Lymph Nodes
+RTVOL086,Inferior Mesentric Lymph Nodes
+RTVOL087,Infraglottic Larynx
+RTVOL088,Infratentorial Brain
+RTVOL089,Inguinal Lymph Nodes
+RTVOL090,Innominate Bone
+RTVOL091,Internal Iliac Lymph Nodes
+RTVOL092,Internal Mammary Lymph Nodes
+RTVOL093,Interpectoral Lymph Nodes 
+RTVOL094,Ischium
+RTVOL095,Kidney
+RTVOL096,Knee
+RTVOL097,L1 Vertebra
+RTVOL098,L2 Vertebra
+RTVOL099,L3 Vertebra
+RTVOL100,L4 Vertebra
+RTVOL101,L5 Vertebra
+RTVOL102,Lateral Supraclavicular Nodes (VC)
+RTVOL103,Left Colic Lymph Nodes
+RTVOL104,Left Gastric Lymph Nodes
+RTVOL105,Leg
+RTVOL106,Lesser Omental Lymph Nodes
+RTVOL107,Level IV Lymph Nodes / Supraclavicular Nodes (Breast)
+RTVOL108,Lip
+RTVOL109,Little Finger
+RTVOL110,Liver
+RTVOL111,Lower Abdomen
+RTVOL112,Lower Hemibody
+RTVOL113,Lower Jugular Nodes (IVA)
+RTVOL114,Lower Paratracheal (4L)
+RTVOL115,Lower Paratracheal (4R)
+RTVOL116,Lower Posterior Triangle Nodes (VB)
+RTVOL117,Lower Third Esophagus
+RTVOL118,Lumbar Spinal Cord
+RTVOL119,Lumbar Vertebrae
+RTVOL120,Lung
+RTVOL121,Lung Lower Lobe
+RTVOL122,Lung Middle Lobe
+RTVOL123,Lung Upper Lobe
+RTVOL124,Mandible
+RTVOL125,Masticator Space
+RTVOL126,Maxilla
+RTVOL127,Maxillary Sinus
+RTVOL128,Medial Supraclavicular Nodes (IVB)
+RTVOL129,Mediastinal Lymph Nodes
+RTVOL130,Mediastinal Para-aortic Lymph Nodes (6)
+RTVOL131,Mesentric Lymph Nodes
+RTVOL132,Mesorectal Lymph Nodes
+RTVOL133,Middle Colic Lymph Nodes
+RTVOL134,Middle Diaphragmatic Lymph Nodes
+RTVOL135,Middle Finger
+RTVOL136,Middle Jugular Nodes (III)
+RTVOL137,Middle Third Esophagus
+RTVOL138,Nasopharynx
+RTVOL139,Neck Muscles
+RTVOL140,Nose
+RTVOL141,Obturator Lymph Nodes
+RTVOL142,Occipital Lobe
+RTVOL143,Occipital Lymph Nodes (Xb)
+RTVOL144,Oral Tongue
+RTVOL145,Oropharynx
+RTVOL146,Other Brain Tissue
+RTVOL147,Ovary
+RTVOL148,Pancreas
+RTVOL149,Pancreaticolineal Lymph Nodes
+RTVOL150,Pancreatoduodenal Lymph Nodes
+RTVOL151,Para-aortic Lymph Nodes
+RTVOL152,Paracaval Lymph Nodes
+RTVOL153,Paracervical Lymph Nodes
+RTVOL154,Paraesophageal Lymph Nodes (8)
+RTVOL155,Paranasal Sinus
+RTVOL156,Parapharyngeal Space
+RTVOL157,Parietal Lobe
+RTVOL158,Parotid Gland
+RTVOL159,Parotid Lymph Nodes (VIII)
+RTVOL160,Parotid Space
+RTVOL161,Pelvc Bone
+RTVOL162,Pelvic Lymph Nodes
+RTVOL163,Pelvis
+RTVOL164,Penis
+RTVOL165,Peri-aortic Lymph Nodes
+RTVOL166,Pericolic Lymph Nodes
+RTVOL167,Perigastric Lymph Nodes
+RTVOL168,Peripancreatic Lymph Nodes
+RTVOL169,Pituitary
+RTVOL170,Pleural Cavity
+RTVOL171,Popliteal Lymph Nodes
+RTVOL172,Postcricoid
+RTVOL173,Posterior Fossa
+RTVOL174,Posterior Mediastinum
+RTVOL175,Posterior Pharyngeal Wall
+RTVOL176,Posterior Skull Lymph Nodes (X)
+RTVOL177,Posterior triangle Nodes (V)
+RTVOL178,Pre-vertebral Lymph Nodes (3P)
+RTVOL179,"Prelaryngeal, Pre-tracheal and Paratracheal Nodes (VIB)"
+RTVOL180,Presacral Lymph Nodes
+RTVOL181,Prevascular Lymph Nodes (3A)
+RTVOL182,Prevertebral Lymph Nodes (VII)
+RTVOL183,Pubic Bone
+RTVOL184,Pulmonary Ligament Lymph Nodes (9)
+RTVOL185,Pyloric Lymph Nodes
+RTVOL186,Pyriform Sinus
+RTVOL187,Radius
+RTVOL188,Rectosigmoid
+RTVOL189,Rectum
+RTVOL190,Renal Hilar Lymph Nodes
+RTVOL191,Retro-auricular Lymph Nodes (XA)
+RTVOL192,Retrocrural Lymph Nodes
+RTVOL193,Retromolar Trigone
+RTVOL194,Retroperitoneal Lymph Nodes
+RTVOL195,Retropharyngeal Lymph Nodes (VIIA)
+RTVOL196,Retrostyloid Lymph Nodes (VIIB)
+RTVOL197,Rib 1
+RTVOL198,Rib 10
+RTVOL199,Rib 11
+RTVOL200,Rib 12
+RTVOL201,Rib 2
+RTVOL202,Rib 3
+RTVOL203,Rib 4
+RTVOL204,Rib 5
+RTVOL205,Rib 6
+RTVOL206,Rib 7
+RTVOL207,Rib 8
+RTVOL208,Rib 9
+RTVOL209,Ribs
+RTVOL210,Right colic Lymph Nodes
+RTVOL211,Ring Finger
+RTVOL212,S1 Vertebra
+RTVOL213,S2 Vertebra
+RTVOL214,S3 Vertebra
+RTVOL215,S4 Vertebra
+RTVOL216,Sacral Vertebrae
+RTVOL217,Sacrum
+RTVOL218,Scalp
+RTVOL219,Scapula
+RTVOL220,Scrotum
+RTVOL221,Shoulder
+RTVOL222,Sigmoid Colon
+RTVOL223,Skin of Abdomen Anterior and Posterior
+RTVOL224,Skin of Lower Extremity including Hips and Buttocks
+RTVOL225,Skin of Neck
+RTVOL226,Skin of Thorax Anterior and Posterior
+RTVOL227,Skin of Upper Extremity including Shoulder
+RTVOL228,Skull Bones
+RTVOL229,Small Bones of Feet
+RTVOL230,Small Bones of Hand
+RTVOL231,Small Intestine
+RTVOL232,Soft Palate
+RTVOL233,Sphenoid Sinus
+RTVOL234,Spinal Cord
+RTVOL235,Spleen
+RTVOL236,Splenic Lymph Nodes
+RTVOL237,Sternum
+RTVOL238,Stomach
+RTVOL239,Subaortic Lymph Nodes (5)
+RTVOL240,Subcarinal Lymph Nodes (7)
+RTVOL241,Sublingual Gland
+RTVOL242,Submandibular Gland
+RTVOL243,Submandibular Nodes (Level Ib)
+RTVOL244,Submental Lymph Nodes (Level Ia)
+RTVOL245,Superior Mediastinum
+RTVOL246,Superior Rectal Lymph Nodes
+RTVOL247,Supraclavicular Lymph Nodes (I)
+RTVOL248,Supraglottic Larynx
+RTVOL249,Supratentorial Brain
+RTVOL250,T1 Vertebra
+RTVOL251,T10 Vertebra
+RTVOL252,T11 Vertebra
+RTVOL253,T12 Vertebra
+RTVOL254,T2 Vertebra
+RTVOL255,T3 Vertebra
+RTVOL256,T4 Vertebra
+RTVOL257,T5 Vertebra
+RTVOL258,T6 Vertebra
+RTVOL259,T7 Vertebra
+RTVOL260,T8 Vertebra
+RTVOL261,T9 Vertebra
+RTVOL262,Temporal Lobe
+RTVOL263,Testis
+RTVOL264,Thalamus
+RTVOL265,Thecal Sac
+RTVOL266,Thigh
+RTVOL267,Thoracic Spinal Cord
+RTVOL268,Thorax
+RTVOL269,Thumb
+RTVOL270,Thymus
+RTVOL271,Thyroid
+RTVOL272,Tibia 
+RTVOL273,Toes
+RTVOL274,Tonsil
+RTVOL275,Total Body
+RTVOL276,Total Skin
+RTVOL277,Trachea
+RTVOL278,Ulna
+RTVOL279,Upper Abdomen
+RTVOL280,Upper Hemibody
+RTVOL281,Upper Jugular Nodes (II)
+RTVOL282,Upper Paratracheal Lymph Nodes (2L)
+RTVOL283,Upper Paratracheal Lymph Nodes (2R)
+RTVOL284,Upper Posterior Triangle Nodes (VA)
+RTVOL285,Upper Third Esophagus
+RTVOL286,Ureter
+RTVOL287,Urinary Bladder
+RTVOL288,Uterus
+RTVOL289,Vagina
+RTVOL290,Vagina Lower Third
+RTVOL291,Vagina Middle Third
+RTVOL292,Vagina Upper Third
+RTVOL293,Vulva
+RTVOL294,Wrist

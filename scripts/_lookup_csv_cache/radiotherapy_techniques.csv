@@ -1,0 +1,24 @@
+code,label
+CON,Conventional
+IMRT,Intensity Modulated Radiation Therapy
+VMAT,Volumetric Modulated Arc Therapy
+IGRT,Image Guided Radiation Therapy
+SRT,Stereotactic Radiation Therapy
+ELECTRON,Electron Beam Therapy
+SFRT,Spatially Fractionated Radiation Therapy
+MBT,Microbeam Radiation Therapy
+3DCRT,3D Conformal Radiation Therapy
+TBI,Total Body Irradiation
+TMI,Total Marrow Irradiation
+TSET,Total Skin Electron Therapy
+HBI,Hemibody Irradiation
+SIMPT,Spot scanning Intensity Modulated Particle Therapy
+FIMPT,Filter based Intensity Modulated Particle Therapy
+SRS,Stereotactic Radiosurgery
+SBRT,Stereotactic Body Radiation Therapy
+ICA,Intracavitary Brachytherapy
+INT,Interstitial Brachytherapy
+IORT,Intraoperative Radiation Therapy
+IOBT,Intraoperative Brachytherapy
+ILBT,Intraluminal Brachytherapy
+MOULD,Surface Mould Brachytherapy

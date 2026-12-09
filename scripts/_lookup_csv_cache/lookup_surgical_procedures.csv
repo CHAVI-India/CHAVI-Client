@@ -1,0 +1,607 @@
+code,description,label
+C111066,Orchiopexy|A surgical procedure in which an undescended testis is fixated inside the scrotum.,Orchiopexy
+C116507,"Percutaneous Cryosurgery|An image-guided, minimally invasive surgical technique that uses a probe inserted through the skin to freeze the targeted tissue, causing cell death secondary to cryogenic injury.",Percutaneous Cryosurgery
+C116547,"Acute Normovolemic Hemodilution|Acute Isovolemic Hemodilution|Intraoperative Autologous Donation|IAD|A method of intraoperative blood conservation in which whole blood is drained by gravity into a collection bag where it is mixed with anticoagulants and maintained at room temperature. As the blood is collected, an intravenous fluid is infused to maintain normal blood volume. The collected blood can be transfused to the patient during and/or after surgery as needed.",Acute Normovolemic Hemodilution
+C151396,Transanal Total Mesorectal Excision|TaTME|A surgical procedure for rectal cancer that involves the removal of the rectum by combining abdominal and transanal endoscopic approaches to overcome limitations of standard laparoscopic total mesorectal excision.,Transanal Total Mesorectal Excision
+C91840,Transoral Laser Microsurgery|Transoral Laser Surgery|Transoral Laser Excision|TLM|A minimally invasive procedure in which a surgeon performs tumor resection through the mouth using a microscope for visualization and a CO2 laser for incisions.,Transoral Laser Microsurgery
+C91841,urinary diversion|Urinary Diversion|Surgical diversion of the urine flow following cystectomy or in patients with a non-functioning bladder.,Urinary Diversion
+C15609,anastomosis|Anastomosis|ANASTOMOSIS|Anastomotic|A natural or surgically-induced connection between tubular structures in the body.,Anastomosis
+C48611,Elliptical Skin Excision|A surgical procedure in which the skin is cut in a geometrical fashion resembling an ellipse.,Elliptical Skin Excision
+C159451,Total Penectomy|Surgical removal of the entire penis.,Total Penectomy
+C148436,Free Tissue Transfer|The transplantation of autologous tissue that is completely detached from its original blood supply from one location to another using microvascular reconstruction techniques to reestablish circulation.,Free Tissue Transfer
+C168689,"Lymphatic Reconstruction|Lymphatic Reconstructive Surgery|Microsurgical techniques, including lymphovenous bypass and vascularized lymph node transplant, to reconstruct critical lymphatic pathways that have been disrupted by surgery.",Lymphatic Reconstruction
+C154430,"Definitive Surgical Resection|Surgical resection that has been chosen as the best alternative for treatment, considering all available therapeutic options.",Definitive Surgical Resection
+C15712,"Prevention, Secondary|SECONDARY PREVENTION|Secondary Prevention|Procedures or treatment processes designed to prevent complications (e.g., modifying a drug or surgical procedure to prevent complications).",Secondary Prevention
+C201730,Urethral Stricture Surgery|A surgical procedure performed to repair urethral stricture.,Urethral Stricture Surgery
+C137848,"Central Lumpectomy with Resection of the Nipple-Areolar Complex|Central Lumpectomy Including NAC|Central Lumpectomy Including Excision of the Nipple-Areolar Complex|Breast-sparing surgery that removes diseased tissue from the central part of the breast, including the nipple and areola.",Central Lumpectomy with Resection of the Nipple-Areolar Complex
+C159300,Lymphovenous Bypass|Lymphovenous Anastomosis|A surgical procedure in which anastomoses are created from lymphatic vessels to veins..,Lymphovenous Bypass
+C40972,"Central Venous Catheter Placement|Central Venous Cannula Insertion|Central venous catheter|A procedure of surgical placement of a catheter, which lumen is usually occupied by a trocar, into the central vein (internal jugular, subclavian, and femoral often used) or veins, to provide vascular access for measurement of hemodynamic variables that cannot be measured accurately by noninvasive means.  It also can be used to deliver medications that were too potent or too toxic to be administered through peripheral access, for parenteral nutrition delivery; and for placing wires and pulmonary artery catheters. Central veins are usually cannulated percutaneously. The procedure is associated with many adverse events and has to be performed or supervised by an experienced physician.",Central Venous Cannula Insertion
+C49133,Bilateral Prophylactic Oophorectomy|Surgical removal of both non-diseased ovaries with the goal of preventing ovarian carcinoma.,Bilateral Prophylactic Oophorectomy
+C148075,Closure of Septal Defect|Septal Defect Repair|Repair of Septal Defect|Any surgical repair of a septal defect.,Septal Defect Repair
+C157851,"Eyelid Lift|A type of surgery that repairs droopy eyelids and may involve removing excessive tissue, fat and muscle from the area.",Eyelid Lift
+C157924,Mohs Surgery for Melanoma|Surgical removal of a melanoma in which the skin is removed one layer at a time followed by microscopic evaluation for cancer cells. Successive layers are removed whenever cancer cells are found in the previous layer.,Mohs Surgery for Melanoma
+C201726,Bladder Neck Surgery|A surgical procedure performed on the neck of the bladder.,Bladder Neck Surgery
+C48608,Wide Skin Excision|Surgical excision of diseased skin tissue with a border of healthy tissue surrounding the lesion. It is often used as a treatment for skin cancers. The margin of the healthy tissue may range from a few millimeters for small cancers up to around 15 mm for larger cancers.,Wide Skin Excision
+C48600,"Re-Excision|RE-EXCISION|Reexcision|A surgical procedure to remove the remaining abnormal tissues from the body, not completely removed in an earlier attempt.",Re-Excision
+C48601,Enucleation|enucleation|A surgical procedure by which tissue or an organ (usually containing a tumor) is removed without rupture from a specific anatomic site.,Enucleation
+C172727,"Minimally-Invasive Surgery|Surgery, Minimally Invasive|Minimally Invasive Surgery|Surgery that uses small incision(s) and is intended to produce minimal blood loss and pain for the patient. It also minimizes the risk of post-surgical complications, including less risk of infection, and is expected to reduce recovery time.",Minimally Invasive Surgery
+C128097,Suboptimal Debulking|Residual tumor greater than one centimeter in diameter after cytoreductive surgery.,Suboptimal Debulking
+C15198,surgical castration|Surgical Castration|Castration|castration|Surgical removal of the ovaries or testes.,Surgical Castration
+C51734,Partial Salpingectomy|Surgery to remove part of the fallopian tube(s).,Partial Salpingectomy
+C51737,Excision of Thyroid Isthmus|Thyroid Isthmectomy|Surgery involving excision of the isthmus of the thyroid gland.,Thyroid Isthmectomy
+C63713,"Subgingival Curettage|Removal of degenerated and necrotic epithelium and underlying connective tissue of a periodontal pocket in an effort to convert a chronic ulcerated wound to an acute surgical wound, thereby insuring wound healing and attachment or epithelial adhesion, and shrinkage of the marginal gingiva.",Subgingival Curettage
+C63716,"Apicoectomy|Root Resection|Excision of the apical portion of a tooth root through an opening made in the overlying labial, buccal, lingual, or palatal alveolar bone.",Apicoectomy
+C63714,"Periodontal Scaling and Root Planing|Instrumentation of the crown and root surfaces of a tooth to remove plaque and calculus from these surfaces. It is indicated for patients with periodontal disease and is therapeutic, not prophylactic, in nature. Root planing is the definitive procedure designed for the removal of cementum and dentin that is rough, and/or permeated by calculus or contaminated with toxins or microorganisms. Some soft tissue removal occurs. This procedure may be used as a definitive treatment in stages of periodontal disease and/or as a part of pre-surgical procedures in others.",Periodontal Scaling and Root Planing
+C51604,glossectomy|Glossectomy|Excision of Tongue|Resection of Tongue|Surgery involving partial or complete excision of the tongue.,Glossectomy
+C51601,Left Oophorectomy|Surgery to remove the left ovary.,Left Oophorectomy
+C51605,Tubal Excision|Salpingectomy|Surgery to remove part or all of the fallopian tube(s).,Salpingectomy
+C51606,Right Salpingectomy|Surgery to remove part or all of the right fallopian tube.,Right Salpingectomy
+C51607,Left Salpingectomy|Surgery to remove part or all of the left fallopian tube.,Left Salpingectomy
+C51609,Partial Pharyngectomy|Surgery involving the partial excision of the pharynx.,Partial Pharyngectomy
+C51602,Right Oophorectomy|Surgery to remove the right ovary.,Right Oophorectomy
+C51608,Pharyngectomy|Surgery involving the complete or partial excision of the pharynx.,Pharyngectomy
+C158023,Transthoracic Myocardial Laser Revascularization|The use of a laser to create channels directly into the heart muscle to encourage vascularization and treat severe coronary artery disease in those individuals considered good candidates for standard bypass surgery.,Transthoracic Myocardial Laser Revascularization
+C159447,Urethrectomy|Surgical removal of part or all of the urethra.,Urethrectomy
+C157891,Intraoperative Endoscopy|The use of an endoscope during a surgical procedure to either diagnose or treat a disorder.,Intraoperative Endoscopy
+C172184,"Hypotensive Therapy|Antihypertensive Therapy|The treatment of hypertension via pharmacologic intervention, managing one's lifestyle (diet modification and exercise), or surgery.",Antihypertensive Therapy
+C118358,"Exoresection|A surgical technique for the transscleral resection of large, anteriorly located uveal melanomas with ciliary body and/or iris involvement. This approach is most common when conservative therapy is either unlikely to help, or likely to cause complications.",Exoresection
+C161315,Robot-assisted Salvage Pelvic Mass Resection|A surgical technique that uses a specially designed robotic system to aid removal of a pelvic mass after failure of initial surgery or other treatment modalities.,Robot-assisted Salvage Pelvic Mass Resection
+C16186,"Orthopedic Surgical Procedures|Orthopedic Surgical Procedure|A surgical procedure to treat and correct deformities, diseases, and injuries to the skeletal system, its articulations, and associated structures.",Orthopedic Surgical Procedure
+C16188,"Transurethral Electrovaporization of the Prostate|TUVP|Application of electrical energy to electrosurgically vaporize or remove the obstructive enlarged prostatic tissue.  In electrosurgical vaporization, the electrode rapidly heats the tissue cells so that they turn into steam, leaving a space where the prostate tissue was previously present. (from Columbia University Department of Urology)",Transurethral Electrovaporization of the Prostate
+C16180,Total Mesorectal Excision|TME|Surgery for rectal cancer involving precise removal of an intact mesorectal envelope with tumor-free margins.  Associated with local recurrence rates below 5% in clinical trials.  (from Medscape),Total Mesorectal Excision
+C16185,"Imaging Guided Therapy|Image Guided Therapy|Image-Guided Therapy|The use of imaging techniques to provide the basis for therapy, e.g., enabling surgeons to visualize internal structures through an automated overlay of 3D reconstructions of internal anatomy on top of live video views of a patient. Also used for guidance of biopsy needles.",Image-Guided Therapy
+C180330,Vesicofixation|Cystopexy|Vesicopexy|A surgical procedure to affix the urinary bladder to a supporting anatomic structure.,Vesicopexy
+C160999,Endolaryngeal Excision|Endolaryngeal excision|Surgical excision performed through the mouth and glottic opening.,Endolaryngeal Excision
+C68770,Preoperative Chemotherapy|The use of a chemotherapy agent that is administered to a patient prior to the surgical removal of a tumor.,Preoperative Chemotherapy
+C16221,"Protein Replacement Therapy|Enzyme Replacement Therapy|Administration of a protein to compensate for the loss, as from disease or surgery, of a gland or tissue that would normally produce the protein.",Protein Replacement Therapy
+C62734,Endoscopic Surgery|A surgical procedure done with the use or assistance of an endoscopic device.,Endoscopic Surgery
+C51563,Arthroplasty Knee|Arthroplasty of the Knee|Surgical reconstruction or replacement of all or part of a damaged knee joint with an artificial joint or artificial components.,Arthroplasty of the Knee
+C51565,Total Arthroplasty of the Knee|Total Knee Replacement|Surgical replacement of all parts of a damaged knee joint with an artificial joint.,Total Knee Replacement
+C51569,Right Hemihepatectomy|Surgical removal of the right hemisphere of the liver.,Right Hemihepatectomy
+C136336,Colectomy with En Bloc Removal of Regional Lymph Nodes|Surgical removal of the colon and regional lymph nodes.,Colectomy with En Bloc Removal of Regional Lymph Nodes
+C51567,Revision of Total Knee Arthroplasty|A surgical procedure of the knee joint in which some or all of the parts of the original prosthesis are removed and replaced for the purpose of correcting any problems that have developed since the initial surgery.,Revision of Total Knee Arthroplasty
+C148463,Tube Thoracostomy|Chest Tube Placement|Chest Tube Thoracostomy|A surgical procedure in which a chest tube is inserted between the ribs to drain fluid or air from the pleural cavity.,Tube Thoracostomy
+C157855,Facial Plastic Surgery|Surgery to the face with the intent of making the face more aesthetically pleasing.,Facial Plastic Surgery
+C157822,Collis Gastroplasty|A surgical procedure that lengthens the esophagus with part of the stomach to provide relief from GERD or Barrett's esophagus.,Collis Gastroplasty
+C175028,MET_NON_LUNG_MGMT|Metastatic Non-Lung Disease Management|Surgical Management of Metastatic Non-Lung Disease|Surgical treatment of metastatic disease not involving the lungs.,Surgical Management of Metastatic Non-Lung Disease
+C148421,Compartectomy|A limb-sparing surgical tumor resection procedure in which the entire lesion is removed and the plane of dissection is outside the limiting fascia or bone.,Compartectomy
+C51772,"Above-Knee Amputation|Above Knee Amputation|Amputation Above-Knee|Surgical removal of all or part of the leg, made at any point of the femur.",Above-Knee Amputation
+C51778,"radical nephrectomy|Radical Nephrectomy|Surgical removal of a kidney, the adrenal gland, adjacent lymph nodes, and other surrounding tissue.",Radical Nephrectomy
+C51771,total laryngectomy|Total Laryngectomy|Surgery to completely remove the larynx.,Total Laryngectomy
+C51770,Dental extraction|Tooth Extraction|Extraction of Tooth|Dental Extraction|The surgical removal of a tooth from its bony socket.,Extraction of Tooth
+C16080,Surgical Management|Postoperative care of surgery patients.,Surgical Management
+C40961,Partial Hysterectomy|subtotal hysterectomy|partial hysterectomy|Surgical removal of part of the uterus.,Partial Hysterectomy
+C150662,Partial Laryngopharyngectomy|PLP|Laryngopharyngectomy in which one side of the larynx is spared from surgery.,Partial Laryngopharyngectomy
+C154873,THORACOSCOPIC WEDGE RESECTION|Thorascopic Wedge Resection of the Lung|TWR|A minimally invasive surgical procedure in which video-assisted thoracoscopy is used to remove of a portion of the lung.,Thorascopic Wedge Resection of the Lung
+C53582,"Leech Anticoagulant Therapy|Leech Therapy|Hirudotherapy|The use of leeches for medical therapy. From hirudin, the active principle in the salivary secretion of leeches that acts as a potent anticoagulant (bloodthinner). Hirudotherapy is mainly used in trauma and plastic and reconstructive surgery to salvage tissue flaps and skin grafts whose viability is threatened by venous congestion.",Hirudotherapy
+C146855,Salvage Surgery|Rescue Surgery|Salvage Resection|Surgical Salvage|Salvage Surgical Resection|Surgical treatment undertaken after failure of initial surgery or failure of other modalities.,Salvage Surgery
+C15246,CARDIAC TRANSPLANT|Heart Transplantation|Heart Transplant|Heart Grafting|Cardiac Transplantation|A surgical procedure in which a damaged heart is removed and replaced by another heart from a suitable donor.,Heart Transplantation
+C15249,Hepatectomy|Liver Resection|hepatectomy|Surgical removal of all or part of the liver.,Hepatectomy
+C15247,Heart Lung Grafting|Heart and Lung Transplantation|Heart-Lung Transplantation|Heart Lung Transplantation|Heart-Lung Grafting|The surgical transfer of a heart and one or both lungs from one individual to another.,Heart and Lung Transplantation
+C157826,"Core Decompression|A surgical procedure in which areas of dead bone are drilled to increase blood flow, slow or stop tissue destruction and decrease pressure.",Core Decompression
+C94428,"nerve grafting|Nerve Grafting|A surgical procedure to replace missing or severely damaged nerves with healthy, viable nerve tissue.",Nerve Grafting
+C158001,OR Therapeutic Procedures on Breast|Therapeutic Breast Surgery|A surgical procedure to remove treat disorders of the breast.,Therapeutic Breast Surgery
+C17883,"Palliative Surgery|Surgery that does not alter the course of a disease, but improves the quality of life.",Palliative Surgery
+C158027,Valvotomy|A surgical procedure in which an incision is made in a valve to relieve stenosis.,Valvotomy
+C157913,"Lung Volume Reduction Surgery|Surgery to remove diseased lung tissue, which is often emphysematous. This reduces the size of the lung, and allows expansion of more healthy lung tissue.",Lung Volume Reduction Surgery
+C16120,Abdominal Surgical Procedure|Surgery performed on any part of the abdominal region of the body.,Abdominal Surgical Procedure
+C16125,High Dose Interferon Alpha 2a|A treatment approved by FDA for treatment following surgery for melanoma patients who are at high risk of disease recurrence. (Bypass Budget),High Dose Interferon Alpha 2a
+C50818,"Valvuloplasty|Heart Valve Repair|Heart Valve Procedures|Heart Valve Repair or Replacement|Surgery performed for the purpose of repairing a degenerated, calcified, malformed, dysfunctional, etc. heart valve.",Heart Valve Repair
+C50816,"Tricuspid Valve Replacement|TRICUSPID VALVE REPLACEMENT|Surgery performed with the purpose of replacing a degenerated, calcified, malformed, dysfunctional, etc. tricuspid valve with bioprosthetic, homograft or autograft valve.",Tricuspid Valve Replacement
+C50817,"Valve Of Pulmonary Trunk Replacement|Pulmonary Valve Replacement|PULMONARY VALVE REPLACEMENT|Pulmonic Valve Replacement|Surgery performed with the purpose of replacing a degenerated, calcified, malformed, dysfunctional, etc. pulmonary valve with bioprosthetic, homograft or autograft valve.",Pulmonary Valve Replacement
+C50815,"Aortic Valve Replacement|AORTIC VALVE REPLACEMENT|Surgery performed with the purpose of replacing a degenerated, calcified, malformed, dysfunctional, etc. aortic valve with a bioprosthetic, homograft, or autograft valve.",Aortic Valve Replacement
+C60720,Temporization|Temporary Dental Restoration|Reconstruction of a tooth or part of a tooth which is designed to seal the tooth and maintain its position until a permanent restoration is done.,Temporary Dental Restoration
+C15210,colon and rectum surgery|colorectal surgery|Colon and Rectal Surgery|Surgical removal of part or all of the colon and/or rectum.,Colon and Rectal Surgery
+C15215,"CRYOABLATION|Ablation, Cryo|cryosurgical ablation|Cryosurgery|Cryoablation|cryoablation|cryosurgery|The use of extreme cold to damage or destroy a body part, pathway, or function. The procedure is performed using small cryogenic probes during surgery, and has recently been applied to solitary sporadic renal tumor lesions.",Cryosurgery
+C15217,Cystectomy|cystectomy|The surgical removal of the urinary bladder; or the surgical removal of a cyst..,Cystectomy
+C15212,"Multimodal Therapy|Multimodality Therapy|Combination Therapy|Combined Treatment Modalities|multimodality treatment|concurrent therapy|Combined Modality Treatment|Multimodal Treatment|Combined Modality Therapy|Multimodality Treatment|Combined Treatment|Use of two or more simultaneous or consecutive treatment modalities; e.g., surgery + radiation, or radiation + immunotherapy. Does not refer to use of two or more chemotherapeutic agents.",Multimodality Therapy
+C15218,Vesicostomy|Cystostomy|Surgical creation of an external opening into the anterior bladder wall.,Cystostomy
+C15214,incision of the skull|Open Craniotomy|Craniotomy|craniotomy|Surgical creation of an opening of the skull.,Craniotomy
+C15211,Colostomy|colostomy|The surgical creation of an opening between the colon and the surface of the body.,Colostomy
+C38067,Incision & Drainage|Incision and Drainage|A surgical procedure where a cut is made in a tissue or structure to allow the drainage of fluid.,Incision and Drainage
+C165277,Pyloroplasty|Surgery to correct a narrowing of the pyloric sphincter.,Pyloroplasty
+C160824,NanoTherm Therapy|NanoTherm Therapy System|MagForce NanoTherm Therapy System|NanoTherm|A procedure for the focal treatment of solid tumors. Magnetic nanoparticles of iron oxide are introduced either directly into the tumor or into the resection cavity wall. These particles are subjected to an alternating magnetic field that causes the particles to generate heat and kill the cancer cells by thermal ablation.,NanoTherm Therapy
+C93276,Ileal J-pouch Surgery|J-pouch coloanal anastomosis|J-Pouch Coloanal Anastomosis|The surgical creation of a pouch to hold stool; it is attached to the anus from the colon after the rectum is removed.,J-Pouch Coloanal Anastomosis
+C116652,Transversus Abdominis Plane Block|TAP Block|The administration of local anesthetic drugs into the transversus abdominal plane as an adjunct treatment for post operative pain following abdominal surgery.,Transversus Abdominis Plane Block
+C158029,Vasectomy Reversal|Vasectomy Reversal Procedure|A surgical procedure to reattach a previously cut vas deferens.,Vasectomy Reversal Procedure
+C157806,Cardiac surgery|Heart Surgery|OR Heart Procedures|Cardiac Surgery|A surgical procedure on the heart.,Cardiac Surgery
+C157881,IBD Medical Management|Non-surgical treatment of Irritable Bowel Disease.,IBD Medical Management
+C92811,Hysterotomy|A surgical incision made on the uterus to access the uterine cavity.,Hysterotomy
+C92812,Hysterotomy Abortion|A type of abortion where the product of conception is accessed through a surgical incision on the corpus uteri intended to terminate the pregnancy.,Hysterotomy Abortion
+C182120,Metastasectomy of Bone|Bone Metastasectomy|Surgical removal of a metastatic bone lesion.,Bone Metastasectomy
+C172325,Subtotal Prostatectomy|Simple Prostatectomy|Surgical removal of part of the prostate.,Subtotal Prostatectomy
+C159881,Ureteroileostomy|Surgical diversion of a ureter into an isolated segment of the ileum which drains through an abdominal stoma.,Ureteroileostomy
+C50824,Apicectomy|Excision of the apex of the petrous portion of the temporal bone.,Apicectomy
+C50823,Prolonged Surgery|Prolonged surgery|Surgery that is lengthy or that takes longer than anticipated.,Prolonged Surgery
+C50829,"Epithelial Marsupialization|Marsupialization|A surgical method for curing a cyst. The cyst is opened, its contents removed, and the edges then stitched to the skin incision.",Epithelial Marsupialization
+C50825,"MITRAL VALVE REPLACEMENT|Mitral Valve Replacement|Surgery performed with the purpose of replacing a degenerated, calcified, malformed, dysfunctional, etc. mitral valve with bioprosthetic, homograft or autograft valve.",Mitral Valve Replacement
+C94442,parietal cell vagotomy|Parietal Cell Vagotomy|Surgical denervation of the body and fundus of the stomach.,Parietal Cell Vagotomy
+C94441,Wide Resection|Wide Local Excision|wide local excision|A surgical procedure in which normal tissue is cut out in addition to the lesion or tumor.,Wide Local Excision
+C94443,"nephrostomy|Nephrostomy|The surgical creation of an opening between one or both kidneys and the skin, through which a tube is place, thereby allowing for the direct drainage of urine from the kidney.",Nephrostomy
+C94446,"extrapleural pneumonectomy|Extrapleural Pneumonectomy|The surgical removal of all or part of a lung and some surrounding tissue, including a portion of the pericardium, a portion of the diaphragm, and a portion of the parietal pleura.",Extrapleural Pneumonectomy
+C170741,"Vigorous Supportive|Vigorous Supportive Care|Vigorous Supportive Therapy|Vigorous Supportive Treatment|Invasive treatment, such as surgery, CPR, or ventilator support, given to a patient to treat adverse events.",Vigorous Supportive Therapy
+C71316,Stent Placement|Dilation and Stenting|Stenting|A surgical procedure to place a stent within a vessel.,Stenting
+C157999,Tear Duct Surgery|A surgical procedure on the tear ducts of the eye.,Tear Duct Surgery
+C51910,Superficial Parotidectomy|Surgery involving excision of the superficial portion of the parotid gland.,Superficial Parotidectomy
+C51911,Partial Excision of Tongue|Partial Glossectomy|Surgery involving partial excision of the tongue.,Partial Excision of Tongue
+C51917,Excision of Bone|Partial Excision Bone|The surgical removal of all or part of a bone.,Excision of Bone
+C62398,Transanal Disc Excision|Transanal Disk Excision|Transanal Excision|Surgery for rectal cancer that spares the anus and leaves the sphincter intact. Surgery is performed through the anus and removes only the rectal tumor and small amounts of surrounding tissue.,Transanal Excision
+C62549,Pulpotomy|Surgical amputation of the coronal portion of the dental pulp.,Pulpotomy
+C28336,Breast Prosthesis Implantation|Breast Implant Procedure|Surgical implantation of a breast prosthesis.,Breast Prosthesis Implantation
+C168307,Ladd Procedure|Ladd's Procedure|Ladd's or other malrotation procedures|Correction of Intestinal Malrotation|A surgical procedure performed to correct intestinal malrotation via division of the mesenteric (Ladd's) bands and detorsion of the affected segment(s) of the bowel. This procedure often includes appendectomy as the dissection of the bands often causes damage to the appendiceal vessels.,Ladd Procedure
+C202125,"Transanal Endoscopic Operation|TEO|Transanal endoscopic surgery that use a rigid operating proctoscope, similar to transanal endoscopic microsurgery (TEM), but offers proctoscope lengths of 7.5, 15, and 20 cm and an option to use a conventional 5 mm laparoscope instead of the binocular optics system.",Transanal Endoscopic Operation
+C51590,Bilateral Oophorectomy|Surgery to remove both ovaries.,Bilateral Oophorectomy
+C51597,Abdominal Panniculectomy|Surgical removal of excess skin and adipose tissue from the abdomen.,Abdominal Panniculectomy
+C51598,Total Glossectomy|Total Excision of Tongue|Surgery involving complete excision of the tongue.,Total Excision of Tongue
+C51599,Duodenectomy|Surgical removal of part or all of the duodenum.,Duodenectomy
+C51593,Parathyroidectomy|parathyroidectomy|Surgery to remove part or all of the parathyroid gland (s),Parathyroidectomy
+C51594,Subtotal Parathyroidectomy|Partial excision of the parathyroid gland(s).,Subtotal Parathyroidectomy
+C51591,Myectomy|The surgical removal of all or part of a muscle.,Myectomy
+C51596,Cheilectomy|A surgical procedure used to remove bone spurs or irregularities from a joint.,Cheilectomy
+C51651,PLEURECTOMY|Excision of Pleura|Pleurectomy|pleurectomy|The surgical removal of all or part of the pleura.,Pleurectomy
+C51652,Bowel Resection|Intestine Resection|Surgical removal of part or all of the intestine.,Intestine Resection
+C51656,Maxillectomy|Surgery to remove part or all of the maxilla.,Maxillectomy
+C51658,Gastric Antrectomy|Antrectomy|Surgical removal of the gastric antrum.,Gastric Antrectomy
+C51657,Partial Maxillectomy|Surgery to remove part of the maxilla.,Partial Maxillectomy
+C201728,Artificial Urinary Sphincter Implantation|A surgical procedure in which a hand-operated pump is inserted in the scrotum or a labium majus to compress and release a cuff that is placed around the urethra and is connected to a saline water reservoir located in the abdomen for the treatment of urinary incontinence.,Artificial Urinary Sphincter Implantation
+C51702,Amputation of Leg Through Tibia and Fibula|Below-Knee Amputation|The surgical removal of part or all of leg that is below the knee.,Amputation of Leg Through Tibia and Fibula
+C51617,Left Reduction Mammoplasty|Surgery performed to reduce the size of the left breast.,Left Reduction Mammoplasty
+C51619,Inguinal Lymphadenectomy|Surgical removal of one or more inguinal lymph nodes.,Inguinal Lymphadenectomy
+C51616,Right Reduction Mammoplasty|Surgery performed to reduce the size of the right breast.,Right Reduction Mammoplasty
+C51610,Terminal Ileum Resection|Resection of Terminal Ileum|Surgical removal of part or all of the terminal portion of the ileum.,Terminal Ileum Resection
+C51612,"Transverse Colectomy|Colon Resection, Transverse Extended|TRANSVERSE COLECTOMY|Surgical removal of the transverse colon.",Transverse Colectomy
+C51615,Reduction Mammoplasty|Surgery performed to reduce the size of the breast.,Reduction Mammoplasty
+C51611,"Rectosigmoidectomy|Surgical removal part or all of the sigmoid colon, and part or all of the rectum.",Rectosigmoidectomy
+C100004,Pericardial Stripping|PERICARDIAL STRIPPING|Removal or resection of the pericardium. (ACC),Pericardial Stripping
+C185240,"Total Gastrectomy|Surgical removal of the whole stomach along with a portion of the distal esophagus, proximal duodenum, and associated lymph nodes.",Total Gastrectomy
+C136290,Segmental Resection of the Lung|Segmentectomy of the Lung|Surgical removal of a section of a lobe of the lung.,Segmental Resection of the Lung
+C160624,"TRAM Flap Procedure|Transverse Rectus Abdominis Myocutaneous Flap|TRAM Flap|A grafting procedure where a piece of tissue, including skin, fat, and all or part of the underlying transverse rectus abdominis muscle are used for breast reconstruction.",TRAM Flap Procedure
+C89773,"Subcutaneous Mastectomy|Nipple-Sparing Mastectomy|A surgical procedure that removes the breast tissue while leaving the skin, nipple, areola, and chest wall muscles intact.",Subcutaneous Mastectomy
+C157648,Type I Hemipelvectomy|Hemipelvectomy Type I|A hemipelvectomy with the resection confined to ilium.,Hemipelvectomy Type I
+C160875,Biopsy Guidance|Any of various methods to assist in directing a biopsy needle into the area of interest.,Biopsy Guidance
+C128096,Optimal Debulking|Visible residual tumor less than or equal to one centimeter in diameter after cytoreductive surgery.,Optimal Debulking
+C15305,pneumonectomy|Pneumonectomy|The excision of part or all of a lung.,Pneumonectomy
+C15307,Prostatectomy|prostatectomy|Surgical removal of part or all of the prostate.,Prostatectomy
+C15396,"radical cystectomy|Radical Cystectomy|Complete Cystectomy|The surgical removal of the entire bladder, a portion of the urethra, adjacent lymph nodes, and additional genitourinary structures, including the prostate and a portion of the vas deferens in men, and the ovaries, fallopian tubes, uterus, and a portion of the vagina in women.",Radical Cystectomy
+C15399,"Prostatovesiculectomy|radical prostatectomy|Radical Prostatectomy|The surgical removal of all of the prostate as well as some surrounding tissue, including lymph nodes.",Radical Prostatectomy
+C99935,TRICUSPID VALVE REPAIR|Cardiac Tricuspid Valve Repair|Surgery performed for the purpose of reducing regurgitation of the cardiac valve between the right atrium and right ventricle. (ACC),Cardiac Tricuspid Valve Repair
+C51573,Partial Parotidectomy|Surgery involving partial excision of the parotid gland.,Partial Parotidectomy
+C140888,"Transhiatal Esophagectomy|A type of esophagectomy where the esophageal tumor is removed through an abdominal incision and a left neck incision, without a thoracotomy. The esophagogastric anastomosis is located in the neck.",Transhiatal Esophagectomy
+C52572,Class I Restoration|Reconstruction of the occlusal surface of a tooth.,Class I Restoration
+C51625,Wedge Excision of Lung|Wedge Resection of Lung|Surgical removal of a wedge-shaped section of lung.,Wedge Resection of Lung
+C51623,Right Hemicolectomy|Right Colectomy|RIGHT COLECTOMY|Surgical removal of the right part of the colon.,Right Colectomy
+C51624,"Colon Resection, Left Extended|LEFT COLECTOMY|Left Hemicolectomy|Left Colectomy|Surgical removal of the left part of the colon.",Left Colectomy
+C51620,"Block Dissection of Inguinal Lymph Nodes|Surgical removal of multiple adjacent, frequently adherent, inguinal lymph nodes.",Block Dissection of Inguinal Lymph Nodes
+C51621,Amputation of Penis|Penectomy|penectomy|Surgical removal of part or all of the penis.,Penectomy
+C51622,Amputation of Toe|The surgical removal of a toe.,Amputation of Toe
+C201912,Bilateral Hip Replacement|A surgical procedure to replace part or all of both hip joints with orthopedic prostheses.,Bilateral Hip Replacement
+C15695,"Quadrantectomy|quadrantectomy|The surgical removal of one quarter of the tissue in a breast tissue, including ipsilateral chest wall muscles within a given margin of the tumor.",Quadrantectomy
+C15696,"Radiation Surgery|Radiosurgery|radiosurgery|Ablation, Radiosurgical|radiation surgery|A surgical procedure to treat cancer cells that use high energy beams.",Radiosurgery
+C201724,Urethral Reconstruction|Urethroplasty|A surgical procedure performed to correct urethral damage.,Urethroplasty
+C136344,Complete Parametrectomy|Surgical removal of the parametrial tissues.,Complete Parametrectomy
+C51758,"Bypass Gastrojejunostomy|Gastric Bypass Surgery|Roux-en-Y Gastric Bypass|Gastric Bypass|Surgical procedure in which the stomach is connected to the jejunum, bypassing the duodenum.",Bypass Gastrojejunostomy
+C51750,Turbinectomy|Total or partial excision of the turbinates.,Turbinectomy
+C51759,"Radical Neck Dissection|A surgical procedure in which all the ipsilateral cervical lymph node groups of the neck, internal jugular vein, sternocleidomastoid muscle, spinal accessory nerve, and submandibular gland are removed.",Radical Neck Dissection
+C51751,Mastoidectomy|Total or partial excision of the mastoid process.,Mastoidectomy
+C15701,total hysterectomy|complete hysterectomy|Total Hysterectomy|Simple Hysterectomy|Full Hysterectomy|A surgical procedure to remove the uterine body and cervix. -- 2004,Total Hysterectomy
+C185137,"Radical Antegrade Modular Pancreatosplenectomy|RAMPS|Surgical resection of the distal pancreas and spleen using a posterior dissection plane that is located behind the anterior renal fascia, either on the surface of the left adrenal gland and Gerota fascia or on the posterior abdominal wall and surface of the kidney. This procedure is performed for cancers of the body or tail of the pancreas.",Radical Antegrade Modular Pancreatosplenectomy
+C127177,Continent Orthotopic Diversion|Continent urinary diversion procedure in which the ureters are connected to a surgically-created neo-bladder that is also connected to the urethra so that the patient can empty the bladder normally.,Continent Orthotopic Diversion
+C175016,Extra-Articular Resection|A resection that is done outside the joint.,Extra-Articular Resection
+C122593,Duodenostomy|Surgical creation of an external opening into the duodenum.,Duodenostomy
+C15467,"Ablative Endocrine Surgery|Destructive or removal of any part of the endocrine system by surgical means, including the use of lasers or electrical current.",Ablative Endocrine Surgery
+C157823,Colon Resection|A surgical procedure in which part of the colon is removed.,Colon Resection
+C157980,Shoulder Replacement Surgery|A surgical procedure to replace the shoulder joint.,Shoulder Replacement Surgery
+C157803,Brow Lift|A plastic surgery procedure in which the eyebrows are raised on the forehead to give a more youthful appearance.,Brow Lift
+C175009,SURGERY_TYPE_LIMB|Limb Surgery|Surgical procedures on a limb.,Limb Surgery
+C95484,"Radiation, Cyberknife|CyberKnife|A proprietary, robotic radiosurgery system designed to deliver precise beams of high dose radiation to tumors with extreme accuracy.",CyberKnife
+C148438,Mandibulotomy|A surgical incision through the mandible to access the mouth or throat.,Mandibulotomy
+C16079,"Conventional Surgery|Surgery using a scalpel.  As opposed to laser surgery, cryosurgery, etc",Conventional Surgery
+C16078,Pediatric Surgery|Pediatric Surgical Procedures|Surgery performed on children.,Pediatric Surgical Procedures
+C74540,Inguinofemoral Lymphadenectomy|The surgical removal of superficial inguinal lymph nodes and deep femoral lymph nodes.,Inguinofemoral Lymphadenectomy
+C116687,Intraoperative Complication Management/Prevention|Intraoperative Complication Management and Prevention|Any action taken during surgery whose purpose is to mitigate and/or prevent the occurrence of an undesirable outcome.,Intraoperative Complication Management and Prevention
+C15655,Chest Surgery|Thoracic Surgery|Thoracic Surgical Procedure|Thoracic Surgical Procedures|Any surgery performed inside the thoracic cavity.,Thoracic Surgical Procedure
+C15656,"Neurosurgical Procedure|Neurosurgical Procedures|Surgery, Neurological|Neurological Surgery|Neurosurgery|Any surgical procedure performed on nervous system tissue.",Neurosurgical Procedure
+C157830,Double Eyelid Surgery|Surgery to create an eyelid fold where one does not exist.,Double Eyelid Surgery
+C180926,Targeted Muscle Reinnervation|TMR|A surgical procedure that transfers residual peripheral nerves from an amputated limb for use in improving control of a prosthetic device.,Targeted Muscle Reinnervation
+C51577,Excision of Bile Duct|Surgical removal of part or all of the bile duct.,Excision of Bile Duct
+C51576,Biliary Tract Surgery|A surgical procedure performed on the biliary tract.,Biliary Tract Surgery
+C160576,"Adjacent Tissue Transfer or Rearrangement|Adjacent Tissue Transfer|Adjacent Tissue Rearrangement|Local Tissue Rearrangement|Adjacent Tissue Transfer/Rearrangement|ATT/R|A reconstructive procedure that relocates a flap of healthy skin from a donor site to an adjacent laceration, scar, or other discontinuity. A portion of the flap is left intact to supply blood to the grafted area. Adjacent tissue transfer/rearrangement (ATT/R) may be for repair of traumatic skin wounds, lesion excision, or rearrangement/reconstruction of tissues.",Adjacent Tissue Transfer or Rearrangement
+C121969,"Skin-Directed Therapy|Any therapy that treats the skin directly. This includes surgery, radiation therapy, phototherapy, and topical preparations.",Skin-Directed Therapy
+C126391,"Open Surgical Procedure|Surgery, Open|Open Surgery|Open|Traditional surgery using a long incision for visualization and for the insertion of instruments.",Open Surgical Procedure
+C154268,Brain Surgery|Surgery performed on any part of the brain.,Brain Surgery
+C159446,Distal Urethrectomy|Surgical removal of part or all of the urethra.,Distal Urethrectomy
+C168521,Bilateral Mastectomy|Surgical removal of both breasts.,Bilateral Mastectomy
+C157650,Type III Hemipelvectomy|Hemipelvectomy Type III|A hemipelvectomy with the resection confined to the pubis.,Hemipelvectomy Type III
+C131579,"Arthroplasty (Total Joint Replacement Surgery)|Replacement Arthroplasty|Joint Replacement Surgery|Joint Replacement|Total Joint Replacement Surgery|A surgical procedure to replace part, or all structures, of a joint with an orthopedic prosthesis.",Joint Replacement
+C148527,"Functional (Limited) Neck Dissection|Bilateral Modified Radical Neck Dissection|Functional Bilateral Neck Dissection|A surgical procedure in which all the bilateral cervical lymph node groups of the neck are removed but the internal jugular veins, sternocleidomastoid muscles, and/or spinal accessory nerves are preserved.",Bilateral Modified Radical Neck Dissection
+C157828,Cranial Base Surgery|Surgery to remove tumors that use high powered microscopes with fiberoptic illumination to identify target areas.,Cranial Base Surgery
+C201725,Photovaporization of Prostate|Photoselective Vaporization of the Prostate|Photovaporization of the Prostate|PVP|A minimally invasive surgical procedure in which a high-power laser is used to remove excess prostate tissue.,Photovaporization of the Prostate
+C120275,Intracardiac Pneumonectomy|Excision of a lung and part of the pericardium.,Intracardiac Pneumonectomy
+C180346,Rotationplasty|A surgical procedure used to treat malignant bone tumors near the knee in which the bottom of the femur and the upper tibia are surgically removed and the lower leg is rotated 180 degrees and re-attached to the femur. The foot and ankle then function as a substitute knee joint allowing for comparable stability to a below-the-knee amputation when placed in a prosthetic.,Rotationplasty
+C157970,Reproductive Surgery|A surgical procedure in the field of reproductive medicine.,Reproductive Surgery
+C186694,INTRAOP_ADJUVANT|Intraoperative Adjuvant|An additional therapy administered during surgery.,Intraoperative Adjuvant
+C146804,Renorrhaphy|Surgical suturing of a kidney.,Renorrhaphy
+C63753,"Alveoloplasty|Surgical preparation of the alveolar ridges, commonly used for the reception of dentures.",Alveoloplasty
+C15340,Total Pancreatectomy|Total Excision of the Pancreas|total pancreatectomy|TOTAL PANCREATECTOMY|Surgical removal of the entire pancreas.,Total Pancreatectomy
+C15345,"Ureterostomy|A surgically created connection between the ureter and the skin, which drains urine from the ureter in individuals with urinary obstruction or other issues that prevent normal urination.",Ureterostomy
+C15341,Tracheostomy Procedure|TRACHEOSTOMY|Tracheostomy|Tracheotomy|tracheostomy|Creation of a surgical opening into the trachea.,Tracheotomy
+C15348,Vasectomy|vasectomy|Surgical removal of part or all of the vas deferens.,Vasectomy
+C159437,"Nephroureterectomy with Cuff of Bladder|Surgical resection of the kidney, renal pelvis, ureter, and bladder cuff.",Nephroureterectomy with Cuff of Bladder
+C51559,Dermatologic Surgery|Integumentary System Surgery|Surgery on the skin (integument).,Dermatologic Surgery
+C51555,Lobectomy of Liver|Surgical removal of a lobe of the liver.,Lobectomy of Liver
+C51551,Revision of Ileostomy|Revision of a surgical procedure performed to create an opening between the ileum and the outside of the body.,Revision of Ileostomy
+C51697,Adenoidectomy|Excision of Pharyngeal Tonsil|Surgical removal of the pharyngeal tonsils (adenoids).,Adenoidectomy
+C51691,"Arthroplasty|Surgical reconstruction or replacement of all or part of a malformed, diseased, degenerated, or otherwise damaged joint.",Arthroplasty
+C51695,"Total Abdominal Hysterectomy|Surgical removal of all of the uterus, via an abdominal approach.",Total Abdominal Hysterectomy
+C51690,wedge resection|Wedge Excision|Wedge Resection|Surgical removal of a triangular wedge shaped section of tissue.,Wedge Excision
+C51696,Orthotopic Liver Transplantation|Orthotopic Liver Transplant|A surgical procedure in which an individual's native liver is removed and replaced by a donor liver.,Orthotopic Liver Transplantation
+C21061,Decompression Surgery|Laminectomy|Spinal Decompression|Decompression Laminectomy|The excision of one or more vertebral posterior arches to alleviate pressure on the spinal cord or nerves.,Laminectomy
+C15209,Colectomy|colectomy|Surgical removal of part or all of the colon.,Colectomy
+C15200,Cecostomy|Surgical creation of an opening in the cecum.,Cecostomy
+C168380,Palatorrhaphy|Cleft Palate Repair|Cleft palate repair|The surgical repair of a cleft palate by approximation of the intact tissues surrounding the defect.,Palatorrhaphy
+C92893,Surgical Delivery Procedure|A type of childbirth where the baby is surgically delivered through an incision of the uterus.,Surgical Delivery Procedure
+C92892,Surgical Contraception|A method of achieving contraception with the aid of a surgical procedure that prevents fertilization of an egg by a sperm.,Surgical Contraception
+C51579,Subtotal Esophagectomy|Surgical removal of part of the esophagus.,Subtotal Esophagectomy
+C51578,Frontoparietal Craniotomy|Surgical creation of an opening in the fronto-parietal region of the skull.,Frontoparietal Craniotomy
+C51571,Left Hemihepatectomy|Surgical removal of the left hemisphere of the liver.,Left Hemihepatectomy
+C150574,Thoracic Epidural Analgesia|Thoracic Epidural|TEA|Epidural analgesia administered to the thoracic spine to treat pain in the thoracic and upper abdominal areas during surgery.,Thoracic Epidural Analgesia
+C160997,Palatectomy|Surgical removal of part or all of the palate.,Palatectomy
+C15357,esophagectomy|Esophagectomy|excision of the esophagus|Surgical removal of part or all of the esophagus.,Esophagectomy
+C15358,stereotaxic radiation therapy|Stereotactic Radiation Therapy|stereotactic radiation therapy|stereotaxic radiosurgery|Stereotactic Radiotherapy|stereotactic external-beam radiation therapy|Stereotactic Radiosurgery|stereotactic radiosurgery|Stereotactic External Beam Irradiation|SRS|A non-surgical procedure that was developed to deliver one or several maximum dose targeted radiation treatments for cancers in the brain or spine.,Stereotactic Radiosurgery
+C15352,islets of Langerhans transplantation|Pancreatic Islet Transplantation|The surgical transfer of pancreatic islet cells from one individual to another.,Pancreatic Islet Transplantation
+C15354,Mammoplasty|Breast Reconstruction|breast reconstruction|Surgical reconstruction of the breast.,Mammoplasty
+C15356,"Whipple procedure|PANCREATICODUODENECTOMY|Pancreatoduodenectomy|Whipple Procedure|Kausch-Whipple Procedure|Whipple|Surgical removal of part of the pancreas, duodenum, and distal part of the bile duct.  Sometimes, the lower portion of the stomach and the gallbladder are also removed.  This procedure is performed for pancreatic, ampullary, duodenal and distal bile duct cancers.",Whipple Procedure
+C157827,Cosmetic Plastic Surgery|Surgery to improve the aesthetics of an individual's body.,Cosmetic Plastic Surgery
+C101242,Reimplantation|A surgical procedure that places something in the body that was previously lost or removed.,Reimplantation
+C51515,Total Small Intestine Resection|Complete Small Intestine Resection|Total Small Bowel Resection|Surgical removal of the entire small intestine.,Total Small Intestine Resection
+C51510,Small Bowel Excision|Small Intestine: Excision|Small Bowel Resection|Small Intestine: Excisions|Small Intestine Resection|Surgical removal of part or all of the small intestine.,Small Intestine Resection
+C51512,Partial Small Bowel Excision|Partial Small Bowel Resection|Partial Small Intestine Resection|Surgical removal of part of the small intestine.,Partial Small Intestine Resection
+C127812,Flap Surgical Reconstruction|The surgical transfer of tissue from one site to another while maintaining its own blood supply.,Flap Surgical Reconstruction
+C168249,Herniorrhaphy|Hernia Repair|The surgical repair of a hernia by approximation of the intact tissues surrounding the defect.,Herniorrhaphy
+C175015,Intra-Articular Resection|A resection performed within a joint.,Intra-Articular Resection
+C159880,"Ureteroureterostomy|An end-to-end anastomosis of segments of the same ureter, with excision of the intervening ureter.",Ureteroureterostomy
+C161314,Robot-Assisted Salvage Pelvic Lymph Node Dissection|A surgical technique that uses a specially designed robotic system to aid removal of pelvic lymph nodes after failure of initial surgery or other treatment modalities.,Robot-Assisted Salvage Pelvic Lymph Node Dissection
+C175605,"Transanal Endoscopic Microsurgery|TEM|TEMS|A minimally invasive endoluminal surgical approach for local excision of rectal lesions that cannot be directly visualized using high-definition magnification. This technique offers the advantages of superior visualization of the lesion and greater access to proximal lesions, with lower margin positivity and specimen fragmentation and lower long-term recurrence rates over traditional transanal excision.",Transanal Endoscopic Microsurgery
+C116150,PERIPHERAL VASCULAR INTERVENTION|Peripheral Vascular Intervention|PVI|A catheter-based or open surgical procedure designed to improve arterial or venous blood flow or otherwise modify or revise vascular conduits.,Peripheral Vascular Intervention
+C49803,Cardiovascular Surgical Procedure|A surgical procedure in the heart and/or great vessels.,Cardiovascular Surgical Procedure
+C48936,Radical Lymph Node Dissection|radical lymph node dissection|The surgical removal of all or part of the lymph nodes that drain lymph from the area around a tumor.,Radical Lymph Node Dissection
+C63704,Video-Assisted Thoracic Surgery|Video-Assisted Thoroscopic Surgery|VATS|Thoracic surgery that is aided by the use of a video camera.,Video-Assisted Thoracic Surgery
+C201729,Penile Prosthesis Implantation|A surgical procedure in which a hand-operated pump is placed in the scrotum to inflate and deflate a multi-component device that is inserted into the penis and is connected to a saline water reservoir located in the abdomen for the treatment of erectile dysfunction.,Penile Prosthesis Implantation
+C132069,Peritonectomy|Peritoneal Stripping|A surgical procedure that refers to the removal of the peritoneal sites affected by cancer.,Peritonectomy
+C15774,"Breast Cancer, Treatment|Breast Cancer Treatment|Breast Cancer Therapeutic Procedure|Medical or surgical interventions to eradicate breast tumors and/or their metastases.",Breast Cancer Therapeutic Procedure
+C155289,Robot-Assisted Esophagectomy|Robotic Assisted Minimally Invasive Esophagectomy|RAMIE|A minimally-invasive surgical technique that uses a robot is aid in the partial or complete removal of the esophagus.,Robot-Assisted Esophagectomy
+C15915,Tracheoesophageal Puncture|tracheoesophageal puncture|A surgical procedure that creates a fistula between the trachea and esophagus in a patient who has previously undergone a total laryngectomy for the purpose of inserting a voice prosthesis to allow for esophageal speech.,Tracheoesophageal Puncture
+C157897,Knee Replacement|A surgical procedure to replace part or all of a knee joint with an orthopedic prosthesis.,Knee Replacement
+C51667,Bilateral Salpingectomy|Surgery to remove part or all of both fallopian tubes.,Bilateral Salpingectomy
+C51669,Hemimandibulectomy|Surgery to removeone half of the mandible.,Hemimandibulectomy
+C51665,Segmental Mandibulectomy|Surgery to remove a segment of the mandible.,Segmental Mandibulectomy
+C51664,Excision of Mandible|Mandibulectomy|Surgery to remove part or all of the mandible.,Mandibulectomy
+C51660,Abdominal Hysterectomy|Surgical removal of part or all of the uterus via an abdominal approach.,Abdominal Hysterectomy
+C51668,Bilateral Partial Salpingectomy|Surgery to remove part of each of the fallopian tubes.,Bilateral Partial Salpingectomy
+C51666,Partial Excision of Pancreas|Partial Pancreatectomy|PARTIAL PANCREATECTOMY|Surgical removal of part of the pancreas.,Partial Pancreatectomy
+C67295,"POG-8697 Liver Cancer Regimen|Cisplatin-Vincristine-Fluorouracil Liver Cancer Regimen|A regimen consisting of cisplatin, vincristine and fluorouracil, administered with or without surgical resection, used for the treatment of advanced-stage childhood hepatoblastoma.",POG-8697 Liver Cancer Regimen
+C136237,Upper Vaginectomy|The surgical removal of the upper part of the vagina.,Upper Vaginectomy
+C15256,Hysterectomy NOS|hysterectomy|hysterectomy type|Hysterectomy|hysterectomy_type|A surgical procedure to remove the uterine body (partial hysterectomy) or the uterine body and cervix (total hysterectomy).,Hysterectomy
+C15257,Ileostomy|ileostomy|Surgical creation of an external opening into the ileum for fecal diversion or drainage. Loop or tube procedures are most often employed.,Ileostomy
+C15255,Excision of the Hypophysis|Hypophysectomy|Excision of the Pituitary Gland|Excision of the Pituitary Gland+B3297|Pituitectomy|Pituitary Gland Excision|Hypophysis Excision|Hypophysis Cerebri Excision|Surgical removal of part or all of the pituitary gland.,Hypophysectomy
+C70905,Myringotomy|Incision of Eardrum|Surgical incision into the eardrum.,Myringotomy
+C70906,"Myringotomy with Ear Tube Placement|Bilateral myringotomies with tube placement|A surgical procedure where an incision is made through the eardrum, and a plastic or metal tube is inserted.",Myringotomy with Ear Tube Placement
+C15454,Head and Neck Surgery|Any surgery involving a structure in the head and neck region.,Head and Neck Surgery
+C80449,MITRAL VALVE REPAIR|Mitral Valve Repair|Surgery performed for the purpose of repairing stenosis or regurgitation of the mitral valve.,Mitral Valve Repair
+C80448,Percutaneous Aortic Valve Replacement|A procedure performed to replace a narrowed and calcified aortic valve in patients unable to withstand open chest surgery. A bioprosthesis is advanced through the vessels with a catheter up to the diseased native aortic valve. Once the catheter is positioned in the opening of the aortic valve it releases the bioprosthesis at the mid part of the aortic valve.,Percutaneous Aortic Valve Replacement
+C180927,"Regenerative Peripheral Nerve Interface|Regenerative Peripheral Nerve Interface Surgery|RPNI|A surgical procedure to create a structure that acts as a stable, peripheral nerve bioamplifier for control of a prosthetic device. A transected peripheral nerve, or peripheral nerve fascicle, is implanted into a free muscle graft which then undergoes a process of regeneration, revascularization, and reinnervation by the implanted peripheral nerve.",Regenerative Peripheral Nerve Interface Surgery
+C15755,partial mastectomy|Lumpectomy of Breast|Partial Mastectomy|LUMPECTOMY|Lumpectomy|lumpectomy|The surgical removal of a discrete mass.,Lumpectomy
+C62659,Bowel Preparation|Purging and cleansing of fecal and other matter from the bowel to assure subsequent clear evaluation of the bowel or to limit complications due to accidental surgical bowel perforation.,Bowel Preparation
+C92753,"Caesarean Hysterectomy|Cesarean Hysterectomy|The removal of the uterus, after the delivery of the fetus, in the concurrent surgical session.",Cesarean Hysterectomy
+C179434,Estrogen Only Hormone Replacement Therapy|Estrogen only|The use of estrogen in postmenopausal women or to women who have had their ovaries surgically removed.,Estrogen Only Hormone Replacement Therapy
+C107211,"Skin-Sparing Mastectomy|Removal of the breast tissue, nipple, areola, and original biopsy scar, but not the breast skin.",Skin-Sparing Mastectomy
+C15177,Excision of Adrenal Gland|Adrenalectomy|Adrenal Gland Excision|adrenalectomy|Surgical removal of part or all of the adrenal gland.,Adrenalectomy
+C15179,AMPUTATION_TYPE|Amputation|amputation|The surgical removal of all or part of a limb or other appendage.,Amputation
+C157836,Endoscopic Sinus Surgery|A surgical procedure on the nasal sinuses with an endoscope.,Endoscopic Sinus Surgery
+C158030,"Vena Cava Filter|Vena Cava Filter Surgery|A surgical procedure to insert, repair or remove an inferior vena cava filter.",Vena Cava Filter Surgery
+C62741,Biliary Stenting|Surgical placement of a plastic or metal tube into the bile duct to treat bile duct stricture.,Biliary Stenting
+C62742,"Kyphoplasty|A procedure with the intent of expanding a collapsed vertebra. A surgical instrument is introduced into the spine with a balloon that is inflated to expand the bone. Once this instrument is withdrawn, the space created is then filled with bone cement mixture.",Kyphoplasty
+C158008,Therapeutic Skin Surgery|OR Therapeutic Procedures on Skin|A surgical procedure to remove treat disorders of the skin.,Therapeutic Skin Surgery
+C157788,Aortic Valve Surgery|Surgery on the aortic valve in the heart.,Aortic Valve Surgery
+C66899,"pleurodesis|Pleurodesis|Pleurodesis, NOS|PLEURODESIS|A therapeutic surgical procedure in which the pleural space is surgically eliminated by the adherence of the visceral and parietal pleurae.",Pleurodesis
+C92954,Induced Abortion|Induced Abortion Procedure|A surgical or medical procedure that terminates a pregnancy by removing the products of conception.,Induced Abortion Procedure
+C64385,balloon catheter radiation|Balloon Brachytherapy|Balloon Style|MammoSite|A therapeutic procedure involving the insertion of an inflatable balloon catheter filled with radioactive material into a resection cavity in order to deliver radiation to any remaining cancer cells in and around the tumor bed.,Balloon Brachytherapy
+C157837,Endoscopic Submucosal Dissection|A surgical procedure on the gastric tract to remove deep tumors via endoscope.,Endoscopic Submucosal Dissection
+C158016,Total Disc Replacement|A surgical procedure to replace a vertebral disc.,Total Disc Replacement
+C92830,Midline Longitudinal Uterine Incision|A surgical incision line that extends in a midline longitudinal axis of the uterus.,Midline Longitudinal Uterine Incision
+C132070,Diaphragmatic Stripping|Diaphragm Stripping|A surgical procedure that refers to the removal of the diaphragmatic sites affected by cancer.,Diaphragmatic Stripping
+C91851,Transoral Laser Surgery (Glottis)|An endoscopic laser microsurgical laryngeal procedure for patients with early glottis tumors.,Transoral Laser Surgery (Glottis)
+C37932,Birth Control|Contraception|The prevention of conception or impregnation by the use of devices or drugs or surgery.,Contraception
+C175014,External Hemipelvectomy|Unilateral removal of the pelvic girdle by resection of the innominate bone plus amputation of the ipsilateral limb.,External Hemipelvectomy
+C202075,"Transanal Endoscopic Surgery|TES|An endoscopic surgical procedure designed to give transanal access to resecting benign, premalignant, or early malignant lesions in the mid- to proximal rectum. Transanal endoscopic microsurgery (TEM) and transanal endoscopic operation (TEO) are rigid platforms, whereas transanal minimally invasive surgery (TAMIS) is a flexible platform.",Transanal Endoscopic Surgery
+C63334,Interventional Radiology Procedure|A procedure that use medical imaging to guide a minimally invasive surgical procedure to diagnose or treat a condition.,Interventional Radiology Procedure
+C15332,gynecologic surgical procedures|Gynecologic Surgical Procedure|gynecological surgery|Gynecological Surgical Procedure|gynecologic surgery|Surgery performed on the female reproductive system.,Gynecological Surgical Procedure
+C15331,"Ophthalmologic Surgical Procedure|Surgery, Ophthalmological|ophthalmological surgical procedure|eye surgery|Surgery involving the eyes.",Ophthalmologic Surgical Procedure
+C15333,"Urogenital Surgery|Urogenital Surgical Procedure|Surgery, Genitourinary|Genitourinary System Surgical Procedure|Any surgery to the reproductive or urinary system or its parts.",Urogenital Surgical Procedure
+C15337,"thoracotomy|Thoracotomy|incision of Chest Wall|Incision of Thorax|A surgical procedure in which an large incision is made into the chest wall, for the purpose of accessing organs inside the thoracic cavity.",Thoracotomy
+C15330,"digestive system surgical procedure|digestive system operative procedure|gastrointestinal surgical procedure|Surgery, Digestive System|Surgery, Gastrointestinal|operative procedure on the gastrointestinal system|gastrointestinal system operative procedure|OR Gastrointestinal Therapeutic Procedure|operative procedure on the digestive system|Digestive System Surgery|Surgery performed on any part of the digestive system.",Digestive System Surgery
+C15334,Urologic Surgery|Urinary Tract Surgery|Urologic Surgical Procedure|Urological Surgical Procedure|Any surgery performed on any part of the urinary tract or on any part of the male genitalia.,Urologic Surgical Procedure
+C156914,Post-Operative Therapy|Post-operative Therapy|Treatments after surgery with the intention of achieving the best possible surgical outcome.,Post-operative Therapy
+C92827,Lower Uterine Segment Incision|A surgical incision line on the uterus that is transversely cut in relation to the lower uterine segment.,Lower Uterine Segment Incision
+C136238,"Modified Radical Hysterectomy|The surgical removal of the uterus and surrounding structures, including bilateral pelvic lymph nodes, the parametrium, and the upper one-third to one-half of the vagina. The amount of parametria and uterosacral ligament removed with the uterus is less than that removed during a radical hysterectomy.",Modified Radical Hysterectomy
+C116557,"Warm Ischemia|Warm Ischemia Procedure|Warm Ischemia During Surgery|warm ischemia|A surgical procedure during which the blood supply to an organ or tissue is interrupted and then later reestablished, while maintaining the organ at physiologic body temperature.",Warm Ischemia Procedure
+C158026,Uterine Fibroid Embolization|A minimally invasive surgical procedure in which a catheter is inserted into the femoral artery and guided during fluoroscopy to the blood supply of uterine fibroids. An embolic substance is injected into the arteries to block the blood supply of the fibroids.,Uterine Fibroid Embolization
+C96213,"Radical Tympanomastoidectomy|A therapeutic surgical procedure that involves the removal of the posterior and superior walls of the external auditory canal, the remnants of the tympanic membrane, and the middle ear ossicles (except the stapes footplate), resulting in the conversion of these spaces into a common cavity.",Radical Tympanomastoidectomy
+C51493,Epididymectomy|Surgical removal of the epididymis.,Epididymectomy
+C51490,"parotidectomy|Parotidectomy|Parotidectomy, NOS|Surgery involving complete or partial excision of the parotid gland.",Parotidectomy
+C51491,"Total Parotidectomy|Complete Parotidectomy|Parotidectomy, total|Surgery involving complete excision of the parotid gland.",Complete Parotidectomy
+C135732,Colectomy with Diversion|Surgical diversion of the gastrointestinal tract performed in conjunction with a colectomy.,Colectomy with Diversion
+C51676,Cholecystectomy|CHOLECYSTECTOMY|Surgical removal of the gallbladder.,Cholecystectomy
+C51679,Tonsillectomy|Surgical removal of the tonsils.,Tonsillectomy
+C157922,"Minimally Invasive Heart Surgery|Surgical procedures on the heart that are performed through small incisions in the chest, sometimes with a robot assistant.",Minimally Invasive Heart Surgery
+C116464,"Bone Graft Procedure|Bone Graft Surgery|Bone Graft|A surgical procedure to replace missing or severely damaged bone with healthy, viable bone tissue.",Bone Graft
+C114140,Repeat Cesarean Birth|Repeat Caesarean Birth|The surgical delivery of one or more intrauterine fetuses though an abdominal incision in a woman who has had prior cesarean delivery(ies).,Repeat Cesarean Birth
+C202124,Transanal Minimally Invasive Surgery|TAMIS|Transanal endoscopic surgery that is performed using a flexible multichannel laparoscopic port.,Transanal Minimally Invasive Surgery
+C157963,Pulmonary Autograft|Ross Procedure|A surgical procedure in which the diseased portion of the aortic valve is replaced with the pulmonary valve and the pulmonary valve is replaced by a cadaver valve.,Pulmonary Autograft
+C38047,Curative Surgery|Surgery which cures disease.,Curative Surgery
+C38080,Portacath Placement|Port-a-cath Placement|A surgical procedure to implant a subcutaneous venous access port in a central vein.,Portacath Placement
+C91061,Segmental Resection|segmentectomy|segmental resection|SEGMENTECTOMY|Segmentectomy|Resection of a segment of an organ or partial resection of a gland.,Segmentectomy
+C84399,Weight Loss Surgery|Bariatric Surgery|Gastrointestinal Bariatric Surgery|Surgery performed in morbidly obese patients to help promote weight loss. The procedure aims at the reduction of the stomach size and it is usually achieved either with the implantation of a medical device or the removal of part of the stomach.,Bariatric Surgery
+C146803,Minimally Invasive Interval Debulking Surgery|Minimally Invasive|Endoscopic or robotic-assisted cytoreductive surgery performed after primary cytoreduction and between courses of chemotherapy.,Minimally Invasive Interval Debulking Surgery
+C172322,Buccal Mucosal Resection|Surgical removal of the mucosal lining of the inside of the cheek through the mouth.,Buccal Mucosal Resection
+C15762,"laparoscopic-assisted colectomy|Laparoscopic-Assisted Colectomy|Laparoscopic Colectomy|Laparoscopy-Assisted Colectomy|Surgical removal of part or all of the colon, using a laparoscope.",Laparoscopic Colectomy
+C127175,Continent Urinary Diversion|A surgical procedure in which segments of the both small and large intestine are incorporated into the urinary tract to create a pouch that collects the urine.,Continent Urinary Diversion
+C29890,Gastrectomy with Esophagojejunostomy|Surgical removal of the stomach with end to end anastomosis of the esophagus with the duodenum.,Gastrectomy with Esophagojejunostomy
+C29892,Unilateral Oophorectomy|Unilateral Ovariectomy|ovariectomy - unilateral|Surgery to remove one ovary.,Unilateral Oophorectomy
+C29893,"Incomplete Ovariectomy|partial oophorectomy|Ovariectomy, Incomplete|Incomplete Oophorectomy|Surgery that does not remove the entire ovary.  This can be by design or by error.",Incomplete Oophorectomy
+C29894,Thymectomy|Surgical removal of part or all of the thymus gland.,Thymectomy
+C29897,Ovarian Implantation|A surgical procedure for infertility related to tubal factors where the ovary is relocated to within the uterine cavity.,Ovarian Implantation
+C175017,Intercalary Resection|A resection of a diaphyseal segment with the goal of preserving adjacent joints. This may include portions of the metaphysis and/or epiphysis depending on the extent of disease.,Intercalary Resection
+C102763,Tracheloplasty|Cervical Stitch|Cervical Cerclage|A surgical procedure performed to prevent a miscarriage by stitching the opening of the cervix closed.,Cervical Cerclage
+C161002,"Deep Parotidectomy|Parotidectomy, deep|Surgical removal of part or all of the deep lobe of the parotid gland.",Deep Parotidectomy
+C140887,"Tri-incisional Esophagectomy|McKeown Procedure|McKeown Esophagectomy|ME|A type of esophagectomy that involves a right thoracotomy, laparotomy, and left neck incision for creation of a cervical anastomosis. It is appropriate in patients with tumors located above the gastro-esophageal junction up to the level of the clavicles and is the preferred approach for locally advanced esophageal carcinomas.",McKeown Esophagectomy
+C160770,"Vascularized Lymph Node Transfer|VLNT|A surgical treatment for lymphedema. This involves the microsurgical transfer of lymph node-containing tissue to a lymphedematous limb, which works based on the movement of lymphatic fluid from the affected limb into the transferred lymph node and drainage via the newly anastomosed venous route.",Vascularized Lymph Node Transfer
+C60718,Dental Restoration|Replacement or reconstruction of a lost tooth structure.,Dental Restoration
+C116508,Robot-Assisted Endoscopic Surgery|A surgical technique that uses a specially designed robotic system to aid with an endoscopic procedure.,Robot-Assisted Endoscopic Surgery
+C52003,Thrombectomy|thrombectomy|Surgery performed with the purpose of removing a thrombus.,Thrombectomy
+C52004,Brain Lobectomy|Surgical removal of a lobe of the brain.,Brain Lobectomy
+C52000,"Arteriovenous Shunt Procedure|Surgical creation of a connection between an artery and a vein, often done for the purpose of hemodialysis.",Arteriovenous Shunt Procedure
+C52001,Embolectomy|Surgery performed with the purpose of removing an embolus.,Embolectomy
+C52005,Enterostomy|Surgical creation of an opening in the intestine.,Enterostomy
+C52007,"Arthrodesis|Surgical fixation or immobilization of a joint, performed to allow bones to fuse or join together.",Arthrodesis
+C52002,ENDARTERECTOMY|Endarterectomy|Excision of an atheromatous plaque.,Endarterectomy
+C188969,Endoluminal Bypass Sheath Placement|Colovac Placement|Colovac|The intraluminal placement of a sheath during colorectal resection. The sheath suppresses the contact of fecal content with the anastomosis site to improve patient recovery after colorectal surgery while avoiding the need for an ostomy.,Endoluminal Bypass Sheath Placement
+C157789,Arthroscopic Surgery|Any surgical procedure that involves an arthroscope.,Arthroscopic Surgery
+C86074,Hemicolectomy|Surgical removal of approximately half of the colon.,Hemicolectomy
+C127176,Continent Non-Orthotopic Catheterizable Diversion|Continent Catheterizable Diversion|Continent urinary diversion procedure in which the surgically-created pouch requires a catheter to be inserted to drain the urine.,Continent Catheterizable Diversion
+C132068,Cytoreductive Surgery|Cytoreduction|A surgical procedure that refers to the removal of as many malignant cells as possible from an anatomic site affected by cancer.,Cytoreductive Surgery
+C51647,distal pancreatectomy|Distal Pancreatectomy|Surgical removal of the distal part of the pancreas.,Distal Pancreatectomy
+C51648,Thyroidectomy|thyroidectomy|Surgery to remover part or all of the thyroid gland.,Thyroidectomy
+C51641,Patellectomy|Surgical removal of part or all of the patella.,Patellectomy
+C51649,Thyroid Lobectomy|Lobectomy of Thyroid Gland|Unilateral Thyroid Lobectomy|Surgery involving complete excision of a lobe of the thyroid gland.,Thyroid Lobectomy
+C51645,"Myomectomy|Surgical removal of part of the uterine body, frequently performed as a treatment for leiomyomas.",Myomectomy
+C51643,Excision of Pericardium|Pericardiectomy|Surgical removal of all or part of the pericardium.,Pericardiectomy
+C51646,nephroureterectomy|Nephroureterectomy|ureteronephrectomy|Ureteronephrectomy|Surgical removal of a kidney and its ureter.,Nephroureterectomy
+C114139,Primary Caesarean Birth|Primary Cesarean Birth|The first surgical delivery of one or more intrauterine fetuses though an abdominal incision in a woman without prior cesarean delivery.,Primary Cesarean Birth
+C19051,"Surgery, Neonatal Pediatric|Surgery on neonates","Surgery, Neonatal Pediatric"
+C93317,Autologous Reconstruction|Tissue Flap Reconstruction|Autogenous Reconstruction|Tissue Flap Breast Reconstruction|Autologous Breast Reconstruction|tissue flap reconstruction|Breast reconstruction that uses tissues taken from other parts of the individual's body.,Tissue Flap Breast Reconstruction
+C15290,surgical construction of a stoma|Ostomy|ostomy|Surgical creation of an opening in an organ.,Ostomy
+C15294,Pancreas Excision|Excision of the Pancreas|Pancreatectomy|pancreatectomy|Surgical removal of part or all of the pancreas.,Pancreatectomy
+C15293,pancreas grafting|Pancreas Transplantation|The surgical transfer of a pancreas from one individual to another.,Pancreas Transplantation
+C191933,Medical Abortion|Non-surgical Abortion|A non-surgical procedure that uses medicine to terminate a pregnancy.,Medical Abortion
+C46088,CESAREAN SECTION|Abdominal Delivery|Caesarean Section|Cesarean Delivery|Caesarean Birth|Cesarean Section|Cesarean Birth|C-Section|Surgical delivery of one or more intrauterine fetuses though an abdominal incision.,Cesarean Section
+C94470,"radical hysterectomy|Radical Hysterectomy|The surgical removal of the uterus and surrounding structures, including bilateral pelvic lymph nodes, the parametrium, and the upper one-third to one-half of the vagina.",Radical Hysterectomy
+C87068,circumcision|Male Circumcision|Circumcision|Surgical removal of the penile foreskin.,Male Circumcision
+C157915,MammoSite Brachytherapy|Breast Balloon Brachytherapy|Breast Brachytherapy|Balloon Brachytherapy|A method for brachytherapy that uses an implanted catheter to deliver a radioactive seed into the breast site. During a lumpectomy procedure a catheter with a balloon tip is temporarily implanted into the site where the tumor was removed. After surgery a radioactive seed is fed through the catheter to the tumor site.,MammoSite Brachytherapy
+C160801,"Procrit Regimen|Epoetin Alfa Regimen|Epogen Regimen|A regimen consisting of epoetin alfa that may be used in the management of anemia secondary to chemotherapy, HIV infection, or chronic kidney disease (CKD); and in the prevention of anemia in certain patients undergoing elective non-cardiac surgical procedures.",Epoetin Alfa Regimen
+C92774,Episiotomy|A surgical widening of the introitus by cutting into the musculature of the maternal perineum with a linear midline or oblique incision so as to facilitate vaginal childbirth.,Episiotomy
+C157649,Type II Hemipelvectomy|Hemipelvectomy Type II|A hemipelvectomy with the resection confined to the periacetabulum.,Hemipelvectomy Type II
+C113716,Anterior Resection of Rectum|Low Anterior Resection|LOW ANTERIOR RESECTION|Lower Anterior Rectal Resection|LAR|Resection of the rectum for cancer through an incision in the lower abdomen.,Low Anterior Resection
+C15724,inguinal orchiectomy|Inguinal Orchiectomy|Surgical removal of a testis through an inguinal approach.,Inguinal Orchiectomy
+C165178,Endorectal Endoscopic Tumor Resection|Endorectal Surgery|Endo Rectal Tumor Resection|Endorectal Tumor Resection|The use of an endoscope to guide the surgical removal of tumor and any surrounding tissue located inside the rectum.,Endorectal Tumor Resection
+C165722,"Lattice-SBRT|Lattice Radiotherapy|Lattice Stereotactic Body Radiation Therapy|SBRT Delivered with Lattice Radiotherapy|LRT|SBRT-LRT|A technique for delivering heterogeneous doses of radiation to voluminous tumors not amenable to surgery. Built from a conventional two-dimensional grid, lattice radiation therapy utilizes three-dimensional radiation allowing the delivery of higher doses of radiation to small spheres, also called vertices, inside bulky tumors while limiting exposure to surrounding healthy tissue.",Lattice Stereotactic Body Radiation Therapy
+C140885,Robot Assisted|Navigation and Robotics|Robotic Surgery|Robot-Assisted Surgery|A surgical technique that uses a specially designed robotic system to aid with the surgical procedure.,Robot-Assisted Surgery
+C157859,Forehead Lift|A plastic surgery procedure in which excess skin is removed from the forehead to create a more youthful appearance.,Forehead Lift
+C96172,Revision Hammer Toe Surgery|A therapeutic surgical procedure to reverse a hammer toe deformity.  It involves bone removal and placement of special pins.,Revision Hammer Toe Surgery
+C96171,Bunionectomy|A therapeutic surgical procedure to remove a bunion.,Bunionectomy
+C91830,Central Hepatectomy|Mesohepatectomy|Central Liver Resection|A therapeutic surgical procedure to remove liver cancers located at the central segment of the liver. It involves the resection of the central hepatic segment with the left and right segments remaining intact.,Central Hepatectomy
+C91835,Hyperthermic Intraperitoneal Chemotherapy|HIPEC|A procedure performed in combination with abdominal surgery for cancer that has spread to the abdomen. It involves the infusion of a heated chemotherapy solution that circulates into the abdominal cavity.,Hyperthermic Intraperitoneal Chemotherapy
+C91834,Fundoplication|A therapeutic surgical procedure to treat gastroesophageal reflux disease and hiatus hernia. It involves the wrapping of the fundus of the stomach around the lower esophagus to strengthen the lower esophageal sphincter.,Fundoplication
+C91831,Completion Pneumonectomy|A surgical procedure involving the removal of the entire remaining lung tissue following partial lung resection.,Completion Pneumonectomy
+C91839,"Supracricoid Laryngectomy|A conservation laryngeal surgery involving the resection of the true and false vocal cords, both paraglottic spaces, and the thyroid cartilage. In some cases the preepiglottic space and the epiglottis are also removed.",Supracricoid Laryngectomy
+C91837,"pelvic exenteration|Pelvic Exenteration|A major surgical procedure involving the removal of all the contents of the pelvic cavity, including reproductive organs, bladder, rectum, and anus. It is performed for cancers of the pelvic cavity organs that have not responded to other treatment options.",Pelvic Exenteration
+C91838,"Sigmoidectomy|Colorectal Resection|SIGMOIDECTOMY|Colon Resection, Sigmoid Extended|Sigmoid Colectomy|A surgical procedure involving the partial or complete resection of the sigmoid colon.",Sigmoidectomy
+C200356,Sectorectomy|Surgical excision of a sector of the liver.,Sectorectomy
+C158011,Thoracic Aortic Aneurysm Open Repair|A surgical procedure to treat a thoracic aortic aneurysm via the traditional open incision method.,Thoracic Aortic Aneurysm Open Repair
+C15279,"Radical Mastectomy|Halsted Radical Mastectomy|Halsted radical mastectomy|radical mastectomy|RADICAL MASTECTOMY|The surgical removal of one or both breasts, including the areola, nipple, axillary lymph nodes, and pectoral muscles.",Radical Mastectomy
+C15278,"modified radical mastectomy|Modified Mastectomy|MODIFIED RADICAL MASTECTOMY|Modified Radical Mastectomy|The surgical removal of one or both breasts, including the areola, nipple, and the majority of the axillary lymph nodes, but sparing the pectoralis major muscle.",Modified Radical Mastectomy
+C15272,LOBECTOMY|Lobectomy|lobectomy|Surgical removal of a lobe of an organ.,Lobectomy
+C15274,Lung Transplant|Lung Transplantation|lung grafting|The surgical transfer of one or both lungs from one individual to another.,Lung Transplantation
+C15277,Mammectomy|Mastectomy|mastectomy|Surgical removal of the breast.,Mastectomy
+C128098,Maximal Debulking|No macroscopic residual tumor after cytoreductive surgery.,Maximal Debulking
+C157778,Abdominal Aneurysm Open Repair|A surgical procedure in which the abdomen is surgically incised (as opposed to laparoscopic intervention) and an aneurysm in the abdominal aorta is repaired in open view.,Abdominal Aneurysm Open Repair
+C135733,Bypass of Impending Intestinal Obstruction|Surgical bypass of an impending intestinal obstruction.,Bypass of Impending Intestinal Obstruction
+C160866,Interval Debulking Surgery|IDS|Debulking surgery that is performed after neoadjuvant chemotherapy or induction chemotherapy and is followed by additional adjuvant chemotherapy of the same type.,Interval Debulking Surgery
+C126387,Laparoscopically Assisted Vaginal Hysterectomy|Laparoscopically Assisted Vaginal Hysterectomy (LAVH)|LAVH|A surgical procedure that uses a laparoscope to guide the removal of the uterus and/or Fallopian tubes and ovaries through the vagina.,Laparoscopically Assisted Vaginal Hysterectomy
+C158025,Tumor Ablation Therapies|Tumor Ablation Therapy|A minimally invasive surgical procedure to treat a solid cancer that uses a probe in conjunction with radiology guidance to burn a tumor.,Tumor Ablation Therapy
+C199308,Central Pancreatectomy|Surgical removal of the neck and proximal body of the pancreas.,Central Pancreatectomy
+C157852,Eyelid Reconstruction|A surgical procedure to remodel the eyelid for cosmetic reasons or to treat an eyelid defect.,Eyelid Reconstruction
+C16194,"Preoperative Endocrine Therapy|Short term endocrine therapy, prior to surgery, to ""down-stage"" primary breast cancer in order to increase the rate of breast-conserving surgery.  (from JMCC 7:557-562, 2000 via Medscape)",Preoperative Endocrine Therapy
+C142774,Hyperfractionated Accelerated Radiation Delivered with Integrated Neck Surgery|HARDWINS|The integration of planned neck surgery subsequent to the delivery of hyperfractionated accelerated radiation.,Hyperfractionated Accelerated Radiation Delivered with Integrated Neck Surgery
+C15402,cone biopsy|Conization of Uterine Cervix|Conization of Cervix|Cone Biopsy of Cervix|Conization|conization|Surgical removal of a cone-shaped portion of tissue from the uterine cervix.,Conization
+C15401,Retropubic Prostatectomy|retropubic prostatectomy|The surgical removal of all or part of the prostate gland through a lower abdominal (retropubic) incision.,Retropubic Prostatectomy
+C15404,Mediastinotomy|incision of the mediastinum|A surgical procedure in which an opening is made into the mediastinum.,Mediastinotomy
+C94458,"Prophylactic Surgery|prophylactic surgery|Any surgical procedure undertaken prior to the occurrence of a disease/disorder, the goal of which is to prevent the disease/disorder from developing.",Prophylactic Surgery
+C131331,Therapeutic Ischemia|Ischemia Procedure|Ischemia|A surgical procedure during which the blood supply to an organ or tissue is interrupted and then later reestablished.,Ischemia Procedure
+C160627,"Implant Surgery after Expanders|Tissue Expander Followed by Implant|Tissue Expander-Implant Breast Reconstruction|A method of breast reconstruction. During the mastectomy procedure a tissue expander is implanted beneath the chest wall muscle. Over a period or weeks or months the volume of the implant is increased, causing the overlying muscle and skin to stretch. Later, the expander is removed and replaced by a permanent breast implant.",Tissue Expander-Implant Breast Reconstruction
+C94466,Trachelectomy|Cervicectomy|trachelectomy|cervicectomy|The surgical removal of the uterine cervix.,Cervicectomy
+C94464,Prostatocystectomy|cystoprostatectomy|prostatocystectomy|The surgical removal of the bladder and the prostate gland.,Prostatocystectomy
+C94463,vaginectomy|Vaginectomy|The surgical removal of all or part of the vagina.,Vaginectomy
+C94469,Unilateral Salpingo-oophorectomy|unilateral salpingo-oophorectomy|The surgical removal of either the left or right ovary and its corresponding fallopian tube.,Unilateral Salpingo-oophorectomy
+C94461,metastasectomy|METASTASECTOMY|Metastasectomy|The surgical removal of metastases.,Metastasectomy
+C15647,Chamberlain procedure|anterior mediastinotomy|Anterior Mediastinotomy|Surgical opening of the anterior mediastinum.,Anterior Mediastinotomy
+C202126,"Defect Closure|The repair of a congenital, traumatic or surgical wound.",Defect Closure
+C28139,Decortication|decortication|Surgical excision of a restrictive fibrinous layer overlying an organ or tissue as a result of pathologic inflammatory conditions.,Decortication
+C80434,"Insertion of a permanent pacemaker|Pacemaker Placement|A surgical procedure in which a small, battery-powered device is placed in the chest wall to transmit electrical impulses to the heart muscles to stimulate contraction.",Pacemaker Placement
+C25351,Reconstruction|RECONSTRUCTIVE SURGERY|RECONSTRUCTION_TYPE|Reconstructive Surgery|reconstructive surgery|Surgical restoration of function or form of a part.,Reconstructive Surgery
+C80435,"Implantable Cardioverter Defibrillator Procedure|Implantable Cardioverter-Defibrillators|Implantation of a cardioverter-defibrillator performed|Implantable Cardioverter-Defibrillator Placement|IMPLANTABLE CARDIOVERTER DEFIBRILLATOR|ICD|A surgical procedure in which a small, battery-powered device is placed in the chest wall to detect arrhythmias and correct them by delivering a jolt of electricity.",Implantable Cardioverter-Defibrillator Placement
+C80436,CARDIAC RESYNCHRONIZATION THERAPY|Biventricular Cardiac Pacemaker Procedure|Cardiac Resynchronization Therapy|CRT|A surgical procedure in which a pacemaker is implanted to re-coordinate the electrical activity of the right and left ventricles in patients with heart failure.,Cardiac Resynchronization Therapy
+C157873,Heller Myotomy|Surgical incision made in the esophageal sphincter to allow easier passage of food and liquids into the stomach.,Heller Myotomy
+C51928,Partial Nephrectomy|Nephron Sparing Surgery|partial nephrectomy|NSS|The surgical removal of a portion of a kidney.,Partial Nephrectomy
+C51925,Left Salpingo-Oophorectomy|Surgical removal of the left fallopian tube and left ovary.,Left Salpingo-Oophorectomy
+C51921,Subtotal Thyroidectomy|Partial Thyroidectomy|Surgery involving partial excision of the thyroid gland.,Partial Thyroidectomy
+C51924,Complete Excisioin of Colon|TOTAL COLECTOMY|Total Colectomy|Surgical removal of the entire colon.,Total Colectomy
+C51926,Right Salpingo-Oophorectomy|Surgical removal of the right fallopian tube and right ovary.,Right Salpingo-Oophorectomy
+C157807,Carotid Endarterectomy|A surgical procedure to remove plaque from the carotid arteries.,Carotid Endarterectomy
+C15226,dilation and curettage|dilatation and curettage|Dilation and Curettage Procedure|Dilation and Curettage of the Uterus|Dilation and Curettage|D and C|D&C|A surgical scraping and removal of the inner lining of the uterus through direct dilation of the uterine cervix.,Dilation and Curettage
+C15471,"Replacement Therapy|Administration of a body substance to compensate for the loss, as from disease or surgery, of a gland or tissue that would normally produce the substance.",Replacement Therapy
+C51934,Complete Excision|Surgical removal of an entire lesion as confirmed by pathology. Surgical margins are clear.,Complete Excision
+C51931,Ganglionectomy|The surgical removal of a ganglion.,Ganglionectomy
+C51937,Amputation of Foot|The surgical removal of all or part of the foot.,Amputation of Foot
+C51933,Pancreaticoduodenectomy|Pancreatoduodenectomy|Surgical excision of all or part of the pancreas and duodenum.,Pancreaticoduodenectomy
+C51935,"Reduction Mammoplasty, Bilateral|Bilateral Reduction Mammoplasty|Surgery to reduce the size of both breasts.",Bilateral Reduction Mammoplasty
+C51938,Transmetatarsal Amputation of Foot|A surgical procedure in which all or part of the distal foot is removed distal to the tarsometatarsal joint(s).,Transmetatarsal Amputation of Foot
+C15623,"intraoperative radiation therapy|Radiotherapy - intraoperative control (procedure)|Intraoperative Radiotherapy|radiotherapy, intraoperative|Intraoperative Radiation Therapy|IORT|The use of any form of radiation therapy during a surgical procedure.",Intraoperative Radiation Therapy
+C15236,Gastrectomy|Gastric Resection|gastrectomy|Surgical removal of part or all of the stomach.,Gastrectomy
+C159453,Endoscopic Resection|Surgical resection using endoscopy.,Endoscopic Resection
+C153341,"Transabdominal Resection|Surgery comprising either abdominoperineal resection, low anterior resection, or coloanal anastomosis with total mesorectal excision.",Transabdominal Resection
+C119012,Hepaticojejunostomy|A reconstructive surgical procedure involving the anastomosis of the hepatic duct to the jejunum.,Hepaticojejunostomy
+C168093,"Valve Replacement|Valve replacement|Surgery performed with the purpose of replacing a degenerated, calcified, malformed, dysfunctional, etc. cardiac valve with a bioprosthetic, homograft, or autograft valve.",Valve Replacement
+C131680,Partial Resection|Subtotal Resection|Incomplete Resection|Surgical removal of a part of a lesion; some portion of the lesion is detectable on post-operative evaluation.,Partial Resection
+C51888,"Incidental Appendectomy|Surgical removal of the vermiform appendix, performed incidentally to another primary surgical procedure.",Incidental Appendectomy
+C51885,Shaving Procedure|SHAVE EXCISION|Shave Excision|A surgical procedure where thin slices are remove with or as if with a plane.,Shave Excision
+C51887,Subtotal Colectomy|Partial Colectomy|Partial Excision of Colon|Partial Resection of Colon|open colectomy|Surgical removal of part of the colon.,Partial Colectomy
+C51889,Supraglottic Laryngectomy|supraglottic laryngectomy|Surgical removal of the portion of the larynx superior to the true vocal cords.,Supraglottic Laryngectomy
+C51886,Maxillary Antrostomy|Surgical creation of an opening into the maxillary antrum.,Maxillary Antrostomy
+C157876,Hip Replacement|A surgical procedure to replace part or all of a hip joint with an orthopedic prosthesis.,Hip Replacement
+C64790,Cisplatin-Doxorubicin|Cisplatin and Doxorubicin|Doxorubicin-Cisplatin Regimen|Cisplatin/Doxorubicin|Cisplatin/Doxorubicin Regimen|A regimen consisting of doxorubicin and cisplatin used for the treatment of malignant mesothelioma; also used with or without surgical resection for the treatment of childhood hepatoblastoma.,Cisplatin/Doxorubicin Regimen
+C157742,Valvular Surgery|Surgery to repair any of the valves of the heart.,Valvular Surgery
+C116506,Image-Guided Surgery|An operative technique that uses real time correlation of the operative field with preoperative images in order to establish the precise location of surgical instruments in relation to surrounding anatomical structures.,Image-Guided Surgery
+C182121,Brain Metastasectomy|Metastasectomy of Brain|Surgical removal of a metastatic brain lesion.,Brain Metastasectomy
+C159450,Partial Penectomy|Surgical removal of part of the penis.,Partial Penectomy
+C157955,Peroral Endoscopic Myotomy|POEM|Surgical incisions made in the esophagus via an endoscopic procedure.,Peroral Endoscopic Myotomy
+C99546,"Cardiac Valve Procedure|Heart Valve Surgery|HEART VALVE PROCEDURE|Surgical replacement and/or repair of a cardiac valve, by any approach. This includes percutaneous valve procedures and valvuloplasty.",Cardiac Valve Procedure
+C79978,Jejunostomy|Surgical creation of an external opening into the jejunum.,Jejunostomy
+C48184,"Retroperitoneal Lymph Node Dissection|RPLND|The surgical removal of retroperitoneal lymph nodes from the abdominal cavity. The surgery is a therapeutic treatment for testicular cancer, performed after (orchiectomy) or testicular removal. The surgery is recommended for men who are at an increased risk of metastasis, or who decline other treatment options such as radiation or chemotherapy.",Retroperitoneal Lymph Node Dissection
+C158013,Tongue Surgery|A surgical procedure to treat disorders or abnormalities of the tongue.,Tongue Surgery
+C157858,Fistula Repair|A surgical procedure to repair a pathologic communication between two areas that should not be communicating.,Fistula Repair
+C157900,Laparoscopic Nissen Fundoplication|A surgical procedure in which a portion of the upper stomach is wrapped around the lower esophageal sphincter to reinforce it and prevent reflux.,Laparoscopic Nissen Fundoplication
+C116651,"Transurethral Resection of Bladder Tumor|Transurethral resection (TURBT)|TRANSURETHRAL RESECTION OF BLADDER TUMOR|TURBT|A surgical procedure used to treat bladder tumors, during which a resectoscope is passed through the urethra and into the bladder.",Transurethral Resection of Bladder Tumor
+C80451,Ventricular Aneurysm Resection|VENTRICULAR ANEURYSM RESECTION|Cardiac surgical procedure performed for the removal of an aneurysm from the ventricular wall.,Ventricular Aneurysm Resection
+C80452,Ventricular Assist Device Placement|A surgical procedure in which a mechanical pump is implanted to enhance the function of the left or right heart ventricle.,Ventricular Assist Device Placement
+C157861,Gastric Bypass for Esophagus Disorders|Surgery on the stomach to aid in the treatment of an esophageal disorder.,Gastric Bypass for Esophagus Disorders
+C172324,"Total Maxillectomy|Radical Maxillectomy|Surgical removal of the entire maxilla, hard palate and orbital floor on one side of the face.",Total Maxillectomy
+C201126,Rectal Surgery|A surgical procedure performed on the rectum.,Rectal Surgery
+C86923,Thoracoplasty|Surgical removal of a rib to gain access during surgery or to collapse the chest wall and a diseased lung.,Thoracoplasty
+C158024,Tummy Tuck|A surgical procedure to remove excess skin and fat from the abdomen.,Tummy Tuck
+C157878,Hybrid Surgical-Catheter Ablation|A combination of catheter ablation with thorascopic surgery to treat atrial fibrillation that is resistant to other treatments.,Hybrid Surgical-Catheter Ablation
+C157824,"Colorectal Cancer Surgery|Any of a number of surgical procedures that can be done on the colon, rectum and/or anus.",Colorectal Cancer Surgery
+C46070,Contralateral Prophylactic Mastectomy|CPM|Surgical removal of a non-diseased breast along with a cancerous one to reduce the risk of future breast carcinoma.,Contralateral Prophylactic Mastectomy
+C46072,bilateral prophylactic mastectomy|Bilateral Prophylactic Mastectomy|Prophylactic Bilateral Mastectomy|BPM|Surgical removal of both non-diseased breasts with the goal of preventing breast carcinoma.,Bilateral Prophylactic Mastectomy
+C51996,Elective Surgery|Elective Surgical Procedure|ELECTIVE|Surgery that may be scheduled or undertaken by choice.,Elective Surgical Procedure
+C51997,Ambulatory Surgical Procedure|A surgical procedure performed on an outpatient basis. It may be hospital-based or performed in an office or surgicenter.,Ambulatory Surgical Procedure
+C51998,"aortocoronary bypass|CORONARY ARTERY BYPASS GRAFT|Coronary Artery Bypass Surgery|Heart Bypass|Aortocoronary Bypass|Coronary Artery Bypass Graft|Coronary Artery Bypass Grafting|coronary artery bypass|Coronary Artery Bypass|Coronary Artery Bypass Graft Surgery|CAB|CABG|Surgery performed to bypass partially or completely occluded coronary arteries, thereby increasing the blood supply of the heart.",Coronary Artery Bypass Surgery
+C51687,Appendectomy|appendectomy|Surgical removal of the vermiform appendix.,Appendectomy
+C51680,Wedge Resection of Tongue|Surgery involving removal of a wedge-shaped portion of the tongue.,Wedge Resection of Tongue
+C51684,Tonsillectomy with Adenoidectomy|Surgical removal of the tonsils and adenoids.,Tonsillectomy with Adenoidectomy
+C51681,"Laparoscopic Cholecystectomy|Surgical removal of the gallbladder,using a laparoscope.",Laparoscopic Cholecystectomy
+C157856,Femoral Popliteal Bypass|Fem-Pop Bypass|A surgical procedure to treat a diseased femoral artery in which a section of another blood vessel is sewn to the femoral artery to bypass the diseased area.,Femoral Popliteal Bypass
+C116653,"Pancreatic Surgical Procedure|Pancreatic Surgery|A surgical procedure that involves the removal of the head, middle, distal pancreas or the entire pancreas. It is usually performed for the excision of pancreatic tumors.",Pancreatic Surgical Procedure
+C178422,"Pleurodesis, Talc|Talc Poudrage|Talc Pleurodesis|A surgical procedure in which talc is insufflated into the pleural space during thoracoscopy to promote the adhesion of the visceral and parietal layers of the pleura as a treatment for recurring pleural effusion.",Talc Poudrage
+C150660,Laryngopharyngectomy|Surgery involving the complete or partial excision of the larynx and pharynx.,Laryngopharyngectomy
+C157969,Reconstructive Plastic Surgery|A surgical procedure to reconstruct a damaged or deformed part of the body to improve function or aesthetics.,Reconstructive Plastic Surgery
+C62752,Vertebroplasty|vertebroplasty|A nonsurgical method for the repair of vertebral fractures and compression due to osteoporosis in which a glue-like material is inserted into the center of the collapsed spinal vertebra in order to stabilize and strengthen the crushed bone.,Vertebroplasty
+C20985,"Ablation, NOS|Local Ablative Therapy|Local Ablation Therapy|Catheter Ablation|Ablation Therapy|ABLATION|Ablation|ablation|Removal, separation, detachment, extirpation, or eradication of a body part, pathway, or function by surgery, chemical destruction, morbid process, or noxious substance.",Ablation Therapy
+C136288,Radical Trachelectomy|Surgical removal of the uterine cervix and pelvic lymph nodes.,Radical Trachelectomy
+C91826,"Abdomino-perineal Resection of Rectum|abdominoperineal resection|Abdominal Perineal Resection|Abdominoperineal Resection|APR|A therapeutic surgical procedure in which the anus, rectum, part of the sigmoid colon, and the regional lymph nodes are removed through abdominal and perineal incisions.",Abdominoperineal Resection
+C91828,BILOBECTOMY|Right Lung Bilobectomy|Bilobectomy|A therapeutic surgical procedure involving the removal of two lobes of the right lung.,Bilobectomy
+C91827,Ampullectomy|A therapeutic endoscopic procedure performed to remove adenomas from the ampulla of Vater. It involves the excision of the ampulla of Vater and the implantation of the common bile duct and pancreatic main duct into the wall of duodenum.,Ampullectomy
+C51788,Partial Omentectomy|Partial Resection of Omentum|Partial resection of the omentum.,Partial Omentectomy
+C51781,Total Hepatectomy|Surgical removal of the entire liver.,Total Hepatectomy
+C51784,"Vaginal Hysterectomy|Hysterectomy, Vaginal|A surgical procedure to remove the uterine body and cervix, via the vaginal approach.",Vaginal Hysterectomy
+C51783,Proctectomy|Resection of Rectum|Surgical removal of the rectum.,Resection of Rectum
+C51785,Excision of Nerve|Neurectomy|The surgical removal of all or part of one or more nerves.,Neurectomy
+C51786,Selective Neck Dissection of Cervical Lymph Nodes|A surgical procedure in which the fibrofatty contents of the neck are removed in patients with clinically negative nodal disease in which there is a high risk of occult metastases.,Selective Neck Dissection of Cervical Lymph Nodes
+C51780,Resection of Ileum|Excision of Ileum|Ileectomy|Surgical removal of part or all of the ileum.,Ileectomy
+C51789,Resection of Clavicle|Surgical removal of part or all of the clavicle.,Resection of Clavicle
+C51787,omentectomy|Omentectomy|Resection of Omentum|Epiploectomy|Partial or complete resection of the omentum.,Omentectomy
+C51791,Craniectomy|Surgery to remove a portion of the cranium.,Craniectomy
+C51793,"Ileocolectomy|Surgical removal of part or all of the ileum, and part or all of the colon.",Ileocolectomy
+C139568,"Tunneled Pleural Catheter Drainage|A surgical procedure in which a hollow, flexible tube is placed in the thoracic cavity and exits the body through a tunneled path under the skin.",Tunneled Pleural Catheter Drainage
+C157931,Nasal Surgery|Surgery on the nose or nasal passages.,Nasal Surgery
+C157941,"Oculoplastic Surgery|Surgery to the orbit, eyelids, tear ducts and face.",Oculoplastic Surgery
+C157923,Minimally Invasive Joint Replacement Surgery|Surgery to replace a joint that is performed that use smaller incisions and less cutting than a traditional surgery for replacement.,Minimally Invasive Joint Replacement Surgery
+C113727,"Transurethral Incision of Bladder Neck|Transurethral Incision of the Prostate|Transurethral Incision of the Bladder Neck|TIBN|TUIP|A surgical procedure performed in patients with benign prostatic hyperplasia.  An instrument is inserted in the urethra that generates electric current or laser beam, which create incisions in the bladder neck. The incisions result in decreased resistance to the flow of the urine out of the urinary bladder.",Transurethral Incision of the Prostate
+C94439,Transoral Robotic Surgery|transoral robotic surgery|TORS|A minimally invasive procedure in which a surgeon performs surgical neck procedures through the mouth using a robotic surgical system.,Transoral Robotic Surgery
+C157911,"OR Lower GI Therapeutic Procedures|Lower GI Therapeutic Surgical Procedures|Lower Gastrointestinal Therapeutic Surgical Procedure|Any surgical treatments on the bowel, which includes the duodenum, jejunum and the ileum.",Lower Gastrointestinal Therapeutic Surgical Procedure
+C140886,Ivor Lewis Esophagectomy|ILE|A type of esophagectomy where an esophageal tumor is removed through an abdominal incision and a right thoracotomy. The esophagogastric anastomosis is located in the upper chest.,Ivor Lewis Esophagectomy
+C127818,"Cryoballoon Ablation Therapy|An image-guided, minimally invasive surgical technique that uses a balloon-tipped catheter to deliver cryogenic energy to targeted tissue, resulting in cell death secondary to cryogenic injury.",Cryoballoon Ablation Therapy
+C15267,Laryngectomy|laryngectomy|Surgery to remove part or all of the larynx.,Laryngectomy
+C157847,Esophagus Resection|A surgical procedure to remove part of the esophagus.,Esophagus Resection
+C51761,"Total Abdominal Hysterectomy with Bilateral Salpingo-Oophorectomy|Surgical removal of all of the uterus, and the right and left fallopian tubes, and the right and left ovaries.",Total Abdominal Hysterectomy with Bilateral Salpingo-Oophorectomy
+C51762,Total Thyroidectomy|Surgery involving the complete excision of the thyroid gland.,Total Thyroidectomy
+C51765,"Bilateral Salpingectomy with Oophorectomy|bilateral salpingo-oophorectomy|Surgery to remove both fallopian tubes, as well as both ovaries.",Bilateral Salpingectomy with Oophorectomy
+C51769,Excision of Lipoma|Lipectomy|The surgical removal of a lipoma.,Excision of Lipoma
+C158017,Total Shoulder Replacement|Surgical replacement of the shoulder joint with a metal ball attached to a stem and a plastic socket.,Total Shoulder Replacement
+C158020,Transmyocardial Revascularization|The use of a laser to create channels directly into the heart muscle to encourage vascularization and treat severe coronary artery disease in those individuals who are not considered good candidates for standard bypass surgery.,Transmyocardial Revascularization
+C106078,"Mesh Brachytherapy|An internal radiation treatment technique in which a piece of thin, flexible mesh made of vicryl and implanted with radioactive seeds is surgically attached to target tissue where it emits a low dose of radiation over a prolonged period of time.",Mesh Brachytherapy
+C157947,Parathyroid Surgery|A surgical procedure to treat disorders of the parathyroid gland.,Parathyroid Surgery
+C157809,CATARACT SURGERY|Cataract Surgery|A surgical procedure to remove cataracts from the eyes.,Cataract Surgery
+C157918,Maximandibular Advancement Surgery|Maxillomandibular Advancement|Surgery to reposition the bones of the upper and lower jaw to relieve airway obstruction.,Maximandibular Advancement Surgery
+C157925,Mohs Surgery for Non-Melanoma|Surgical removal of non-melanoma cancer in which the skin is removed one layer at a time followed by microscopic evaluation for cancer cells. Successive layers are removed whenever cancer cells are found in the previous layer.,Mohs Surgery for Non-Melanoma
+C157853,Facelift|A surgical procedure to remove excess skin from the face to create a more youthful appearance.,Facelift
+C160865,Primary Debulking Surgery|PDS|Debulking surgery undertaken as the first treatment modality.,Primary Debulking Surgery
+C157784,Ambulatory Anorectal Surgery|Outpatient surgery on the anus/rectal area.,Ambulatory Anorectal Surgery
+C118359,Endoresection|A surgical technique used for the resection of posteriorly located uveal melanomas without ciliary body involvement via pars plana vitrectomy.,Endoresection
+C15284,"nephrectomy|Nephrectomy|A surgical procedure to completely or partially remove a kidney. With a complete nephrectomy, the attached adrenal gland, perinephric fat, and regional lymph nodes are often removed as well. With a partial nephrectomy, the removed tissue contains the tumor and a rim of normal renal parenchyma only.",Nephrectomy
+C15280,"Breast Conservation Treatment|Breast-Conserving Surgery|breast-conserving surgery|Breast Conserving Surgery/Lumpectomy|breast-sparing surgery|BCS|BCT|Breast conservation treatment is defined as excision of the primary tumor and adjacent breast tissue, followed by radiation therapy.  This procedure is also referred to as lumpectomy, segmental mastectomy, or partial mastectomy. (from Consensus Statements: Treatment of Early-stage Breast Cancer, 1990)",Breast Conservation Treatment
+C15281,"simple mastectomy|total mastectomy|Simple Mastectomy|Total Mastectomy|A surgical procedure involving the removal of the entire breast tissue, nipple and a portion of the overlying skin, while leaving the axillary contents intact.",Total Mastectomy
+C15288,Male Castration|orchiectomy|Male Gonadectomy|orchidectomy|Orchiectomy|Testis Removed|Castration|Surgical removal of one or both testicles.,Orchiectomy
+C157984,Skull Base Surgery|A surgical procedure to treat a disorder or remove a cancer at the base of the skull.,Skull Base Surgery
+C150661,Total Laryngopharyngectomy|Surgical removal of the entire larynx and pharynx.,Total Laryngopharyngectomy
+C187209,Open Distal Pancreatectomy|Removal of the body or tail of the pancreas through an incision that allows for direct visualization of the entire surgical field.,Open Distal Pancreatectomy
+C51899,cystoprostatectomy|Cystoprostatectomy|Radical Cystoprostatectomy|The simultaneous surgical resection of the urinary bladder and prostate gland with pelvic lymphadenectomy.,Radical Cystoprostatectomy
+C51891,"Tympanomastoidectomy|Surgery involving the complete or partial excision of the typanic membrane, and complete or partial removal of the mastoid process.",Tympanomastoidectomy
+C51893,"Laparoscopic Appendectomy|Surgical removal of the vermiform appendix, using a laparoscope.",Laparoscopic Appendectomy
+C51896,Excision Pelvic Lymph Nodes|pelvic lymphadenectomy|Pelvic Lymph Node Dissection|Pelvic Lymphadenectomy|Surgical removal of one or more pelvic lymph nodes.,Pelvic Lymphadenectomy
+C51892,Excision of Lesion of Skin|The surgical removal of a skin lesion.,Excision of Lesion of Skin
+C51898,"Intranasal Ethmoidectomy|Surgical removal of part of the ethmoid bone, using an intra-nasl approach.",Intranasal Ethmoidectomy
+C51890,Simple Excision of Nasal Polyps|A surgical procedure in which uncomplicated polyps are removed from the nose.,Simple Excision of Nasal Polyps
+C171227,Wide Excision of Lesion of Lip|Wide Excision of Lip Lesion|The surgical removal of a lesion on the lip that includes a border of healthy tissue surrounding the lesion.,Wide Excision of Lesion of Lip
+C168665,"Post-Mastectomy Aesthetic Flat Closure|Aesthetic Primary Post-Nonreconstructive Mastectomy Flat Closure|Closure of a nonreconstructive mastectomy using surgical techniques to achieve a flat, natural appearing chest wall contour.",Aesthetic Primary Post-Nonreconstructive Mastectomy Flat Closure
+C51635,"Proctocolectomy|Surgical removal of part or all of the colon, part or all of the anus, and all of the rectum.",Proctocolectomy
+C51637,Ureterectomy|Surgical removal of all or part of the ureter.,Ureterectomy
+C51636,segmental cystectomy|Segmental Cystectomy|Partial Cystectomy|partial cystectomy|The surgical removal of a portion of the bladder.,Partial Cystectomy
+C116685,Microsphere-Mediated Lymphocele Prevention|A surgical technique that uses microspheres at the site of a lymph node resection in an effort to prevent the formation of a lymphocele.,Microsphere-Mediated Lymphocele Prevention
+C63790,Flutamide and Leuprolide|Flutamide/Leuprolide|Flutamide-Lupron Regimen|Flutamide/Leuprolide Regimen|Flutamide-Leuprolide Regimen|Flutamide-Leuprolide|FL|A form of combined androgen blockade consisting of flutamide and leuprolide used to treat metastatic prostate cancer. This approach has been widely replaced by the use of either surgical (orchiectomy) or medical (LHRH agonist) castration.,Flutamide/Leuprolide Regimen
+C63791,Flutamide/Goserelin Regimen|Flutamide-Goserelin|Flutamide/Goserelin|Flutamide-Goserelin Regimen|Flutamide-Zoladex Regimen|Flutamide and Goserelin|FZ|A form of combined androgen blockade consisting of flutamide and goserelin  used to treat metastatic prostate cancer. This approach has been widely replaced by the use of surgical (orchiectomy) or medical (LHRH agonist) castration.,Flutamide/Goserelin Regimen
+C179453,Progesterone Only Hormone Replacement Therapy|Progesterone only|Progesterone given to postmenopausal women or to women who have had their ovaries surgically removed.,Progesterone Only Hormone Replacement Therapy
+C175029,MET_LUNG_MGMT|Metastatic Lung Disease Management|Surgical Management of Metastatic Lung Disease|Surgical treatment of disease metastatic to the lungs.,Surgical Management of Metastatic Lung Disease
+C160625,"Latissimus Dorsi Flap Reconstruction|Latissimus Dorsi Flap|A grafting procedure where an oval flap of skin, fat, muscle, and blood vessels from your upper back (latissimus dorsi muscle) is used for breast reconstruction.",Latissimus Dorsi Flap Reconstruction
+C63340,"Surgical Wound Closure|The use of sutures, or other physical means, to join the margins of a wound or surgical site.",Surgical Wound Closure
+C21009,Discectomy|Surgical excision of an intervertebral disc.  Often performed for pain relief.,Discectomy
+C15749,tumor debulking|Debulking Procedure|Tumor Debulking|Debulking Surgery|Debulking|debulking|The surgical removal of as much of a malignant tumor as is reasonably possible. This procedure increases the effectiveness of the subsequent administration of chemotherapy and/or radiation therapy.,Tumor Debulking
+C175012,Disarticulation|Surgical Disarticulation|The surgical separation of bones at a joint.,Surgical Disarticulation
+C107383,"Pedicled Transverse Rectus Abdominis Myocutaneous Flap|Pedicle TRAM flap|Pedicle TRAM Flap Procedure|A type of breast reconstruction in which a section of skin, muscle, fat, and blood vessels from the abdomen is separated from surrounding tissue while retaining its blood supply, and tunneled under the skin to form a new breast mound.",Pedicle TRAM Flap Procedure
+C121368,"Stress Dose Steroid Therapy|Stress Dose Steroid|The administration of corticosteroids to an individual with either a long term history of corticosteroid use, or a history of or increased risk for adrenal insufficiency during times of increased physiological stress, including surgery or serious illness.",Stress Dose Steroid Therapy
+C51903,Osteotomy|Surgical cutting or removal of bone.,Osteotomy
+C51907,"Esophagogastrectomy|Surgical removal of part or all of the esophagus, and part or all of the stomach.",Esophagogastrectomy
+C51906,Vertical Hemilaryngectomy|Vertical Partial Laryngectomy|Hemilaryngectomy|hemilaryngectomy|Surgery to remove one half of the larynx.,Hemilaryngectomy
+C51904,"Modified Radical Neck Dissection|A surgical procedure in which all the ipsilateral cervical lymph node groups of the neck are removed but the internal jugular vein, sternocleidomastoid muscle, and/or spinal accessory nerve are preserved.",Modified Radical Neck Dissection
+C51582,Billroth II Procedure|Surgical removal of the lower part of the stomach with end-to-end anastomosis of the remaining segment of the stomach with the jejunum; in this procedure the duodenum is closed off.,Billroth II Procedure
+C51581,Billroth I Procedure|Surgical removal of the lower part of the stomach with end-to-end anastomosis of the remaining segment of the stomach with the duodenum.,Billroth I Procedure
+C51583,Subtotal Gastrectomy|Surgical removal of part of the stomach.,Subtotal Gastrectomy
+C50835,Enlargement Of Surgical Incision|A surgical procedure to extend the length of an initial surgical incision.,Enlargement Of Surgical Incision
+C50830,Repeated Surgical Procedure|Re-operation|Repeat performance of a surgical procedure or intervention. (ACC),Repeated Surgical Procedure
+C50836,Replacement of Lens|Surgery to remove a lens and replace it with an artificial lens.,Replacement of Lens
+C50831,Additional Surgical Procedure|Additional Surgery|Any surgical procedure performed subsequent to a primary or initial surgical procedure.,Additional Surgical Procedure
+C50837,Vitrectomy|Surgical removal of the vitreous humor from the chamber of the eye.,Vitrectomy
+C107212,"Oncoplastic Surgical Procedure|Oncoplastic Surgery|Oncoplastic Partial Mastectomy/Lumpectomy with Oncoplastic Closure|A surgical procedure in which there is full-thickness excision of the malignant breast tumor and surrounding breast parenchyma to allow resection with wide surgical margins, while the remaining fibroglandular breast tissue is transposed to preserve the breast shape and cosmetic appearance in the best possible way.",Oncoplastic Partial Mastectomy/Lumpectomy with Oncoplastic Closure
+C201727,Urethral Sling Implantation|A procedure in which tissue or synthetic material is surgically attached to structures in the pelvis to provide support to the urethra and bladder neck for the treatment of urinary incontinence.,Urethral Sling Implantation
+C185887,"Augmented Reality-Based Intervention|Augmented Reality-Based Therapy|Augmented Reality-Based Therapeutic Intervention|Augmented Reality Intervention|Augmented Reality Therapy|Either therapy that uses computer graphics to generate a multidimensional, interactive environment for patients or systems that present visual data to assist with surgery.",Augmented Reality Intervention
+C15323,salpingo-oophorectomy|Salpingo-Oophorectomy|Surgical removal of the fallopian tube(s) and ovary(ies).,Salpingo-Oophorectomy
+C15328,Splenectomy|splenectomy|Surgical removal of part or all of the spleen.,Splenectomy
+C51746,Excision of Uvula|Uvulectomy|Surgery involving the complete removal of the uvula.,Excision of Uvula
+C51747,Partial Mandibulectomy|Partial Excision of Mandibula|Surgery to remove part of the mandible.,Partial Mandibulectomy
+C16218,Nerve-Sparing Prostatectomy|nerve-sparing radical prostatectomy|nerve-sparing surgery|Nerve-Sparing Surgery|A type of surgical prostatectomy which attempts to spare the nerves that control erection.,Nerve-Sparing Prostatectomy
+C131672,"Gross Total Resection|Gross Total|Surgical removal of an entire visible lesion, with no obvious lesion detected on post-operative evaluation; microscopic residual disease may be present.",Gross Total Resection
+C103239,"Total Proctocolectomy|Pan-Proctocolectomy|Pan-Procto Colectomy|Panproctocolectomy|Surgical removal of the entire colon, anus, and rectum.",Total Proctocolectomy
+C157983,Skin Lesion Surgery|A surgical procedure to remove a skin lesion and a margin around the area.,Skin Lesion Surgery
+C92901,tubal ligation|Tubal Ligation|Ligation of Fallopian Tubes|A method of female sterilization where the fallopian tubes are surgically ligated to prevent conception.,Tubal Ligation
+C176777,Gamma Tile Surgically Targeted Radiation Therapy|Surgically Targeted Radiation Therapy|GammaTile Therapy|Collagen Tile Brachytherapy|Gamma Tile|STaRT|Surgically-targeted radiation therapy for operable brain tumors that uses an implantable Cs-131 source in a resorbable collagen tile carrier to provide localized radiation treatment after tumor removal.,Collagen Tile Brachytherapy
+C179452,Estrogen/Progesterone Hormone Replacement Therapy|Progesterone and Estrogen|A combination of estrogen and progesterone given to postmenopausal women or to women who have had their ovaries surgically removed.,Estrogen/Progesterone Hormone Replacement Therapy

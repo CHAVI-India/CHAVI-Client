@@ -1,0 +1,326 @@
+code,label
+2A00,Primary neoplasms of brain
+2A01,Primary neoplasms of meninges
+2A02,"Primary neoplasm of spinal cord, cranial nerves or remaining parts of central nervous system"
+2A0Z,Other and unspecified neoplasms of brain or central nervous system
+2A20,Non mast cell myeloproliferative neoplasms
+2A21,Mastocytosis
+2A22,Other and unspecified myeloproliferative neoplasms
+2A30,Refractory anaemia
+2A31,Refractory neutropaenia
+2A32,Refractory thrombocytopenia
+2A33,Refractory anaemia with ring sideroblasts
+2A34,Refractory cytopenia with multilineage dysplasia
+2A35,Refractory anaemia with excess of blasts
+2A36,Myelodysplastic syndrome with isolated del(5q)
+2A37,"Myelodysplastic syndrome, unclassifiable"
+2A38,Refractory cytopenia of childhood
+2A3Y,Other specified myelodysplastic syndromes
+2A3Z,"Myelodysplastic syndromes, unspecified"
+2A40,Chronic myelomonocytic leukaemia
+2A41,"Atypical chronic myeloid leukaemia, BCRABL1negative"
+2A42,Juvenile myelomonocytic leukaemia
+2A43,Refractory anaemia with ring sideroblasts associated with marked thrombocytosis
+2A44,"Myeloproliferative and myelodysplastic disease, unclassifiable"
+2A4Y,Other specified myelodysplastic and myeloproliferative neoplasms
+2A4Z,"Myelodysplastic and myeloproliferative neoplasms, unspecified"
+2A50,Myeloid/lymphoid neoplasm associated with PDGFRA rearrangement
+2A51,Myeloid neoplasm associated with PDGFRB rearrangement
+2A52,Myeloid or lymphoid neoplasms with FGFR1 abnormalities
+2A5Z,"Myeloid and lymphoid neoplasms with eosinophilia and abnormalities of PDGFRA, PDGFRB or FGFR1, unspecified"
+2A60,Acute myeloid leukaemias and related precursor neoplasms
+2A61,Acute leukaemias of ambiguous lineage
+2A70,Precursor Blymphoblastic neoplasms
+2A71,Precursor Tlymphoblastic neoplasms
+2A7Z,"Precursor lymphoid neoplasms, unspecified"
+2A80,Follicular lymphoma
+2A81,Diffuse large Bcell lymphomas
+2A82,Mature Bcell neoplasm with leukaemic behaviour
+2A83,Plasma cell neoplasms
+2A84,Heavy chain diseases or malignant immunoproliferative diseases
+2A85,Other specified mature Bcell neoplasms or lymphoma
+2A86,"Bcell lymphoma, mixed features"
+2A8Z,"Mature Bcell neoplasms, unspecified"
+2A90,"Mature Tcell lymphoma, specified types, nodal or systemic"
+2B00,Subcutaneous panniculitislike Tcell lymphoma
+2B01,Mycosis fungoides
+2B02,Sézary syndrome
+2B03,Primary cutaneous CD30positive Tcell lymphoproliferative disorders
+2B0Y,Other specified primary cutaneous mature Tcell or NKcell lymphomas and lymphoproliferative disorders
+2B0Z,Primary cutaneous Tcell lymphoma of undetermined or unspecified type
+2B2Y,Other specified mature Tcell or NKcell neoplasms
+2B2Z,"Mature Tcell or NKcell neoplasms, unspecified"
+2B30,Hodgkin lymphoma
+2B31,Histiocytic or dendritic cell neoplasms
+2B32,Immunodeficiencyassociated lymphoproliferative disorders
+2B33,Malignant haematopoietic neoplasms without further specification
+2B3Z,"Neoplasms of haematopoietic or lymphoid tissues, unspecified"
+2B50,"Chondrosarcoma, primary site"
+2B51,"Osteosarcoma, primary site"
+2B52,"Ewing sarcoma, primary site"
+2B53,"Fibroblastic or myofibroblastic tumour, primary site"
+2B54,"Unclassified pleomorphic sarcoma, primary site"
+2B55,"Rhabdomyosarcoma, primary site"
+2B56,"Angiosarcoma, primary site"
+2B57,"Kaposi sarcoma, primary site"
+2B58,"Leiomyosarcoma, primary site"
+2B59,"Liposarcoma, primary site"
+2B5A,"Synovial sarcoma, primary site"
+2B5B,"Gastrointestinal stromal tumour, primary site"
+2B5C,"Endometrial stromal sarcoma, primary site"
+2B5D,"Malignant mixed epithelial mesenchymal tumour, primary site"
+2B5E,"Malignant nerve sheath tumour of peripheral nerves or autonomic nervous system, primary site"
+2B5F,"Sarcoma, not elsewhere classified, primary site"
+2B5G,"Myosarcoma of uterus, part not specified"
+2B5H,"Well differentiated lipomatous tumour, primary site"
+2B5J,Malignant miscellaneous tumours of bone or articular cartilage of other or unspecified sites
+2B5K,Unspecified malignant soft tissue tumours or sarcomas of bone or articular cartilage of other or unspecified sites
+2B5Y,Other specified malignant mesenchymal neoplasms
+2B5Z,Malignant mesenchymal neoplasm of unspecified type
+2B60,Malignant neoplasms of lip
+2B61,Malignant neoplasms of base of tongue
+2B62,Malignant neoplasms of other or unspecified parts of tongue
+2B63,Malignant neoplasms of gum
+2B64,Malignant neoplasms of floor of mouth
+2B65,Malignant neoplasms of palate
+2B66,Malignant neoplasms of other or unspecified parts of mouth
+2B67,Malignant neoplasms of parotid gland
+2B68,Malignant neoplasms of submandibular or sublingual glands
+2B69,Malignant neoplasms of tonsil
+2B6A,Malignant neoplasms of oropharynx
+2B6B,Malignant neoplasms of nasopharynx
+2B6C,Malignant neoplasms of piriform sinus
+2B6D,Malignant neoplasms of hypopharynx
+2B6E,"Malignant neoplasms of other or illdefined sites in the lip, oral cavity or pharynx"
+2B6Y,"Other specified malignant neoplasms of lip, oral cavity or pharynx"
+2B70,Malignant neoplasms of oesophagus
+2B71,Malignant neoplasms of oesophagogastric junction
+2B72,Malignant neoplasms of stomach
+2B80,Malignant neoplasms of small intestine
+2B81,Malignant neoplasms of appendix
+2B90,Malignant neoplasms of colon
+2B91,Malignant neoplasms of rectosigmoid junction
+2B92,Malignant neoplasms of rectum
+2B93,"Malignant neoplasms of large intestine, site unspecified"
+2B9Y,Other specified malignant neoplasms of large intestine
+2C00,Malignant neoplasms of anus or anal canal
+2C0Y,Other specified malignant neoplasms of intestine
+2C0Z,"Malignant neoplasms of intestine, unspecified"
+2C10,Malignant neoplasm of pancreas
+2C11,Malignant neoplasms of other or illdefined digestive organs
+2C12,Malignant neoplasms of liver or intrahepatic bile ducts
+2C13,Malignant neoplasms of gallbladder
+2C14,"Malignant neoplasms of proximal biliary tract, cystic duct"
+2C15,"Malignant neoplasms of biliary tract, distal bile duct"
+2C16,Malignant neoplasms of ampulla of Vater
+2C17,Malignant neoplasms of other or unspecified parts of biliary tract
+2C18,Malignant neoplasms of perihilar bile duct
+2C1Z,"Malignant neoplasms of digestive organs, unspecified"
+2C20,Malignant neoplasms of nasal cavity
+2C21,Malignant neoplasms of middle ear
+2C22,Malignant neoplasms of accessory sinuses
+2C23,Malignant neoplasms of larynx
+2C24,Malignant neoplasms of trachea
+2C25,Malignant neoplasms of bronchus or lung
+2C26,Malignant neoplasms of the pleura
+2C27,Malignant neoplasms of thymus
+2C28,"Malignant neoplasms of heart, mediastinum or nonmesothelioma of pleura"
+2C29,Malignant neoplasms of other or illdefined sites in the respiratory system or intrathoracic organs
+2C2Y,"Other specified malignant neoplasms of middle ear, respiratory or intrathoracic organs"
+2C2Z,"Malignant neoplasms of middle ear, respiratory or intrathoracic organs, unspecified"
+2C30,Melanoma of skin
+2C31,Squamous cell carcinoma of skin
+2C32,Basal cell carcinoma of skin
+2C33,Adnexal carcinoma of skin
+2C34,Cutaneous neuroendocrine carcinoma
+2C35,Cutaneous sarcoma
+2C3Y,Other specified malignant neoplasms of skin
+2C3Z,Malignant neoplasm of skin of unknown or unspecified type
+2C40,Malignant neuroepitheliomatous neoplasms of peripheral nerves or autonomic nervous system
+2C41,Malignant perineurioma
+2C4Y,Other specified malignant neoplasms of peripheral nerves and autonomic nervous system
+2C4Z,"Malignant neoplasms of peripheral nerves or autonomic nervous system, unspecified"
+2C50,Malignant neoplasms of retroperitoneum
+2C51,Malignant neoplasms of peritoneum
+2C52,Malignant neoplasms of omentum
+2C53,"Malignant neoplasm involving overlapping sites of retroperitoneum, peritoneum or omentum"
+2C5Y,"Other specified malignant neoplasms of retroperitoneum, peritoneum or omentum"
+2C5Z,"Malignant neoplasms of retroperitoneum, peritoneum or omentum, unspecified"
+2C60,"Carcinoma of breast, specialised type"
+2C61,Invasive carcinoma of breast
+2C62,Inflammatory carcinoma of breast
+2C63,Malignant phyllodes tumour of breast
+2C64,Solid papillary carcinoma of breast with evidence of invasion
+2C65,Hereditary breast and ovarian cancer syndrome
+2C6Y,Other specified malignant neoplasms of breast
+2C6Z,"Malignant neoplasms of breast, unspecified"
+2C70,Malignant neoplasms of vulva
+2C71,Malignant neoplasms of vagina
+2C72,"Malignant neoplasms of uterine ligament, parametrium, or uterine adnexa"
+2C73,Malignant neoplasms of ovary
+2C74,Malignant neoplasms of fallopian tube
+2C75,Malignant neoplasms of placenta
+2C76,Malignant neoplasms of corpus uteri
+2C77,Malignant neoplasms of cervix uteri
+2C78,"Malignant neoplasms of uterus, part not specified"
+2C79,Malignant neoplasm involving overlapping sites of female genital organs
+2C7Y,Other specified malignant neoplasms of female genital organs
+2C7Z,"Malignant neoplasms of female genital organs, unspecified"
+2C80,Malignant neoplasms of testis
+2C81,Malignant neoplasms of penis
+2C82,Malignant neoplasms of prostate
+2C83,Malignant neoplasms of scrotum
+2C84,Malignant neoplasms of other specified male genital organs
+2C8Z,"Malignant neoplasms of male genital organs, unspecified"
+2C90,"Malignant neoplasms of kidney, except renal pelvis"
+2C91,Malignant neoplasms of renal pelvis
+2C92,Malignant neoplasms of ureter
+2C93,Malignant neoplasms of urethra or paraurethral gland
+2C94,Malignant neoplasms of bladder
+2C95,Malignant neoplasm involving overlapping sites of urinary organs
+2C9Y,Other specified malignant neoplasms of urinary tract
+2C9Z,"Malignant neoplasms of urinary tract, unspecified"
+2D00,Malignant neoplasm of conjunctiva
+2D01,Malignant neoplasm of cornea
+2D02,Malignant neoplasm of retina
+2D03,Malignant neoplasm of lacrimal apparatus
+2D04,Malignant neoplasm of orbit
+2D05,Malignant neoplasm of choroid
+2D06,Malignant neoplasm of ciliary body
+2D07,Malignant neoplasm of iris
+2D0Y,Other specified malignant neoplasms of eye and ocular adnexa
+2D0Z,"Malignant neoplasms of eye or ocular adnexa, unspecified"
+2D10,Malignant neoplasms of thyroid gland
+2D11,Malignant neoplasms of adrenal gland
+2D12,Malignant neoplasms of other endocrine glands or related structures
+2D1Z,"Malignant neoplasms of endocrine glands, unspecified"
+2D3Y,"Other specified malignant neoplasms, stated or presumed to be primary, of specified sites, except of lymphoid, haematopoietic, central nervous system or related tissues"
+2D3Z,"Malignant neoplasms, stated or presumed to be primary, of specified sites, except of lymphoid, haematopoietic, central nervous system or related tissues, unspecified"
+2D40,Adenocarcinoma of unspecified site
+2D41,Unspecified carcinoma of unspecified site
+2D42,Malignant neoplasms of illdefined sites
+2D43,"Malignant neoplasms of independent, multiple primary sites"
+2D44,"Malignant neoplasm, primary site unknown, so stated"
+2D4Y,Other specified malignant neoplasms of unspecified primary sites
+2D4Z,Unspecified malignant neoplasms of unspecified sites
+2D50,Malignant neoplasm metastasis in brain
+2D51,Malignant neoplasm metastasis in meninges
+2D52,"Malignant neoplasm metastasis in spinal cord, cranial nerves or remaining parts of central nervous system"
+2D60,Malignant neoplasm metastasis in lymph node of a single region
+2D61,Malignant neoplasm metastases in lymph nodes of multiple regions
+2D6Z,Metastatic malignant neoplasm to unspecified lymph node
+2D70,Malignant neoplasm metastasis in lung
+2D71,Malignant neoplasm metastasis in mediastinum
+2D72,Malignant neoplasm metastasis in pleura
+2D73,Malignant neoplasm metastasis in upper respiratory tract organs
+2D7Y,Malignant neoplasm metastasis in other specified thoracic organs
+2D7Z,"Malignant neoplasm metastasis in thoracic or respiratory organs, unspecified"
+2D80,Malignant neoplasm metastasis in liver or intrahepatic bile duct
+2D81,Malignant neoplasm metastasis in pancreas
+2D82,Malignant neoplasm metastasis in extrahepatic bile ducts
+2D83,Malignant neoplasm metastasis in ampulla of Vater
+2D84,Malignant neoplasm metastasis in the small intestine
+2D85,Malignant neoplasm metastasis in large intestine
+2D86,Malignant neoplasm metastasis in anus
+2D8Y,Malignant neoplasm metastasis in other specified digestive system organ
+2D8Z,Malignant neoplasm metastasis in unspecified digestive system organ
+2D90,Malignant neoplasm metastasis in retroperitoneum
+2D91,Malignant neoplasm metastasis in peritoneum
+2E00,Malignant neoplasm metastasis in kidney or renal pelvis
+2E01,Malignant neoplasm metastasis in bladder
+2E02,Malignant neoplasm metastasis in other or unspecified urinary system organs
+2E03,Malignant neoplasm metastasis in bone or bone marrow
+2E04,Malignant neoplasm metastasis in soft tissue
+2E05,Malignant neoplasm metastasis in female reproductive system
+2E06,Malignant neoplasm metastasis in male genital organs
+2E07,Malignant neoplasm metastasis in adrenal gland
+2E08,Metastatic malignant neoplasm involving skin
+2E09,Malignant neoplasm metastasis in peripheral nervous system
+2E0Y,Malignant neoplasm metastasis in other specified sites
+2E2Z,"Malignant neoplasm metastasis, unspecified"
+2E60,"Carcinoma in situ of oral cavity, oesophagus or stomach"
+2E61,Carcinoma in situ of other or unspecified digestive organs
+2E62,Carcinoma in situ of middle ear or respiratory system
+2E63,Melanoma in situ neoplasms
+2E64,Carcinoma in situ of skin
+2E65,Carcinoma in situ of breast
+2E66,Carcinoma in situ of cervix uteri
+2E67,Carcinoma in situ of other or unspecified genital organs
+2E68,Carcinoma in situ of bladder
+2E69,Carcinoma in situ of other or unspecified urinary organs
+2E6A,Carcinoma in situ of the eye or ocular adnexa
+2E6B,Carcinoma in situ of thyroid and other endocrine glands
+2E6Y,Carcinoma in situ of other specified site
+2E6Z,Carcinoma in situ of unspecified site
+2E80,Benign lipomatous neoplasm
+2E81,Benign vascular neoplasms
+2E82,Benign chondrogenic tumours
+2E83,Benign osteogenic tumours
+2E84,Benign fibrogenic or myofibrogenic tumour
+2E85,Benign fibrohistiocytic tumour
+2E86,Benign smooth muscle or skeletal muscle tumour
+2E87,Benign gastrointestinal stromal tumour
+2E88,Benign endometrial stromal nodule
+2E89,Benign mesenchymal tumours of uncertain differentiation
+2E8A,Other mixed or unspecified benign mesenchymal tumours
+2E8Y,Other specified benign mesenchymal neoplasm
+2E8Z,"Benign mesenchymal neoplasms, unspecified"
+2E90,"Benign neoplasm of lip, oral cavity or pharynx"
+2E91,Benign neoplasm of major salivary glands
+2E92,Benign neoplasm of digestive organs
+2F00,Benign neoplasm of middle ear or respiratory system
+2F01,Benign neoplasm of intrathoracic organs
+2F0Y,Benign neoplasms of other specified respiratory and intrathoracic organs
+2F0Z,Benign neoplasms of unspecified respiratory and intrathoracic organs
+2F10,Benign neoplasm of mesothelial tissue
+2F20,Benign cutaneous melanocytic neoplasms
+2F21,Benign keratinocytic acanthomas
+2F22,Benign neoplasms of epidermal appendages
+2F23,Benign dermal fibrous or fibrohistiocytic neoplasms
+2F24,Benign cutaneous neoplasms of neural or nerve sheath origin
+2F25,Cherry angioma
+2F26,Lobular capillary haemangioma
+2F2Y,Other specified benign cutaneous neoplasms
+2F2Z,Benign cutaneous neoplasm of unspecified type
+2F30,Benign neoplasm of breast
+2F31,Benign nonmesenchymal neoplasms of uterus
+2F32,Benign neoplasm of ovary
+2F33,Benign neoplasm of other or unspecified female genital organs
+2F34,Benign neoplasm of male genital organs
+2F35,Benign neoplasm of urinary organs
+2F36,Benign neoplasm of eye or ocular adnexa
+2F37,Benign neoplasm of endocrine glands
+2F3Y,Benign nonmesenchymal neoplasms of other specified site
+2F3Z,Benign nonmesenchymal neoplasms of unspecified site
+2F5Y,"Other specified benign neoplasms, except of lymphoid, haematopoietic, central nervous system or related tissues"
+2F5Z,"Benign neoplasms, except of lymphoid, haematopoietic, central nervous system or related tissues, unspecified"
+2F70,Neoplasms of uncertain behaviour of oral cavity or digestive organs
+2F71,"Neoplasms of uncertain behaviour of middle ear, respiratory or intrathoracic organs"
+2F72,Neoplasms of uncertain behaviour of skin
+2F73,Neoplasms of uncertain behaviour of retroperitoneum
+2F74,Neoplasms of uncertain behaviour of peritoneum
+2F75,Neoplasms of uncertain behaviour of breast
+2F76,Neoplasms of uncertain behaviour of female genital organs
+2F77,Neoplasms of uncertain behaviour of male genital organs
+2F78,Neoplasms of uncertain behaviour of urinary organs
+2F79,Neoplasms of uncertain behaviour of eye or ocular adnexa
+2F7A,Neoplasms of uncertain behaviour of endocrine glands
+2F7B,Neoplasms of uncertain behaviour of bone or articular cartilage
+2F7C,Neoplasms of uncertain behaviour of connective or other soft tissue
+2F7Y,Neoplasms of uncertain behaviour of other specified site
+2F7Z,Neoplasms of uncertain behaviour of unspecified site
+2F90,Neoplasms of unknown behaviour of oral cavity or digestive organs
+2F91,"Neoplasms of unknown behaviour of middle ear, respiratory or intrathoracic organs"
+2F92,Neoplasms of unknown behaviour of skin
+2F93,Neoplasms of unknown behaviour of retroperitoneum
+2F94,Neoplasms of unknown behaviour of peritoneum
+2F95,Neoplasms of unknown behaviour of breast
+2F96,Neoplasms of unknown behaviour of female genital organs
+2F97,Neoplasms of unknown behaviour of male genital organs
+2F98,Neoplasms of unknown behaviour of urinary organs
+2F99,Neoplasms of unknown behaviour of eye or ocular adnexa
+2F9A,Neoplasms of unknown behaviour of endocrine glands
+2F9B,Neoplasms of unknown behaviour of bone or articular cartilage
+2F9C,Neoplasms of unknown behaviour of connective or other soft tissue
+2F9Y,Neoplasms of unknown behaviour of other specified site
+2F9Z,Neoplasms of unknown behaviour of unspecified site

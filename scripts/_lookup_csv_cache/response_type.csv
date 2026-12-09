@@ -1,0 +1,16 @@
+code,response_type
+CCTO_000089,Best overall response
+CCTO_000265,Biochemical response
+CCTO_000078,Clinical benefit
+CCTO_000236,Clinical complete response
+CCTO_000175,Clinical progression
+CCTO_000092,Clinical response
+CCTO_000277,Clinical tumor regression
+CCTO_000082,Complete response
+CCTO_000344,Immune-related objective response
+CCTO_000196,Immune-related progression
+CCTO_000278,Lymph node response
+CCTO_000201,Partial response
+CCTO_000148,Pathological response
+CCTO_000159,Radiographic response
+CCTO_000099,Stable disease

@@ -1,0 +1,11 @@
+code,label
+CPM,Counts per million
+RPKM,Reads per kilobase per million
+FPKM,Fragments per kilobase per million
+TPM,Transcripts per million
+RSEM,Relative log expression
+DESEQ2,DESeq2
+TMM,Trimmed mean of M-values
+SCnorm,Scale-invariant normalization
+GeTMM,Gene length correct TMM
+ComBat_Seq,ComBat-Seq Batch effect adjustment method

@@ -1,0 +1,22 @@
+code,outcome_type
+CCTO_000295,Biochemical control
+CCTO_000235,Biochemical progression
+CCTO_000299,Biochemical relapse
+CCTO_001111,Biological progression
+CCTO_000175,Clinical progression
+CCTO_000064,Disease progression
+CCTO_000190,Distant failure
+CCTO_000106,Local control
+CCTO_000317,Local failure
+CCTO_000147,Local progression
+CCTO_000153,Local recurrence
+CCTO_000244,Local relapse
+CCTO_000171,Local-regional control
+CCTO_000211,Locoregional failure
+CCTO_001131,Locoregional recurrence
+CCTO_000087,Recurrence
+CCTO_000168,Recurrence-free
+CCTO_001104,Regional recurrence
+CCTO_000081,Relapse
+CCTO_000134,Remission
+CCTO_000181,Symptomatic progression

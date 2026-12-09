@@ -1,0 +1,1694 @@
+code,label
+XH96Q1,Acinar cell adenoma
+XH3PG9,Acinar cell carcinoma
+XH99S4,Acinar cell cystadenocarcinoma
+XH9B93,Mixed acinarductal carcinoma
+XH0F68,Acinar adenocarcinoma of the lung
+XH2SK9,Acinar cell tumour
+XH9574,Acidophil adenoma
+XH3DV3,"Adenoma, NOS"
+XH1CV4,Adenomatous polyposis coli
+XH1YP0,"Adrenal cortical adenoma, clear cell"
+XH2CT2,"Adrenal cortical adenoma, compact cell"
+XH60N5,"Adrenal cortical adenoma, glomerulosa cell"
+XH2VZ8,"Adrenal cortical adenoma, mixed cell"
+XH2FJ6,"Adrenal cortical adenoma, pigmented"
+XH9356,Alveolar adenoma
+XH60D1,Basal cell adenoma
+XH3AH8,Basophil adenoma
+XH6KR6,Bile duct adenoma
+XH0778,Bile duct cystadenoma
+XH7BS0,"Biliary intraepithelial neoplasia, low grade"
+XH5YG5,Biliary papillomatosis
+XH1TD7,Canalicular adenoma
+XH6WK1,Chief cell adenoma
+XH7475,Chromophobe adenoma
+XH9JJ4,Clear cell adenofibroma
+XH8R87,Clear cell adenoma
+XH6J91,Cylindroma of skin
+XH5GN1,Eccrine dermal cylindroma
+XH6685,Embryonal adenoma
+XH3K13,"Oesophageal glandular dysplasia (intraepithelial neoplasia), low grade"
+XH83X4,Flat adenoma
+XH0LM0,Follicular adenoma
+XH5SM2,"Follicular adenoma, oxyphilic cell"
+XH6AF9,"Glandular intraepithelial neoplasia, low grade"
+XH3BK2,Glandular papilloma
+XH6PG8,Hurthle cell adenoma
+XH5X53,Hurthle cell tumour
+XH6M13,Juxtaglomerular tumour
+XH0W31,Lactating adenoma
+XH8P28,Lipoadenoma
+XH68V1,Liver cell adenoma
+XH19E3,Macrofollicular adenoma
+XH0JC7,Metanephric adenoma
+XH3DH3,Microcystic adenoma
+XH5LD9,Mixed acidophilbasophil adenoma
+XH0WV8,Mixed adenomatous and hyperplastic polyp
+XH1XU4,Mixed cell adenoma
+XH2CQ8,Monomorphic adenoma
+XH6CZ4,Multiple adenomatous polyps
+XH9Z86,Oxyphilic adenoma
+XH0BF2,"Pancreatobiliary neoplasm, noninvasive"
+XH6GG6,Pancreatic microadenoma
+XH1BH4,"Papillomatosis, glandular"
+XH6EJ4,Papillotubular adenoma
+XH1QS0,Lactotroph adenoma
+XH5903,Serrated adenoma
+XH9G87,Trabecular adenoma
+XH8T50,Turban tumour
+XH0731,Villous papilloma
+XH8UC1,Waterclear cell adenoma
+XH28X1,Cylindroma of breast
+XH8MU5,"Adenomatous polyp, NOS"
+XH7SY6,"Tubular adenoma, NOS"
+XH2F06,Sessile serrated adenoma
+XH63V9,Sessile serrated polyp
+XH9PD9,Traditional sessile serrated adenoma
+XH5QL3,Atypical adenomatous hyperplasia
+XH09B0,"Papillary adenoma, NOS"
+XH90D6,"Villous adenoma, NOS"
+XH10B0,"Tubulovillous adenoma, NOS"
+XH94U0,"Pituitary adenoma, NOS"
+XH26P7,Spindle cell oncocytoma
+XH52F6,"Adrenal cortical adenoma, NOS"
+XH6ZD0,"Endometrioid adenoma, NOS"
+XH1CX5,"Endometrioid adenofibroma, NOS"
+XH2H83,"Microfollicular adenoma, NOS"
+XH7DU3,"Adenoma, intestinal type"
+XH1Q16,Pancreatic neuroendocrine microadenoma
+XH8NK5,Oncocytic papillary cystadenoma
+XH8Y40,Null cell adenoma
+XH1JL3,Plurihormonal adenoma
+XH50K4,Gonadotroph adenoma
+XH4HE3,Somatotroph adenoma
+XH0MY4,Thyrotroph adenoma
+XH5RH2,"Pituitary adenoma, ectopic"
+XH1C58,Corticotroph adenoma
+XH7743,Bronchiolar adenoma / Ciliated muconodular papillary tumour
+XH2L30,"Adenocarcinoma in situ, NOS"
+XH4J07,Adenocarcinoma in situ in adenomatous polyp
+XH3770,Adenocarcinoma in situ in tubulovillous adenoma
+XH8TV2,Adenocarcinoma in situ in villous adenoma
+XH5U91,"Biliary intraepithelial neoplasia, high grade"
+XH7Y32,Cribriform carcinoma in situ
+XH0557,"Ductal carcinoma in situ, solid type"
+XH36M5,"Oesophageal glandular dysplasia (intraepithelial neoplasia), high grade"
+XH5161,"Flat intraepithelial glandular neoplasia, high grade"
+XH28N7,"Glandular intraepithelial neoplasia, high grade"
+XH26M2,"Papillary neoplasm, pancreatobiliarytype, with high grade intraepithelial neoplasia"
+XH5C49,"Prostatic intraepithelial neoplasia, grade III"
+XH1FR9,"Adenocarcinoma in situ of lung, nonmucinous"
+XH6BU6,"Adenocarcinoma in situ of lung, mucinous"
+XH4Z68,Endometrioid intraepithelial neoplasia
+XH2QZ6,Acidophil carcinoma
+XH5LA4,Adenocarcinoid tumour
+XH74S1,"Adenocarcinoma, NOS"
+XH7QZ0,Adenocarcinoma in adenomatous polyp
+XH2ZH8,Adenocarcinoma in adenomatous polyposis coli
+XH9YR3,Adenocarcinoma in multiple adenomatous polyps
+XH7QB1,Adenocarcinoma in tubulovillous adenoma
+XH6DA5,Adenocarcinoma in villous adenoma
+XH5RE1,Adenocarcinoma of anal glands
+XH2ZQ0,Adenocarcinoma with mixed subtypes
+XH0349,"Adenocarcinoma, intestinal type"
+XH8B45,"Solid carcinoma, NOS"
+XH8DS0,"Neuroendocrine tumour, NOS"
+XH8LX8,"Neuroendocrine carcinoma, low grade"
+XH55D7,"Neuroendocrine carcinoma, welldifferentiated"
+XH9LV8,"Neuroendocrine tumor, grade 1"
+XH7NM1,Enterochromaffin cell carcinoid
+XH0U20,"Neuroendocrine carcinoma, NOS"
+XH7F73,"Neuroendocrine carcinoma, moderately differentiated"
+XH24W2,Lepidic adenocarcinoma
+XH3QM0,"Minimally invasive adenocarcinoma, Nonmucinous"
+XH4302,Adenoid cystic carcinoma
+XH2098,"Minimally invasive adenocarcinoma, Mucinous"
+XH6LV9,"Papillary adenocarcinoma, NOS"
+XH95U1,Villoglandular carcinoma
+XH6QG3,"Micropapillary carcinoma, NOS"
+XH4MW7,Micropapillary adenocarcinoma
+XH7KL6,"Pituitary carcinoma, NOS"
+XH6L02,"Clear cell adenocarcinoma, NOS"
+XH5085,Hereditary leiomyomatosis and renal cell carcinoma (HLRCC) syndromeassociated renal cell carcinoma
+XH1442,MiT Family translocation carcinomas
+XH8EN1,Succinate dehydrogenase deficient renal cell carcinoma
+XH07X3,Alveolar adenocarcinoma
+XH05V6,"Renal cell carcinoma, NOS"
+XH3Z08,"Renal cell carcinoma, unclassified"
+XH0RU3,Acquired cystic disease associated renal cell carcinoma
+XH7K79,Tubulocystic renal cell carcinoma
+XH1VB1,Hybrid oncocytic chromophobe tumour
+XH3Z50,"Follicular carcinoma, NOS"
+XH9508,"Endometrioid adenocarcinoma, ciliated cell variant"
+XH0718,"Endometrioid adenocarcinoma, secretory variant"
+XH4KH2,Adrenal cortical carcinoma
+XH0SD2,"Endometrioid adenocarcinoma, NOS"
+XH51K1,"Neuroendocrine tumour, grade 2"
+XH09B7,Endometrioid cystadenocarcinoma
+XH6KR7,"Endometrioid adenofibroma, malignant"
+XH0GS9,"Adenocarcinoma, endocervical type"
+XH8SF8,Islet cell adenomatosis
+XH43E4,Perihilar cholangiocarcinoma
+XH4BY1,Islet cell adenoma
+XH3CU4,Villoglandular variant of endometrioid adenocarcinoma
+XH5QV8,Pituitary blastoma
+XH0Y80,"Follicular carcinoma, encapsulated, angioinvasive"
+XH46F1,"Clear cell renal cell carcinoma, NOS"
+XH9SA7,Basal cell adenocarcinoma
+XH85C2,Endolymphatic sac tumor
+XH4PB1,Acinar adenocarcinoma of prostate
+XH8E54,Mixed neuroendocrine nonneuroendocrine neoplasm (MiNEN)
+XH5QW8,"Neuroendocrine tumour, grade 3"
+XH1NL5,Nesidioblastoma
+XH5XB7,Islet cell carcinoma
+XH2ST7,"Islet cell tumor, NOS"
+XH4SH8,"Insulinoma, NOS"
+XH93H8,Gastrinoma
+XH7JQ0,Parathyroid carcinoma
+XH9LV7,Basophil carcinoma
+XH7152,Glucagonlike peptideproducing tumour
+XH7LW9,Lcell tumour
+XH9ZS8,Pancreatic peptide and pancreatic peptidelike peptide within terminal tyrosine amide producing tumour
+XH4NQ8,Glucagonoma
+XH2PF0,Enteroglucagonoma
+XH72E5,Vipoma
+XH5VH0,Somatostatinoma
+XH41P2,"Endocrine tumour, functioning, NOS"
+XH7AG8,ACTHproducing tumour
+XH60V1,Medullary thyroid carcinoma
+XH3BU6,Bile duct cystadenocarcinoma
+XH2MW1,Medullary carcinoma with amyloid stroma
+XH8VU6,Poorly differentiated thyroid carcinoma
+XH4NH4,Pituitary neuroendocrine tumour
+XH2ZA2,"Bronchial adenoma, carcinoid"
+XH5TR7,"Adenocarcinoma of lung, mixed mucinous and nonmucinous"
+XH7GY6,"Adenocarcinoma of lung, mucinous"
+XH2035,"Bronchioloalveolar carcinoma, nonmucinous"
+XH6LF9,Carcinoma simplex
+XH0XL5,"Carcinoma, diffuse type"
+XH7M15,Cholangiocarcinoma
+XH7SS7,Chromophobe carcinoma
+XH2Q13,Clear cell adenocarcinofibroma
+XH6YS0,"Clear cell adenocarcinoma, mesonephroid"
+XH4SQ4,Collecting duct carcinoma
+XH7QJ6,Combined hepatocellular carcinoma and cholangiocarcinoma
+XH4KK0,Cystassociated renal cell carcinoma
+XH0LH8,Enterochromaffinlike cell tumour
+XH5P16,Fetal adenocarcinoma
+XH7TE3,"Follicular adenocarcinoma, moderately differentiated"
+XH0VD1,"Follicular adenocarcinoma, trabecular"
+XH8FK7,"Follicular adenocarcinoma, well differentiated"
+XH3DN7,"Follicular carcinoma, minimally invasive"
+XH90N9,"Follicular carcinoma, oxyphilic cell"
+XH3XT5,Glycogenrich carcinoma
+XH4262,Goblet cell carcinoid
+XH2EH4,Granular cell carcinoma
+XH4T58,"Hepatocellular carcinoma, clear cell type"
+XH9Q35,"Hepatocellular carcinoma, fibrolamellar"
+XH0G90,"Hepatocellular carcinoma, pleomorphic type"
+XH5761,"Hepatocellular carcinoma, scirrhous"
+XH3T17,"Hepatocellular carcinoma, spindle cell variant"
+XH6YH5,Hurthle cell adenocarcinoma
+XH8MQ3,Hurthle cell carcinoma
+XH8WM4,Linitis plastica
+XH6TK0,Lipidrich carcinoma
+XH81N8,Merkel cell carcinoma
+XH7019,Mixed acidophilbasophil carcinoma
+XH8EZ3,Mixed acinarendocrine carcinoma
+XH74Y9,Mixed acinarendocrineductal carcinoma
+XH6H10,Mixed adenoneuroendocrine carcinoma
+XH2AM6,Mixed cell adenocarcinoma
+XH7CY5,Mixed ductalendocrine carcinoma
+XH6UP4,Mixed endocrine and exocrine adenocarcinoma
+XH7DG7,Mixed medullaryfollicular carcinoma
+XH3340,Mixed medullarypapillary carcinoma
+XH9LZ7,"Mixed pancreatic endocrine and exocrine tumour, malignant"
+XH1108,Nonencapsulated sclerosing carcinoma
+XH09D6,Oxyphilic adenocarcinoma
+XH3614,Islet cell adenocarcinoma
+XH3709,"Pancreatic neuroendocrine tumor, nonfunctioning"
+XH6XY9,Pancreatobiliarytype carcinoma
+XH1ND9,Papillary carcinoma of thyroid
+XH85E5,"Papillary carcinoma, columnar cell"
+XH0426,"Papillary carcinoma, diffuse sclerosing"
+XH0Q59,"Papillary carcinoma, encapsulated, of thyroid"
+XH29M4,"Papillary carcinoma, follicular variant"
+XH5YT2,"Papillary carcinoma, oncocytic variant"
+XH2AW7,Papillary microcarcinoma
+XH1D07,Papillary renal cell carcinoma
+XH4Q20,Papillotubular adenocarcinoma
+XH1JZ0,Parietal cell carcinoma
+XH6153,"Renal cell carcinoma, chromophobe type"
+XH9DH7,"Renal cell carcinoma, sarcomatoid"
+XH4FS4,Scirrhous adenocarcinoma
+XH34G3,Solid carcinoma with mucin formation
+XH0JE3,Superficial spreading adenocarcinoma
+XH7EX3,Trabecular adenocarcinoma
+XH4TA4,Tubular adenocarcinoma
+XH1Z69,Typical carcinoid
+XH22Z8,"Carcinoma of Skene, Cowper and Littre Glands"
+XH0X20,Villous adenocarcinoma
+XH0A57,Waterclear cell adenocarcinoma
+XH8UE4,"Adenocarcinoma, metastatic, NOS"
+XH4ZC3,Basal cell carcinoma of the prostate
+XH4W48,"Hepatocellular carcinoma, NOS"
+XH81Q9,"Bronchial adenoma, cylindroid"
+XH92Y9,Thymic carcinoma with adenoid cystic carcinomalike features
+XH1YZ3,"Cribriform carcinoma, NOS"
+XH4YG1,Cribriform comedotype carcinoma
+XH74B2,Serrated adenocarcinoma
+XH6770,Apudoma
+XH6VL9,Atypical adenoma
+XH3T38,Atypical follicular adenoma
+XH0S86,Clear cell adenofibroma of borderline malignancy
+XH5DQ2,"Endometrioid adenoma, borderline malignancy"
+XH76W6,Multiple endocrine adenomas
+XH8468,Pulmonary adenomatosis
+XH54H3,Hypernephroid tumour
+XH7PR9,Multilocular cystic renal neoplasm of low malignant potential
+XH9DS4,"Endometrioid adenofibroma, borderline malignancy"
+XH4JG0,Tubular carcinoid
+XH4XL2,Aggressive papillary tumour
+XH9PN4,Well differentiated tumor of uncertain malignant potential
+XH6SY0,Noninvasive follicular thyroid neoplasm with papillarylike nuclear features (NIFTP)
+XH1Y66,Hyalinizing trabecular tumour
+XH27W5,Follicular tumor of uncertain malignant potential
+XH9T60,Clear cell papillary renal cell carcinoma
+XH6CZ3,Clear cell borderline tumour
+XH6YZ9,Apocrine adenoma
+XH0AQ8,Clear cell hidradenoma
+XH46Z2,Eccrine acrospiroma
+XH42Z3,Eccrine papillary adenoma
+XH25Z9,Eccrine poroma
+XH3AM1,"Spiradenoma, NOS"
+XH4YU8,Follicular fibroma
+XH7NR3,Hidrocystoma
+XH4MV7,"Hidradenoma, NOS"
+XH4DX4,Papillary hidradenoma
+XH1PY0,Syringocystadenoma papilliferum
+XH96Q5,Skin appendage adenoma
+XH3U61,Sweat gland adenoma
+XH06Y5,Syringofibroadenoma
+XH6325,"Syringoma, NOS"
+XH9GB7,Syringomatous tumour of nipple
+XH1NC5,Sebaceous adenoma
+XH0SH5,Sebaceous epithelioma
+XH7AL8,Ceruminous adenoma
+XH8R55,Spindle cell predominant trichodiscoma
+XH1A80,Apocrine poroma
+XH8N28,"Poroma, NOS"
+XH0QL4,Sebaceoma
+XH7WE6,Porocarcinoma in situ
+XH9L77,Apocrine adenocarcinoma
+XH6FB5,Digital papillary adenocarcinoma
+XH7VK4,"Porocarcinoma, NOS"
+XH58E1,Malignant eccrine spiradenoma
+XH7NK9,Hidradenocarcinoma
+XH17P2,Microcystic adnexal carcinoma
+XH89V4,"Adnexal adenocarcinoma, NOS"
+XH5LY3,Sweat gland adenocarcinoma
+XH4VR2,Sebaceous carcinoma
+XH8NE4,Eccrine adenocarcinoma
+XH6Z69,Ceruminous adenocarcinoma
+XH9C82,Malignant neoplasm arising from preexisting spiradenoma
+XH2ZK9,Malignant neoplasm arising from preexisting cylindroma
+XH9NW9,Malignant neoplasm arising from preexisting spiradenocylindroma
+XH65F9,Sialadenoma papilliferum
+XH0BE5,Syringocystadenocarcinoma papilliferum
+XH8BW1,"Sweat gland tumour, NOS"
+XH1PG0,Intraepidermal epithelioma of Jadassohn
+XH5AU2,Trichilemmoma
+XH6QT9,Trichoepithelioma
+XH0U05,Trichofolliculoma
+XH5L76,Pilar tumour
+XH9E37,"Pilomatricoma, NOS"
+XH05Z3,Trichogerminoma
+XH7CM2,Melanocytic matricoma
+XH3EY8,Pilar sheath acanthoma
+XH0489,Tumor of follicular infundibulum
+XH2K97,Trichoblastoma
+XH70J2,Adenoid basal carcinoma
+XH45F3,"Basal cell carcinoma, fibroepithelial"
+XH4GJ2,"Basal cell carcinoma, micronodular"
+XH2CR0,"Basal cell carcinoma, nodular"
+XH2615,"Basal cell carcinoma, NOS"
+XH4C18,Basosquamous carcinoma
+XH5VK4,"Infiltrating basal cell carcinoma, NOS"
+XH0T12,"Infiltrating basal cell carcinoma, nonsclerosing"
+XH67Y4,"Infiltrating basal cell carcinoma, sclerosing"
+XH9E93,Metatypical carcinoma
+XH5NL6,Superficial basal cell carcinoma
+XH2HE7,Pigmented basal cell carcinoma
+XH9K96,Trichilemmocarcinoma
+XH9G49,Pilomatrical carcinoma
+XH6S67,Basal cell carcinoma with adnexal differentiation
+XH3DL9,Trichoblastic carcinoma
+XH8324,Trichoblastic carcinosarcoma
+XH1JH6,"Basal cell carcinoma, sarcomatoid"
+XH8189,Basal cell tumour
+XH7WJ7,Proliferating trichilemmal cyst
+XH3U29,Capillary haemangioma
+XH1GU2,Cavernous haemangioma
+XH10T4,Epithelioid haemangioma
+XH0LN3,"Haemangioendothelioma, benign"
+XH0553,Intramuscular haemangioma
+XH2HR3,Racemose haemangioma
+XH4NS3,Venous haemangioma
+XH5AW4,"Haemangioma, NOS"
+XH37N4,Myointimoma
+XH1JJ2,"Angiofibroma, NOS"
+XH23S6,Verrucous keratotic haemangioma
+XH4E06,Cellular angiofibroma
+XH73S9,Giant cell angiofibroma
+XH2EX4,Acquired tufted haemangioma
+XH4KP7,Angiokeratoma
+XH8SM9,Cutaneous epithelioid angiomatoid nodule
+XH8KN7,Atypical vascular lesion
+XH9Q71,Cherry hemangioma
+XH88L5,Sinusoidal hemangioma
+XH9UU3,Microvenular hemangioma
+XH9NB0,Glomeruloid hemangioma
+XH6RP8,Spindle cell hemangioma
+XH27G6,"Congenital hemangioma, NOS"
+XH6RC4,"Congenital hemangioma, rapidly involuting"
+XH5427,"Congenital hemangioma, noninvoluting"
+XH8PD3,Hobnail hemangioma
+XH4LY5,Lobular capillary hemangioma
+XH4E71,"Haemangioendothelioma, malignant"
+XH6264,Hemangiosarcoma
+XH36A5,Kaposi sarcoma
+XH6FJ5,Kupffer cell sarcoma
+XH3C78,Intravascular bronchial alveolar tumour
+XH36H7,Intimal sarcoma
+XH9GF8,"Epithelioid haemangioendothelioma, NOS"
+XH4SY7,Papillary intralymphatic angioendothelioma
+XH6PA4,Kaposiform haemangioendothelioma
+XH2PS0,Spindle cell haemangioendothelioma
+XH26F6,Pseudomyogenic (epithelioid sarcomalike) haemangioendothelioma
+XH64U8,Retiform haemangioendothelioma
+XH8D24,Composite haemangioendothelioma
+XH2L98,"Haemangioendothelioma, NOS"
+XH6810,Haemangioblastoma
+XH9ZB2,Adenolymphoma
+XH1TX5,Mixed squamous cell and glandular papilloma
+XH7J33,Lymphadenoma
+XH2PY4,Adenocarcinoma with squamous metaplasia
+XH7873,Adenosquamous carcinoma
+XH9JP2,Epithelialmyoepithelial carcinoma
+XH7247,Adenocarcinoma with cartilaginous and osseous metaplasia
+XH2QL8,Adenocarcinoma with spindle cell metaplasia
+XH6G98,Fibromatosislike metaplastic carcinoma
+XH4GA3,Adenocarcinoma with apocrine metaplasia
+XH4T39,Adenocarcinoma with neuroendocrine differentiation
+XH0RD4,"Metaplastic carcinoma, NOS"
+XH7MV6,Hepatoid adenocarcinoma
+XH95Y6,Squamoid eccrine ductal carcinoma
+XH8XD1,Endometrioid carcinoma with squamous differentiation
+XH4ZH4,Adenomyoma
+XH7ZB1,Atypical polypoid adenomyoma
+XH6YS4,Benign cystic nephroma
+XH70N8,Chondroid syringoma
+XH8C13,Endometrial stromal nodule
+XH3SR2,Ossifying renal tumour
+XH2KC1,Pleomorphic adenoma
+XH3470,Renomedullary interstitial cell tumour
+XH2E97,"Stromal tumour, benign"
+XH0533,Mixed epithelial and stromal tumour
+XH7TJ0,Paediatric cystic nephroma
+XH5QU1,"Adenomyoepithelioma, NOS"
+XH2V57,"Adenomyoepithelioma, benign"
+XH9T96,"Phosphaturic mesenchymal tumour, benign"
+XH3UD9,Pulmonary hamartoma
+XH3CQ8,Myoepithelioma
+XH7AA3,"Mesenchymoma, benign"
+XH1SP3,Adult cystic nephroma
+XH2P15,​Mesenchymal hamartoma
+XH1WZ6,Ectomesenchymal chondromyxoid tumour
+XH5544,Adenosarcoma
+XH1YV7,Carcinofibroma
+XH42V2,Carcinoma ex pleomorphic adenoma
+XH2RK1,"Carcinosarcoma, embryonal"
+XH2CV3,"Endometrial stromal sarcoma, high grade"
+XH1S94,"Endometrial stromal sarcoma, low grade"
+XH9HQ1,Gastrointestinal stromal tumour
+XH2WE3,Hepatoblastoma
+XH0765,Clear cell sarcoma of kidney
+XH64D5,Malignant chondroid syringoma
+XH9M31,Malignant cystic nephroma
+XH3RF3,"Rhabdoid tumor, NOS"
+XH0Y65,Mesodermal mixed tumour
+XH7ZJ9,Mullerian mixed tumour
+XH27L5,Pancreatoblastoma
+XH2FY9,Pleuropulmonary blastoma
+XH5VH1,Pulmonary blastoma
+XH1TK5,"Endometrial stromal sarcoma, NOS"
+XH49Y5,"Stromal sarcoma, NOS"
+XH0V86,"Mixed tumour, malignant, NOS"
+XH5QN3,"Nephroblastoma, NOS"
+XH0H07,"Hepatoblastoma, epithelioid"
+XH33R5,"Hepatoblastoma, mixed epithelialmesenchymal"
+XH2W45,"Carcinosarcoma, NOS"
+XH7TL5,Adenomyoepithelioma with carcinoma
+XH3B27,"Phosphaturic mesenchymal tumour, malignant"
+XH43E6,Myoepithelial carcinoma
+XH9N95,"Mesenchymoma, malignant"
+XH42Q2,Embryonal sarcoma
+XH4VQ1,Gastroblastoma
+XH5CT2,Gastrointestinal autonomic nerve tumour
+XH0712,Gastrointestinal pacemaker cell tumour
+XH1JB4,Cystic partially differentiated nephroblastoma
+XH10F1,Mesoblastic nephroma
+XH0G00,Sialoblastoma
+XH6R49,"Stromal tumour, NOS"
+XH4N88,Metanephric stromal tumour
+XH8747,Stromal tumour of uncertain malignant potential
+XH8X78,Calcifying nested stromalepithelial tumor
+XH2AD1,"Mesenchymoma, NOS"
+XH5LL8,Primitive nonneural granular cell tumor
+XH6ZU1,Clear cell cystadenoma
+XH55F1,Cystic tumour of atrioventricular node
+XH5232,Intraductal papillarymucinous adenoma
+XH4070,Intraductal papillarymucinous tumour with intermediate dysplasia
+XH8MD2,Intraductal papillarymucinous tumour with low grade dysplasia
+XH8ML6,Intraductal papillarymucinous tumour with moderate dysplasia
+XH0556,Serous microcystic adenoma
+XH38C4,Serous surface papilloma
+XH5RJ2,"Cystadenoma, NOS"
+XH8TJ0,"Serous cystadenoma, NOS"
+XH0FM6,"Papillary cystadenoma, NOS"
+XH6H73,"Mucinous cystadenoma, NOS"
+XH8XL1,Mucinous cystic neoplasm with intermediategrade dysplasia
+XH2XR3,"Lobular carcinoma, NOS"
+XH6NK7,Mucinous cystic neoplasm with lowgrade intraepithelial neoplasia
+XH7K36,Mucinous cystic tumour with intermediate dysplasia
+XH7834,Mucinous cystic tumour with moderate dysplasia
+XH0EK3,Mucinous cystic neoplasm with lowgrade dysplasia
+XH8EW6,Mucinous cystic neoplasm with intermediategrade intraepithelial neoplasia
+XH9BE7,Seromucinous cystadenoma
+XH2M29,Mucinous adenoma
+XH5RX2,Mucous gland adenoma
+XH9MS1,Papillary cystadenofibroma
+XH5E08,"Intraductal papillarymucinous carcinoma, noninvasive"
+XH3MB3,Intraductal papillary mucinous neoplasm with high grade dysplasia
+XH06M2,"Mucinous cystadenocarcinoma, noninvasive"
+XH81P3,Mucinous cystic neoplasm with highgrade dysplasia
+XH8PZ6,Serous intraepithelial carcinoma
+XH9DM1,"Serous borderline tumour, micropapillary variant"
+XH8NV8,Serous tubal intraepithelial carcinoma (STIC)
+XH1YW4,Serous endometrial intraepithelial carcinoma
+XH5WU3,"Intraductal papillarymucinous carcinoma, invasive"
+XH2SE1,Intraductal papillary mucinous neoplasm with an associated invasive carcinoma
+XH0572,Micropapillary serous carcinoma
+XH5P21,Solid pseudopapillary carcinoma
+XH0219,"Cystadenocarcinoma, NOS"
+XH7A08,"Serous carcinoma, NOS"
+XH6JU6,"Papillary cystadenocarcinoma, NOS"
+XH12V5,Low grade serous carcinoma
+XH24N6,High grade serous carcinoma
+XH1390,"Mucinous cystadenocarcinoma, NOS"
+XH1K19,Mucinous cystic tumour with an associated invasive carcinoma
+XH4186,Seromucinous carcinoma
+XH1S75,Mucinous adenocarcinoma
+XH4U83,Pseudomyxoma peritonei with unknown primary site
+XH5EQ2,Mucinous tubular and spindle cell carcinoma
+XH83J5,Pseudomyxoma peritonei
+XH4KC5,"Mucinous carcinoma, gastric type"
+XH56K0,Metastatic signet ring cell carcinoma
+XH5AF5,Mucinproducing adenocarcinoma
+XH4546,Signet ring cell carcinoma
+XH2KK0,Poorly cohesive carcinoma
+XH3RD4,Krukenberg tumour
+XH0XE5,Signet ring cell/histiocytoid carcinoma
+XH3AE9,Solid pseudopapillary neoplasm of pancreas
+XH2FF0,Mucinous cystic tumour of borderline malignancy
+XH1P30,"Papillary cystadenoma, borderline malignancy"
+XH0RB9,Seromucinous borderline tumour
+XH3ZK9,"Serous borderline tumour, NOS"
+XH3FD4,Solid pseudopapillary tumor of ovary
+XH7BB4,Low grade appendiceal mucinous neoplasm
+XH6RX1,Intracystic papillary neoplasm with low grade intraepithelial neoplasia
+XH5ZH7,Intraductal papillary neoplasm with low grade intraepithelial neoplasia
+XH4LZ4,Intraductal papilloma
+XH7QS7,"Intraductal tubularpapillary neoplasm, low grade"
+XH6HK2,"Intraductal papillary neoplasm, NOS"
+XH60S7,Intraductal papilloma with atypical ductal hyperplasia
+XH7GN3,Adenoma of nipple
+XH9F80,Intracystic papillary adenoma
+XH4JD3,"Intraductal papillomatosis, NOS"
+XH8P86,"Comedocarcinoma, noninfiltrating"
+XH6AH7,Intraductal papillary neoplasm with high grade intraepithelial neoplasia
+XH9VG0,Noninfiltrating intraductal papillary adenocarcinoma
+XH1H31,"Intraductal carcinoma, noninfiltrating, NOS"
+XH4V32,"Ductal carcinoma in situ, NOS"
+XH11S9,Intraductal papilloma with DCIS
+XH64S7,"Intraductal tubularpapillary neoplasm, high grade"
+XH9XV2,Noninfiltrating intracystic carcinoma
+XH0134,Solid papillary carcinoma in situ
+XH39X8,"Intraductal carcinoma, clinging, high grade"
+XH9SL6,"Cystic hypersecretory carcinoma, intraductal"
+XH0GQ3,Intraductal micropapillary carcinoma
+XH2HB2,"Lobular carcinoma in situ, pleomorphic"
+XH6EH0,"Lobular carcinoma in situ, NOS"
+XH7XE0,Intraductal carcinoma and lobular carcinoma in situ
+XH3PE9,Intraductal tubulopapillary neoplasm
+XH8010,Endocrine mucinproducing sweat gland carcinoma in situ
+XH4US4,Intraductal papilloma with lobular carcinoma in situ
+XH44J4,Secretory carcinoma
+XH7KH3,"Infiltrating duct carcinoma, NOS"
+XH9FX2,Adenocarcinoma of mammary gland type
+XH1N58,"Comedocarcinoma, NOS"
+XH8MA7,Intraductal papillary adenocarcinoma with invasion
+XH8KR8,Papillary carcinoma of the breast
+XH90W1,Intraductal papillary neoplasm with associated invasive carcinoma
+XH0GT6,Encapsulated papillary carcinoma with invasion
+XH9C56,Invasive micropapillary carcinoma of breast
+XH1XB5,Solid papillary carcinoma with invasion
+XH2YP5,"Medullary carcinoma, NOS"
+XH9B99,Medullarylike carcinoma
+XH1K94,Pineocytoma
+XH9620,Medullary adenocarcinoma
+XH6KZ1,Atypical medullary carcinoma
+XH6PY4,"Duct carcinoma, desmoplastic type"
+XH55H7,Medullary carcinoma with lymphoid stroma
+XH3RK9,Tubulolobular carcinoma
+XH0408,Infiltrating ductular carcinoma
+XH8RN5,Infiltrating duct and lobular carcinoma
+XH9Z29,Intraductal and lobular carcinoma
+XH6MH3,Infiltrating duct and lobular carcinoma in situ
+XH9551,Infiltrating lobular carcinoma and ductal carcinoma in situ
+XH8CS0,Infiltrating duct mixed with other types of carcinoma
+XH9GX4,Infiltrating duct and colloid carcinoma
+XH2ST9,Infiltrating duct and cribriform carcinoma
+XH3969,Infiltrating duct and mucinous carcinoma
+XH1ND7,Infiltrating duct and tubular carcinoma
+XH3CB4,Infiltrating lobular mixed with other types of carcinoma
+XH5SD5,Polymorphous adenocarcinoma
+XH9G73,Inflammatory carcinoma
+XH3E21,"Paget disease, mammary"
+XH47A6,Paget disease and infiltrating duct carcinoma of breast
+XH70F8,"Paget disease, extramammary"
+XH0C76,Paget disease and intraductal carcinoma of breast
+XH32K6,Basallike carcinoma of breast
+XH4ZU9,Adenocarcinoma of anogenital mammarylike glands
+XH5KW8,Carcinoma of male breast
+XH4EK4,Endocrine mucinproducing sweat gland carcinoma
+XH9HB7,"Lobular carcinoma, pleomorphic"
+XH1146,Juvenile carcinoma of breast
+XH8TH6,Cystic hypersecretory carcinoma
+XH9HV0,"Epithelial tumour, benign"
+XH1TD2,"Tumourlet, benign"
+XH65S3,"Epithelioma, benign"
+XH0M86,Focal nodular hyperplasia
+XH5NV6,"Carcinoma in situ, NOS"
+XH56X7,Carcinoma with osteoclastlike giant cells
+XH63D2,"Carcinoma, NOS"
+XH3XZ6,Giant cell and spindle cell carcinoma
+XH1JZ2,Giant cell carcinoma
+XH00N7,Glassy cell carcinoma
+XH4QU2,Large cell carcinoma with rhabdoid phenotype
+XH0NL5,Large cell neuroendocrine carcinoma
+XH35G0,Pleomorphic carcinoma
+XH92T7,Polygonal cell carcinoma
+XH35M3,Pseudosarcomatous carcinoma
+XH1YN3,"Carcinoma, metastatic, NOS"
+XH8D74,Carcinomatosis
+XH4P61,"Epithelioma, malignant"
+XH45J4,"Large cell carcinoma, NOS"
+XH1YY4,"Carcinoma, undifferentiated, NOS"
+XH57U9,"Carcinoma, anaplastic, NOS"
+XH2855,Nuclear protein in testis (NUT) associated carcinoma
+XH3RZ4,"Spindle cell carcinoma, NOS"
+XH0YB0,"Small cell carcinoma, NOS"
+XH9SY0,Small cell neuroendocrine carcinoma
+XH28J9,Oat cell carcinoma
+XH3T00,"Small cell carcinoma, fusiform cell"
+XH6GK0,"Small cell carcinoma, intermediate cell"
+XH8ZR8,"Small cell carcinoma, hypercalcaemic type"
+XH7YE3,Combined small cell carcinoma
+XH0793,Combined small celladenocarcinoma
+XH6FK9,Combined small celllarge cell carcinoma
+XH9ZD2,Combined small cellsquamous cell carcinoma
+XH1DU4,Nonsmall cell carcinoma
+XH26N1,Heterotopiaassociated carcinoma
+XH90B3,Combined large cell neuroendocrine carcinoma
+XH98Z7,Anaplastic undifferentiated carcinoma
+XH5R16,Dedifferentiated carcinoma
+XH2BS4,Squamous carcinoma with osteoclastlike giant cells
+XH2224,Undifferentiated carcinoma with osteoclastlike giant cells
+XH1N44,"Tumourlet, NOS"
+XH5DX3,"Brenner tumour, NOS"
+XH4MA6,Intracanalicular fibroadenoma
+XH7JU0,Papillary adenofibroma
+XH0N11,Pericanalicular fibroadenoma
+XH9HE2,"Fibroadenoma, NOS"
+XH91Y8,"Adenofibroma, NOS"
+XH5S99,"Cystadenofibroma, NOS"
+XH5ZB5,"Serous adenofibroma, NOS"
+XH6RL8,"Serous cystadenofibroma, NOS"
+XH1VJ0,Seromucinous adenofibroma
+XH59X8,"Mucinous adenofibroma, NOS"
+XH9SM7,"Mucinous cystadenofibroma, NOS"
+XH50P7,"Phyllodes tumour, benign"
+XH4RU1,Giant fibroadenoma
+XH70H4,Juvenile fibroadenoma
+XH5853,Lipofibroadenoma
+XH7ZU2,Metanephric adenofibroma
+XH6NJ7,"Brenner tumour, malignant"
+XH7284,Mucinous adenocarcinofibroma
+XH75P5,"Periductal stromal tumour, low grade"
+XH9JC2,Serous adenocarcinofibroma
+XH6PQ0,Serous cystadenocarcinofibroma
+XH0WW5,Mucinous cystadenocarcinofibroma
+XH8HJ7,"Phyllodes tumour, malignant"
+XH2CH8,"Brenner tumour, borderline malignancy"
+XH7AR7,Mucinous adenofibroma of borderline malignancy
+XH2YZ1,Mucinous cystadenofibroma of borderline malignancy
+XH5NK4,"Phyllodes tumour, borderline"
+XH07C7,Serous adenofibroma of borderline malignancy
+XH2M30,Serous cystadenofibroma of borderline malignancy
+XH8A47,Angiomyofibroblastoma
+XH06N0,Benign fibrous histiocytoma
+XH3BQ8,Elastofibroma
+XH2MW3,Fascial fibroma
+XH5XQ3,Fibromyxoma
+XH3NQ0,Myofibroblastoma
+XH0953,Myofibroma
+XH7FV0,Periosteal fibroma
+XH8E66,"Fibroma, NOS"
+XH2ZF3,Desmoplastic fibroblastoma
+XH7GT0,Gardner fibroma
+XH0XH6,Nuchal fibroma
+XH2WT6,Plexiform fibromyxoma
+XH0WB3,Fibroma of tendon sheath
+XH8Q71,"Solitary fibrous tumour/Haemangiopericytoma, grade 1"
+XH7TH6,Calcifying fibrous tumour
+XH5LM1,Nodular fasciitis
+XH1UJ5,"Histiocytoma, NOS"
+XH8B90,"Dermatofibroma, NOS"
+XH7436,Sclerosing pneumocytoma
+XH5DP4,Deep histiocytoma
+XH9VG1,Juvenile histiocytoma
+XH33Q1,Reticulohistiocytoma
+XH8ZE3,Calcifying aponeurotic fibroma
+XH2874,Collagenous fibroma
+XH3665,Plaquelike CD34 positive dermal fibroma
+XH8173,Acral fibromyxoma
+XH5JG7,Sclerotic fibroma
+XH6JX7,Proliferative fasciitis
+XH87F9,Proliferative myositis
+XH15M9,Epithelioid fibrous histiocytoma
+XH1BV2,Pleomorphic fibroma
+XH18K3,Dermatomyofibroma
+XH2HE9,Myopericytoma
+XH5FY2,Fibrous dysplasia
+XH8EV4,Fascial fibrosarcoma
+XH6LT0,Fibromyxosarcoma
+XH7BC6,Infantile fibrosarcoma
+XH3406,Periosteal fibrosarcoma
+XH56W2,"Periosteal sarcoma, NOS"
+XH1HP3,"Solitary fibrous tumour, malignant"
+XH4EP1,"Fibrosarcoma, NOS"
+XH1DA3,"Solitary fibrous tumour/Haemangiopericytoma, grade 3"
+XH2668,Myofibroblastic sarcoma
+XH0947,Malignant fibrous histiocytoma
+XH8WH0,Myxofibrosarcoma
+XH9V92,"Dermatofibrosarcoma protuberans, fibrosarcomatous"
+XH6116,Abdominal fibromatosis
+XH13Z3,Aggressive fibromatosis
+XH1RM7,Atypical fibrous histiocytoma
+XH9HH5,Cellular fibroma
+XH5MH2,Congenital generalised fibromatosis
+XH85R1,"Myofibroblastic tumour, peribronchial"
+XH1N00,Myofibromatosis
+XH2D15,Myxoinflammatory fibroblastic sarcoma
+XH0TA8,Atypical myxoinflammatory fibroblastic tumour
+XH9526,Haemosiderotic fibrolipomatous tumour
+XH75J5,Palmar/plantar type fibromatosis
+XH7E62,"Solitary fibrous tumour, NOS"
+XH1EH1,"Solitary fibrous tumour/Haemangiopericytoma, grade 2"
+XH66Z0,"Myofibroblastic tumour, NOS"
+XH6YK5,Desmoplastic fibroma
+XH4QZ8,"Dermatofibrosarcoma protuberans, NOS"
+XH5CT4,Pigmented dermatofibrosarcoma protuberans
+XH9AV8,Giant cell fibroblastoma
+XH4GL1,Plexiform fibrohistiocytic tumour
+XH9362,Angiomatoid fibrous histiocytoma
+XH7050,Haemangiopericytic meningioma
+XH3GV5,"Teratoma, benign"
+XH9F67,"Dermoid cyst, NOS"
+XH52Q4,"Teratoma, prepubertal type"
+XH22M4,"Struma ovarii, NOS"
+XH8AD3,Intratubular malignant germ cells
+XH24E0,Dysgerminoma
+XH0A34,"Germ cell tumour, nonseminomatous"
+XH1E13,Germinoma
+XH7SG5,Hepatoid yolk sac tumour
+XH0N49,"Immature teratoma, malignant"
+XH2PP9,"Malignant teratoma, undifferentiated"
+XH9Z28,Polyembryoma
+XH6YQ4,"Seminoma, anaplastic"
+XH80D1,Spermatocytic seminoma
+XH56W1,Teratocarcinoma
+XH09W7,Yolk sac tumour
+XH9FM4,"Seminoma, NOS"
+XH8MB9,"Embryonal carcinoma, NOS"
+XH15X1,"Yolk sac tumour, post pubertal type"
+XH7YZ9,"Teratoma, malignant, NOS"
+XH43T4,"Malignant teratoma, intermediate"
+XH33E8,Teratoma with malignant transformation
+XH2PS1,Mixed germ cell tumour
+XH9QP9,Germ cell tumour with associated haematological malignancy
+XH5U02,Mixed teratoma and seminoma
+XH5PU7,"Struma ovarii, malignant"
+XH1P78,Teratocarcinosarcoma
+XH0K61,Gonadoblastoma
+XH83G5,"Teratoma, NOS"
+XH4NU1,"Germ cell tumour, regressed"
+XH5MG2,Immature teratoma of the lung
+XH2KP9,Immature teratoma of the thymus
+XH2XW3,Strumal carcinoid
+XH5PC3,Immature teratoma of thyroid
+XH6911,"Tenosynovial giant cell tumour, localised"
+XH0HZ1,"Tenosynovial giant cell tumour, NOS"
+XH0492,"Giant cell tumour of bone, malignant"
+XH84X1,Malignant giant cell tumour of soft parts
+XH4TC2,"Giant cell tumour of bone, NOS"
+XH81M1,"Giant cell tumour of soft parts, NOS"
+XH52J9,"Tenosynovial giant cell tumour, diffuse"
+XH5AQ9,Malignant tenosynovial giant cell tumour
+XH0RF9,"Choroid plexus papilloma, NOS"
+XH0H76,Dysembryoplastic neuroepithelial tumour
+XH1Q28,Sellar ependymoma
+XH1DC5,Astroblastoma
+XH96C7,"Astrocytoma, anaplastic"
+XH1S63,"Astrocytoma, low grade"
+XH54D9,Cellular ependymoma
+XH3M77,Choroid plexus carcinoma
+XH6E51,Clear cell ependymoma
+XH8W32,Diffuse astrocytoma
+XH6UY7,"Diffuse astrocytoma, low grade"
+XH6922,"Ependymoma, anaplastic"
+XH6C35,Fibrillary astrocytoma
+XH5Y81,Gemistocytic astrocytoma
+XH4RQ3,"Glioma, malignant"
+XH6ZH4,Gliomatosis cerebri
+XH9RC8,Gliosarcoma
+XH6F49,"Oligoastrocytoma, NOS"
+XH9J28,Papillary ependymoma
+XH99U2,Pleomorphic xanthoastrocytoma
+XH6UV4,Protoplasmic astrocytoma
+XH4BJ4,Tanycytic ependymoma
+XH7692,"Diffuse midline glioma, H3 K27Mmutant"
+XH9YU2,"Diffuse intrinsic pontine glioma, H3 K27Mmutant"
+XH1511,"Ependymoma, NOS"
+XH2AY7,"Ependymoma, RELA fusionpositive"
+XH6PH6,"Astrocytoma, NOS"
+XH36Y8,Cystic astrocytoma
+XH2HK4,"Diffuse astrocytoma, IDHmutant"
+XH7HQ6,"Astrocytoma, anaplastic, IDHmutant"
+XH83Y5,Polar spongioblastoma
+XH8BK8,Anaplastic pleomorphic xanthoastrocytoma
+XH7F82,"Glioblastoma, NOS"
+XH5571,"Glioblastoma, IDHwild type"
+XH0MB1,"Glioblastoma, primary, NOS"
+XH3N49,"Diffuse midline glioma, NOS"
+XH61Y5,Diffuse intrinsic pontine glioma
+XH4FN3,"Glioblastoma, IDH mutant"
+XH17J4,"Glioblastoma, secondary, NOS"
+XH7W59,"Oligodendroglioma, NOS"
+XH7K31,"Oligodendroglioma, IDHmutant and 1p/19q co deleted"
+XH9QF3,"Oligodendroglioma, anaplastic, IDH mutant and 1p/19q co deleted"
+XH7CX7,Oligodendroblastoma
+XH8P29,"Medulloblastoma, NOS"
+XH9M38,"Medulloblastoma, SHHactivated and TP53wild type"
+XH8844,"Oligodendroglioma, anaplastic"
+XH4B47,Melanotic medulloblastoma
+XH6JN6,Medulloblastoma with extensive nodularity
+XH85M7,"Medulloblastoma, SHH activated, NOS"
+XH8SH6,"CNS embryonal tumour, NOS"
+XH89C3,Central primitive neuroectodermal tumour
+XH3EX1,"Medulloblastoma, WNTactivated, classic"
+XH5163,"Medulloblastoma, WNTactivated, Large cell type"
+XH2FW8,"Medulloblastoma, WNTactivated, Anaplastic type"
+XH1SH4,"Medulloblastoma, SHHactivated and TP53mutant"
+XH87Q5,"Medulloblastoma, nonWNT/nonSHH"
+XH51C5,Embryonal tumours with multilayered rosettes with C19MC alteration
+XH0KZ2,"Embryonal tumour with multilayered rosettes, NOS"
+XH5538,"Cerebellar sarcoma, NOS"
+XH8R14,Medullomyoblastoma
+XH7Y86,Supratentorial PNET
+XH5PR7,Large cell medulloblastoma
+XH0H95,Anaplastic medulloblastoma
+XH8UC5,Giant cell glioblastoma
+XH0RY1,Classic medulloblastoma
+XH7PN5,Desmoplastic nodular medulloblastoma
+XH3904,Papillary tumour of the pineal region
+XH2C49,"Diffuse astrocytoma, IDHwildtype"
+XH2BA5,Epithelioid glioblastoma
+XH0ZP6,"Medulloblastoma, WNTactivated, NOS"
+XH5XD3,"Medulloblastoma, group 3"
+XH25R4,"Medulloblastoma, group 4"
+XH39Z7,"Astrocytoma, anaplastic, IDHwildtype"
+XH17F8,"Diffuse lowgrade glioma, MAPK pathwayaltered"
+XH2SS9,"Diffuse hemispheric glioma, H3 G34mutant"
+XH4Q01,"Diffuse paediatrictype highgrade glioma, H3wildtype and IDHwildtype"
+XH4ZM8,Infanttype hemispheric glioma
+XH29Q5,Pilomyxoid astrocytoma
+XH41C5,Angiocentric glioma
+XH3Y57,Atypical choroid plexus papilloma
+XH7M44,Desmoplastic infantile astrocytoma
+XH6TQ7,Desmoplastic infantile ganglioglioma
+XH0B58,Gliofibroma
+XH6738,Mixed subependymomaependymoma
+XH15U1,Myxopapillary ependymoma
+XH1L48,Subependymal giant cell astrocytoma
+XH8FZ9,Subependymoma
+XH59V4,Pituicytoma
+XH9HV1,Chordoid glioma
+XH4101,Chordoid glioma of third ventricle
+XH09A9,"Granular cell tumour, NOS"
+XH2XW8,Granular cell tumour of the sellar region
+XH8V95,Alveolar soft part sarcoma
+XH90D3,"Granular cell tumour, malignant"
+XH2SJ1,Fibrolipoma
+XH0PH8,Fibromyxolipoma
+XH7TB0,Infiltrating angiolipoma
+XH5GN5,Infiltrating lipoma
+XH3TE0,Intramuscular lipoma
+XH30M7,Pleomorphic lipoma
+XH4E98,Spindle cell lipoma
+XH1PL8,"Lipoma, NOS"
+XH4G31,Thymolipoma
+XH3C77,"Angiolipoma, NOS"
+XH4VB4,Angiomyolipoma
+XH7WX8,Chondroid lipoma
+XH17C5,Myelolipoma
+XH1054,Hibernoma
+XH8L55,Lipoblastomatosis
+XH1C03,Dedifferentiated liposarcoma
+XH6R46,Fibroblastic liposarcoma
+XH7PE7,Inflammatory liposarcoma
+XH7Y61,"Liposarcoma, well differentiated"
+XH8VG3,Mixed liposarcoma
+XH3EL0,Myxoid liposarcoma
+XH25R1,Pleomorphic liposarcoma
+XH8D43,Sclerosing liposarcoma
+XH2J05,"Liposarcoma, NOS"
+XH0RW4,Atypical lipomatous tumour
+XH4QB6,Lipofibromatosis
+XH0QR3,"Angiomyolipoma, Epithelioid"
+XH9MR8,"Lymphangioma, NOS"
+XH6LF7,Capillary lymphangioma
+XH2EU7,Cavernous lymphangioma
+XH8G00,Cystic lymphangioma
+XH2DS9,Lymphangiomyoma
+XH62A3,Haemolymphangioma
+XH10U6,Lymphangiosarcoma
+XH10K6,Lymphangiomyomatosis
+XH5ZC7,Fibrous meningioma
+XH0R11,Lymphoplasmacyterich meningioma
+XH11P5,"Meningioma, NOS"
+XH40T5,Meningothelial meningioma
+XH7N06,Metaplastic meningioma
+XH1F70,Microcystic meningioma
+XH6Z51,Secretory meningioma
+XH3L73,Haemangioblastic meningioma
+XH4ZM7,Psammomatous meningioma
+XH6L68,Angiomatous meningioma
+XH4EX5,Transitional meningioma
+XH0324,"Meningioma, malignant"
+XH2NY9,Papillary meningioma
+XH6QS9,Rhabdoid meningioma
+XH5976,Meningeal sarcomatosis
+XH71V9,Clear cell meningioma
+XH2LS4,Chordoid meningioma
+XH1PF6,Atypical meningioma
+XH3SX7,Adenoma of rete ovarii
+XH5AH3,"Mesonephroma, benign"
+XH71B5,Adenocarcinoma of rete ovarii
+XH5WG5,"Mesonephroma, malignant"
+XH2WJ5,Wolffian tumour
+XH2VV6,"Fibrous mesothelioma, benign"
+XH1SS1,"Mesothelioma, benign"
+XH0KC4,"Epithelioid mesothelioma, benign"
+XH67N8,Well differentiated papillary mesothelioma
+XH8U12,Peritoneal inclusion cysts
+XH6BY3,"Adenomatoid tumour, NOS"
+XH54S8,"Fibrous mesothelioma, malignant"
+XH0XV0,"Mesothelioma, malignant"
+XH1DX8,"Mesothelioma, biphasic, malignant"
+XH0VP5,"Epithelioid mesothelioma, malignant"
+XH85T6,Well differentiated papillary mesothelioma of the pleura
+XH6M86,Ossifying fibroma
+XH23E0,Aneurysmal bone cyst
+XH8F52,Adamantinoma of long bones
+XH6C72,Melanotic neuroectodermal tumour
+XH7MT7,Benign notochordal cell tumour
+XH0S20,Parachordoma
+XH2S71,Mixed pineal tumour
+XH1S48,Pineal parenchymal tumour of intermediate differentiation
+XH1ZH1,Pineoblastoma
+XH3D20,Transitional pineal tumour
+XH7K24,"Neuroectodermal tumour, NOS"
+XH6P76,Peripheral primitive neuroectodermal tumour
+XH9GH0,"Chordoma, NOS"
+XH8KJ8,Ewing sarcoma
+XH0FH0,Askin tumour
+XH17D8,Chondroid chordoma
+XH7303,Dedifferentiated chordoma
+XH1AZ2,Craniopharyngioma
+XH15X9,"Craniopharyngioma, adamantinomatous"
+XH2BF0,"Craniopharyngioma, papillary"
+XH8QA9,Pinealoma
+XH1J36,Mucoepidermoid carcinoma
+XH80V3,Mucoepidermoid tumour
+XH7CL0,Angiomyoma
+XH9824,Bizarre leiomyoma
+XH9662,Cellular leiomyoma
+XH8S79,Epithelioid leiomyoma
+XH4729,Fetal rhabdomyoma
+XH4FS5,Lipoleiomyoma
+XH1CZ1,Myoma
+XH4EP9,Plexiform leiomyoma
+XH4CY6,"Leiomyoma, NOS"
+XH9CC7,Myxoid leiomyoma
+XH8WG9,"Rhabdomyoma, NOS"
+XH4BG5,Adult cellular rhabdomyoma
+XH2736,Glycogenic rhabdomyoma
+XH5AF2,Genital rhabdomyoma
+XH8B88,"Leiomyoma, apoplectic"
+XH5Z76,"Leiomyoma, hydropic"
+XH5G84,Cotyledonoid leiomyoma
+XH6GV7,Myolipoma
+XH27W3,Angiomyosarcoma
+XH13Z5,Epithelioid leiomyosarcoma
+XH7ED4,"Leiomyosarcoma, NOS"
+XH08B3,Mixed embryonal rhabdomyosarcoma and alveolar rhabdomyosarcoma
+XH6YL0,Mixed type rhabdomyosarcoma
+XH8H07,Myosarcoma
+XH3122,Myxoid leiomyosarcoma
+XH5SX9,"Pleomorphic rhabdomyosarcoma, NOS"
+XH4VB5,"Pleomorphic rhabdomyosarcoma, adult type"
+XH0GA1,"Rhabdomyosarcoma, NOS"
+XH83G1,"Embryonal rhabdomyosarcoma, NOS"
+XH4749,"Embryonal rhabdomyosarcoma, pleomorphic"
+XH7V57,Sarcoma botryoides
+XH7NM2,Spindle cell rhabdomyosarcoma
+XH7099,Alveolar rhabdomyosarcoma
+XH0S12,Ectomesenchymoma
+XH60C2,Intravascular leiomyomatosis
+XH2L80,"Leiomyomatosis, NOS"
+XH1EX8,Metastasizing leiomyoma
+XH1EN1,Smooth muscle tumour of uncertain malignant potential
+XH00B4,"Smooth muscle tumour, NOS"
+XH8MR2,"Leiomyomatosis, peritonealis disseminata"
+XH22N2,"Leiomyosarcoma, cutaneous"
+XH6Q84,"Myxoma, NOS"
+XH9HK9,Angiomyxoma
+XH1DA7,Ossifying fibromyxoid tumour
+XH4V74,Deep angiomyxoma
+XH58A9,Superficial angiomyxoma
+XH4V76,Low grade fibromyxoid sarcoma
+XH4BT2,Sclerosing epithelioid fibrosarcoma
+XH3TB0,"Ossifying fibromyxoid tumour, malignant"
+XH51Y9,Pulmonary myxoid sarcoma with EWSR1CREB1 translocation
+XH5WF6,Myxosarcoma
+XH5T39,Acoustic neuroma
+XH0U07,Ancient schwannoma
+XH8WW8,Cellular schwannoma
+XH75P8,Degenerated schwannoma
+XH2GD5,Melanotic neurofibroma
+XH87J5,"Neurofibroma, NOS"
+XH2MJ4,Plexiform neurofibroma
+XH9XT2,Plexiform schwannoma
+XH9MN2,Psammomatous schwannoma
+XH98Z3,"Schwannoma, NOS"
+XH27Y1,"Nerve sheath tumour, NOS"
+XH01G0,Hybrid nerve sheath tumour
+XH4UE6,"Neuroma, NOS"
+XH90Y8,Solitary circumscribed neuroma
+XH0XF7,"Perineurioma, NOS"
+XH3L35,Nerve sheath myxoma
+XH9QH2,Soft tissue perineurioma
+XH4BQ8,Intraneural perineurioma
+XH1UZ6,Cellular neurothekeoma
+XH9J01,​Benign ​​Triton tumour
+XH2XP8,Malignant peripheral nerve sheath tumour
+XH5C30,Melanotic MPNST
+XH3NT0,Melanotic psammomatous MPNST
+XH8HF5,MPNST with glandular differentiation
+XH7HR8,MPNST with mesenchymal differentiation
+XH3W53,MPNST with perineurial differentiation
+XH4V81,"Malignant peripheral nerve sheath tumour, epithelioid"
+XH88C2,"Neurilemoma, malignant"
+XH2VV8,Malignant peripheral nerve sheath tumour with rhabdomyoblastic differentiation
+XH31C8,"Perineurioma, malignant"
+XH2637,Melanotic schwannoma
+XH6K00,Dysplastic gangliocytoma of cerebellum (LhermitteDuclos)
+XH6KA6,Gangliocytoma
+XH03L9,Ganglioneuroma
+XH6LR5,Ganglioneuromatosis
+XH28W9,"Medulloepithelioma, benign"
+XH8NQ6,Pacinian tumour
+XH5AV1,Retinocytoma
+XH5NR7,"Teratoid medulloepithelioma, benign"
+XH7ZQ4,Atypical teratoid/rhabdoid tumour
+XH2GG3,"Ganglioglioma, anaplastic"
+XH77W7,Ganglioneuroblastoma
+XH0RB7,"Ganglioneuroblastoma, intermixed"
+XH6JM6,"Retinoblastoma, differentiated"
+XH49K9,Spongioneuroblastoma
+XH0AM8,Teratoid medulloepithelioma
+XH70S0,CNS ganglioneuroblastoma
+XH85Z0,"Neuroblastoma, NOS"
+XH2WK5,"Medulloepithelioma, NOS"
+XH9FP2,"Neuroepithelioma, NOS"
+XH8WC7,"Retinoblastoma, NOS"
+XH7KP6,"Retinoblastoma, undifferentiated"
+XH1YZ7,"Retinoblastoma, diffuse"
+XH09A4,Olfactory neurogenic tumour
+XH7QE0,Olfactory neurocytoma
+XH2Y49,Olfactory neuroepithelioma
+XH50L1,Olfactory neuroblastoma
+XH3AV2,CNS embryonal tumor with rhabdoid features
+XH0C11,Central neurocytoma
+XH2GB0,Cerebellar liponeurocytoma
+XH5FJ3,"Ganglioglioma, NOS"
+XH2HS1,Extraventricular neurocytoma
+XH3XU4,Papillary glioneuronal tumour
+XH2JU8,Rosetteforming glioneuronal tumour
+XH2F27,"Retinoblastoma, spontaneously regressed"
+XH8RN4,Balloon cell naevus
+XH8WP0,Inflamed juvenile conjunctival naevus
+XH6DN3,Diffuse melanocytosis
+XH9035,Dysplastic naevus
+XH2HG8,Epithelioid and spindle cell naevus
+XH8ZB4,Hairy naevus
+XH5971,Halo naevus
+XH2MQ5,Dermal naevus
+XH1BE4,Magnocellular naevus
+XH8CU4,Neuronevus
+XH0XH2,Nonpigmented naevus
+XH4L78,"Pigmented naevus, NOS"
+XH02Z5,"Melanocytoma, NOS"
+XH8974,Meningeal melanocytosis
+XH1M79,"Junctional naevus, NOS"
+XH9QV1,"Spindle cell naevus, NOS"
+XH7QJ7,"Blue nevus, NOS"
+XH2P88,Pigmented spindle cell naevus of Reed
+XH79G6,Epithelioid cell naevus
+XH3X84,Cellular blue naevus
+XH40S8,Naevus spilus
+XH81Y1,Deep penetrating naevus
+XH0DU8,Combined naevus
+XH5EL4,Genital naevus
+XH8FS8,Conjunctival naevus
+XH9QC8,Lentiginous melanocytic naevus
+XH88L0,Simple lentigo
+XH9DB2,Acral naevus
+XH8NP4,Meyerson naevus
+XH5YN0,"Congenital melanocytic naevus, NOS"
+XH9WF4,"Spitz naevus, atypical"
+XH9KY6,Lentigo maligna
+XH3XX3,Melanoma in situ
+XH41F9,"Precancerous melanosis, NOS"
+XH9L11,Acral melanoma
+XH3TK1,Amelanotic melanoma
+XH8TE3,Balloon cell melanoma
+XH1P36,"Desmoplastic melanoma, amelanotic"
+XH1Z15,"Desmoplastic melanoma, NOS"
+XH9NL4,Lentigo maligna melanoma
+XH5L25,Malignant melanoma arising in giant congenital naevus
+XH23B1,Malignant melanoma in junctional naevus
+XH7L76,Malignant melanoma in precancerous melanosis
+XH6XP3,"Malignant melanoma, regressing"
+XH1BP7,Meningeal melanomatosis
+XH5QP3,Mucosal lentiginous melanoma
+XH5F94,"Neurotropic melanoma, malignant"
+XH4QG5,Nodular melanoma
+XH08X7,Superficial spreading melanoma
+XH4846,"Malignant melanoma, NOS"
+XH25M1,"Spindle cell melanoma, NOS"
+XH8HA2,Mixed epithelioid and spindle cell melanoma
+XH0QL5,Epithelioid cell melanoma
+XH5KW3,"Spindle cell melanoma, type A"
+XH5YE7,"Spindle cell melanoma, type B"
+XH1G74,"Blue naevus, malignant"
+XH7JW1,Low cumulative sun damage melanoma
+XH8DS3,Malignant Spitz tumour
+XH3DN1,"Melanoma, meningeal"
+XH8681,Nevoid melanoma
+XH2C28,"Giant pigmented naevus, NOS"
+XH1XJ3,Intermediate and giant congenital naevus
+XH2RY7,Meningeal melanocytoma
+XH6AH3,Proliferative dermal lesion in congenital naevus
+XH4VD0,Pigmented epithelioid melanocytoma
+XH2SD0,Adenomatoid odontogenic tumour
+XH44W7,Ameloblastic fibroodontoma
+XH0964,Ameloblastic fibrodentinoma
+XH3R33,Calcifying odontogenic cyst
+XH5Y46,Cementifying fibroma
+XH52T0,Cementoossifying fibroma
+XH4VL1,"Cementoblastoma, benign"
+XH1MT3,"Odontogenic fibroma, NOS"
+XH7H47,Complex odontoma
+XH57B1,Compound odontoma
+XH6W94,Gigantiform cementoma
+XH06N8,Odontoameloblastoma
+XH12N4,Dentinogenic ghost cell tumour
+XH48L4,Odontogenic myxoma
+XH43L1,"Odontogenic tumour, benign"
+XH4PV9,Squamous odontogenic tumour
+XH8FX0,"Cementoma, NOS"
+XH4QJ8,"Odontoma, NOS"
+XH1SV4,"Ameloblastoma, NOS"
+XH2M31,Peripheral odontogenic fibroma
+XH06Y3,Ameloblastic fibroma
+XH4PT4,Calcifying epithelial odontogenic tumour
+XH39C5,Sinonasal ameloblastoma
+XH5ZZ6,"Ameloblastoma, unicystic type"
+XH4KQ4,"Ameloblastoma, extraosseous/peripheral type"
+XH1MW0,Ameloblastic odontosarcoma
+XH96J9,"Ameloblastoma, metastasizing"
+XH4M89,"Odontogenic tumour, malignant"
+XH0XD5,Ameloblastic fibrosarcoma
+XH4LP1,Odontogenic carcinosarcoma
+XH2BX2,Ghost cell odontogenic carcinoma
+XH5DZ4,Clear cell odontogenic carcinoma
+XH1P03,"Odontogenic tumour, NOS"
+XH9SY5,Enchondroma
+XH5Y87,Osteochondroma
+XH4818,"Osteoma, NOS"
+XH61J9,"Osteoid osteoma, NOS"
+XH4316,"Osteoblastoma, NOS"
+XH6KR3,Osteochondromyxoma
+XH23J5,Bizarre parosteal osteochondromatous proliferation
+XH0NS4,"Chondroma, NOS"
+XH49G1,Juxtacortical chondroma
+XH3BC3,Periosteal chondroma
+XH89S0,Chondromyxoid fibroma
+XH1XL9,Subungual exostosis
+XH1Y90,Central osteosarcoma
+XH3T03,Chondroblastic osteosarcoma
+XH23T4,Fibroblastic osteosarcoma
+XH29N8,Fibrochondrosarcoma
+XH6TL0,High grade surface osteosarcoma
+XH9LS2,Intracortical osteosarcoma
+XH9119,Intraosseous well differentiated osteosarcoma
+XH06W9,Osteosarcoma in Paget disease of bone
+XH8HG5,Parosteal osteosarcoma
+XH48A9,Periosteal osteosarcoma
+XH4EZ4,Small cell osteosarcoma
+XH5CL5,Telangiectatic osteosarcoma
+XH1XF3,"Osteosarcoma, NOS"
+XH2CD6,"Osteosarcoma, extraskeletal"
+XH7N84,Low grade central osteosarcoma
+XH8J23,"Chondrosarcoma, NOS"
+XH6LT5,"Chondrosarcoma, grade 2"
+XH0Y34,"Chondrosarcoma, grade 3"
+XH5FH4,Juxtacortical chondrosarcoma
+XH1S32,Periosteal chondrosarcoma
+XH6W00,"Chondroblastoma, malignant"
+XH9344,Myxoid chondrosarcoma
+XH8X47,Mesenchymal chondrosarcoma
+XH7XB9,Clear cell chondrosarcoma
+XH6E77,Dedifferentiated chondrosarcoma
+XH2RD1,Aggressive osteoblastoma
+XH70W8,"Osteochondromatosis, NOS"
+XH5BT0,"Chondromatosis, NOS"
+XH0FY0,Atypical cartilaginous tumour
+XH4NK2,"Chondroblastoma, NOS"
+XH2012,Gangliocytic paraganglioma
+XH47J2,"Glomus tumour, NOS"
+XH4CC6,"Perivascular epithelioid tumour, benign"
+XH3RX1,Glomangioma
+XH2702,Glomangiomyoma
+XH9WD1,"Perivascular epithelioid tumour, malignant"
+XH1UN6,Extraadrenal paraganglioma
+XH8GG7,Nonchromaffin paraganglioma
+XH05Y1,Glomangiosarcoma
+XH21E6,"Glomus tumour, malignant"
+XH9YX6,Middle ear paraganglioma
+XH5521,Laryngeal paraganglioma
+XH1493,Vagal paraganglioma
+XH3JF3,Composite paraganglioma
+XH9K97,Composite pheochromocytoma
+XH0EW6,"Paraganglioma, NOS"
+XH4G21,Sympathetic paraganglioma
+XH5LK3,Parasympathetic paraganglioma
+XH7YU4,Aortic body tumour
+XH3FS7,Carotid body paraganglioma
+XH20B4,Chemodectoma
+XH3854,"Pheochromocytoma, NOS"
+XH7CP7,Glomangiomatosis
+XH5D10,Glomus tumor of uncertain malignant potential
+XH67T7,"Soft tissue tumour, benign"
+XH4UM7,"Sarcoma, NOS"
+XH7Y17,"Sarcomatosis, NOS"
+XH7AN8,Spindle cell sarcoma
+XH73J4,Giant cell sarcoma
+XH85G7,Small cell sarcoma
+XH4F96,Epithelioid sarcoma
+XH6HY6,Undifferentiated sarcoma
+XH5SN6,Desmoplastic small round cell tumour
+XH7XH3,Pleomorphic dermal sarcoma
+XH92Y0,"Epithelioid sarcoma, undifferentiated"
+XH2193,Pleomorphic hyalinizing angiectatic tumour
+XH52J1,GLI1altered epithelioid soft tissue tumor
+XH7H87,"Androblastoma, benign"
+XH6NZ8,Sclerosing stromal tumour
+XH0BG7,Sertoli cell tumour with lipid storage
+XH7E53,"SertoliLeydig cell tumour, well differentiated"
+XH0Z30,"Thecoma, luteinized"
+XH3C14,"Sex cordstromal tumour, benign"
+XH69N5,Signetring stromal tumour
+XH35B3,Microcystic stromal tumour
+XH34A0,"Thecoma, NOS"
+XH40J2,"Luteoma, NOS"
+XH2U25,"Granulosa cell tumour of the testis, juvenile"
+XH5XQ2,"Leydig cell tumour of the ovary, NOS"
+XH9LH4,Hilus cell tumour
+XH9XY1,Lipid cell tumour of ovary
+XH1PE9,Masculinovoblastoma
+XH9RV1,Adrenal rest tumour
+XH44E8,"Androblastoma, malignant"
+XH1QG7,Granulosa cell carcinoma
+XH97Z8,"Granulosa cell tumour, sarcomatoid"
+XH29E0,"SertoliLeydig cell tumour, poorly differentiated"
+XH3BT2,"SertoliLeydig cell tumour, poorly differentiated, with heterologous elements"
+XH4KB9,"SertoliLeydig cell tumour, sarcomatoid"
+XH1JS6,"Thecoma, malignant"
+XH0GA5,Adult granulosa cell tumor of ovary
+XH7DV5,"Granulosa cell tumour, adult type"
+XH9G68,"Leydig cell tumour, malignant"
+XH4L39,"Steroid cell tumour, malignant"
+XH7051,Sertoli cell carcinoma
+XH2KH2,"Granulosa cell tumour, juvenile"
+XH37K7,Granulosa celltheca cell tumour
+XH0Q64,Gynandroblastoma
+XH9E02,Large cell calcifying Sertoli cell tumour
+XH0UP7,SertoliLeydig cell tumour of intermediate differentiation
+XH6FQ9,"SertoliLeydig cell tumour, NOS"
+XH8U56,"SertoliLeydig cell tumour, intermediate differentiation, with heterologous elements"
+XH6XB6,"SertoliLeydig cell tumour, retiform"
+XH3PN1,"SertoliLeydig cell tumour, retiform, with heterologous elements"
+XH5BV8,Sex cord tumour with annular tubules
+XH5PC7,"Sex cordgonadal stromal tumour, incompletely differentiated"
+XH19F9,"Sex cordgonadal stromal tumour, mixed forms"
+XH9G57,"Sex cordgonadal stromal tumour, NOS"
+XH8033,Stromal tumour with minor sex cord elements
+XH8CW8,Uterine tumour resembling ovarian sex cord tumour
+XH0667,"Sex cordstromal tumour, unclassified"
+XH0U48,"Mixed germ cellsex cordstromal tumour, NOS"
+XH27A8,"Mixed germ cellsex cordstromal tumour, unclassified"
+XH5BN5,Adult granulosa cell tumour of testis
+XH0GT2,"Androblastoma, NOS"
+XH4H24,"Sertoli cell tumour, NOS"
+XH7RD2,Intratubular large cell hyalinizing Sertoli cell neoplasia
+XH51L7,"Leydig cell tumour of the testis, NOS"
+XH17Q9,"Papilloma, NOS"
+XH7YQ5,"Squamous cell papilloma, inverted"
+XH50T2,"Squamous cell papilloma, NOS"
+XH4611,"Squamous intraepithelial neoplasia, low grade"
+XH50N3,Squamous papillomatosis
+XH2Y10,Verrucous papilloma
+XH9S34,"Anal intraepithelial neoplasia, low grade"
+XH1W63,"Cervical intraepithelial neoplasia, low grade"
+XH3Y37,"Oesophageal squamous intraepithelial neoplasia (dysplasia), low grade"
+XH0S03,"Benign keratosis, NOS"
+XH63L8,Lichen planuslike keratosis
+XH7AQ2,Large cell acanthoma
+XH36H6,Actinic keratosis
+XH8MN8,PUVA keratosis
+XH5NG4,Arsenical keratosis
+XH13L5,Clear cell acanthoma
+XH65S7,Warty dyskeratoma
+XH0949,Seborrhoeic keratosis
+XH7B58,Solar lentigo
+XH2NM8,Bowen disease
+XH9CL8,Differentiated VIN
+XH6824,Differentiated PeIN
+XH4JA4,Papillary carcinoma in situ
+XH8YK9,"Papillary squamous cell carcinoma, noninvasive"
+XH1U36,Squamous cell carcinoma in situ with questionable stromal invasion
+XH7WM7,"Squamous cell carcinoma in situ, NOS"
+XH3EA2,"Squamous intraepithelial neoplasia, high grade"
+XH7SX5,"Anal intraepithelial neoplasia, grade III"
+XH62N8,"Cervical intraepithelial neoplasia, grade III"
+XH9ND8,"Oesophageal squamous intraepithelial neoplasia (dysplasia), high grade"
+XH6F63,"Vaginal intraepithelial neoplasia, grade III"
+XH5FT2,"Vulvar intraepithelial neoplasia, grade III"
+XH2H04,Queyrat erythroplasia
+XH6RW7,Differentiated intraepithelial neoplasia
+XH3GS1,Basaloid squamous cell carcinoma
+XH0UU4,"Papillary carcinoma, NOS"
+XH6S97,Papillary squamous cell carcinoma
+XH7LH0,"Squamous cell carcinoma, adenoid"
+XH9DC1,"Squamous cell carcinoma, clear cell type"
+XH4CR9,"Squamous cell carcinoma, keratinizing, NOS"
+XH84Q4,"Squamous cell carcinoma, metastatic, NOS"
+XH90Y3,"Squamous cell carcinoma, microinvasive"
+XH0945,"Squamous cell carcinoma, NOS"
+XH2435,"Squamous cell carcinoma, small cell, nonkeratinizing"
+XH6D80,"Squamous cell carcinoma, spindle cell"
+XH5PM0,"Verrucous carcinoma, NOS"
+XH7UR7,Warty carcinoma
+XH6705,"Squamous cell carcinoma, large cell, nonkeratinizing, NOS"
+XH2JN3,Squamous cell carcinoma with horn formation
+XH1E40,Lymphoepithelial carcinoma
+XH4GV2,Schmincke tumour
+XH0Z16,Pseudovascular squamous cell carcinoma
+XH24M0,Papillarybasaloid carcinoma
+XH0EJ7,"Squamous cell carcinoma, HPV positive"
+XH2137,"Squamous cell carcinoma, HPV negative"
+XH6FU0,Wartybasaloid carcinoma
+XH9XR8,Keratoacanthoma
+XH2AW8,"Synovioma, benign"
+XH9B22,"Synovial sarcoma, NOS"
+XH77N6,"Clear cell sarcoma, NOS"
+XH9346,"Synovial sarcoma, spindle cell"
+XH06L8,"Synovial sarcoma, epithelioid cell"
+XH1J28,"Synovial sarcoma, biphasic"
+XH3797,Biphenotypic sinonasal sarcoma
+XH5854,Malignant melanoma of soft parts
+XH9QW0,Microscopic thymoma
+XH4341,"Thymoma, benign"
+XH0707,Ectopic hamartomatous thymoma
+XH6WN9,"Thymoma, type A"
+XH0JH0,"Thymoma, type AB"
+XH66U8,"Thymoma, type B1"
+XH2G89,"Thymoma, type B2"
+XH4EW9,"Thymoma, type B3"
+XH3734,"Thymoma, NOS"
+XH1GA4,Intrapulmonary thymoma
+XH6QN6,Sclerosing thymoma
+XH3DX0,Metaplastic thymoma
+XH6AK2,"Thymic carcinoma, NOS"
+XH6ZG8,Spindle epithelial tumour with thymuslike element
+XH33N4,Intrathyroid thymic carcinoma
+XH56K5,Micronodular thymoma with lymphoid stroma
+XH0TP8,"Sinonasal papilloma, exophytic"
+XH3HQ8,"Transitional papilloma, inverted, NOS"
+XH5A08,"Urothelial papilloma, inverted"
+XH5M82,"Urothelial papilloma, NOS"
+XH12F0,"Papillary urothelial carcinoma, noninvasive"
+XH5GH8,Urothelial carcinoma in situ
+XH4UA2,Cylindrical cell carcinoma
+XH35M0,Schneiderian carcinoma
+XH8EH1,"Transitional cell carcinoma, NOS"
+XH7TL4,Transitional carcinoma
+XH5P27,"Urothelial carcinoma, sarcomatoid"
+XH0NZ4,Papillary urothelial carcinoma
+XH08S6,"Transitional cell carcinoma, micropapillary"
+XH3UJ1,Cloacogenic carcinoma
+XH2V80,Basaloid carcinoma
+XH4W76,"Urothelial carcinoma, micropapillary"
+XH7R01,Cylindrical cell papilloma
+XH4PB5,"Schneiderian papilloma, inverted"
+XH5UU5,Papillary urothelial neoplasm of low malignant potential
+XH8FH7,"Sinonasal papilloma, inverted"
+XH8CD4,"Sinonasal papilloma, oncocytic"
+XH8CX2,"Hydatidiform mole, NOS"
+XH5325,Partial hydatidiform mole
+XH3WM1,Choriocarcinoma combined with other germ cell elements
+XH0774,"Malignant teratoma, trophoblastic"
+XH8PK7,"Choriocarcinoma, NOS"
+XH8FW3,"Trophoblastic tumour, epithelioid"
+XH46G2,Invasive hydatidiform mole
+XH1RM5,Placental site trophoblastic tumour
+XH2N45,Myelodysplastic syndrome with single lineage dysplasia
+XH5B21,Myelodysplastic syndrome with ring sideroblasts and single lineage dysplasia
+XH79X8,Myelodysplastic syndrome with excess blasts
+XH1D20,Refractory anaemia with excess blasts in transformation
+XH5DA2,Myelodysplastic syndrome with multilineage dysplasia
+XH3T02,Myelodysplastic syndrome with isolated del (5q)
+XH0L58,"Therapyrelated myelodysplastic syndrome, NOS"
+XH7PK9,"Myelodysplastic syndrome, NOS"
+XH8BA8,Myelodysplastic syndrome with ring sideroblasts and multilineage dysplasia
+XH3EJ1,"Myeloproliferative neoplasm, unclassifiable"
+XH28M3,"Myelodysplastic/myeloproliferative neoplasm, unclassifiable"
+XH2LK2,"Lymphoproliferative disorder, NOS"
+XH2R75,"Post transplant lymphoproliferative disorder, NOS"
+XH74K1,Polymorphic post transplant lymphoproliferative disorder
+XH0453,Polycythaemia vera
+XH5HH7,"Myeloproliferative neoplasm, NOS"
+XH7GG7,Primary myelofibrosis
+XH4ZM5,Essential thrombocythemia
+XH5NQ7,Chronic neutrophilic leukaemia
+XH51D2,Chronic eosinophilic leukaemia
+XH07H5,Myeloid and lymphoid neoplasms with PDGFRA rearrangement
+XH6QD4,Myeloid neoplasms with PDGFRB rearrangement
+XH1WR8,Myeloid and lymphoid neoplasms with FGFR1 abnormalities
+XH2WB4,Myeloid or lymphoid neoplasm with PCM1JAK2
+XH4S92,"Leukaemia, NOS"
+XH29P0,"Aleukemic leukaemia, NOS"
+XH80C3,"Chronic leukaemia, NOS"
+XH6QV5,"Subacute leukaemia, NOS"
+XH1B20,"Acute leukaemia, NOS"
+XH37U0,Acute biphenotypic leukaemia
+XH2H98,Acute bilineal leukaemia
+XH3VV7,Acute mixed lineage leukaemia
+XH97B7,Mixed phenotype acute leukaemia with t(9;22)(q34;q11.2); BCRABL1
+XH2S51,Mixed phenotype acute leukaemia with t(v;11q23); MLL rearranged
+XH1928,"Mixed phenotype acute leukaemia, B/myeloid, NOS"
+XH4YB5,"Mixed phenotype acute leukaemia, T/myeloid, NOS"
+XH81V3,"B lymphoblastic leukaemia/lymphoma, NOS"
+XH73L9,B lymphoblastic leukaemia/lymphoma with t(9;22)(q34;q11.2); BCRABL1
+XH8GG0,B lymphoblastic leukaemia/lymphoma with t(v;11q23); MLL rearranged
+XH4KA2,B lymphoblastic leukaemia/lymphoma with t(12;21)(p13;q22); TELAML1 (ETV6RUNX1)
+XH24C7,B lymphoblastic leukaemia/lymphoma with hyperdiploidy
+XH2MD9,B lymphoblastic leukaemia/lymphoma with hypodiploidy (Hypodiploid ALL)
+XH4ZL2,B lymphoblastic leukaemia/lymphoma with t(5;14)(q31;q32); IL3IGH
+XH3GU8,B lymphoblastic leukaemia/lymphoma with t(1;19)(q23;p13.3); E2APBX1 (TCF3PBX1)
+XH7Q12,"Lymphoid leukaemia, NOS"
+XH1GQ1,"Lymphatic leukaemia, NOS"
+XH7PW5,"Lymphocytic leukaemia, NOS"
+XH4KS4,Aleukemic lymphoid leukaemia
+XH5BA6,Lymphosarcoma cell leukaemia
+XH8GQ0,Subacute lymphoid leukaemia
+XH15T2,Bcell chronic lymphocytic leukaemia/small lymphocytic lymphoma
+XH6TE2,Adult Tcell leukaemia/lymphoma (HTLV1 positive)
+XH6687,Tcell large granular lymphocytic leukaemia
+XH5EN4,Chronic lymphoproliferative disorder of NK cells
+XH8TD6,"Prolymphocytic leukaemia, NOS"
+XH95H2,"Prolymphocytic leukaemia, Bcell type"
+XH0DU4,"Prolymphocytic leukaemia, Tcell type"
+XH5J37,"Precursor cell lymphoblastic leukaemia, NOS"
+XH7T28,Precursor Tcell lymphoblastic leukaemia
+XH50W7,T lymphoblastic leukaemia/lymphoma
+XH1D04,"B lymphoblastic leukemia/lymphoma, BCRABL1like"
+XH0KD4,B lymphoblastic leukemia/lymphoma with iAMP21
+XH8F29,Early Tcell precursor acute lymphoblastic leukemia
+XH43N4,Acute erythroid leukemia
+XH7S21,"Myeloid leukaemia, NOS"
+XH7LG8,Aleukemic myeloid leukaemia
+XH5DV4,Aleukemic monocytic leukaemia
+XH0E35,Chronic monocytic leukaemia
+XH6JX2,Eosinophilic leukaemia
+XH5JT8,"Monocytic leukaemia, NOS"
+XH1S60,Subacute monocytic leukaemia
+XH7DF6,Subacute myeloid leukaemia
+XH8AA5,"Acute myeloid leukaemia, NOS"
+XH4M02,Acute myeloid leukemia with biallelic mutation of CEBPA
+XH74W8,Acute myeloid leukaemia with mutated NPM1
+XH4XG8,"Chronic myeloid leukaemia, NOS"
+XH9Y46,Acute myeloid leukaemia with t(6;9)(p23;q34); DEKNUP214
+XH1A50,"Acute promyelocytic leukaemia, t(15;17)(q22;q1112)"
+XH78Y4,Acute myelomonocytic leukaemia
+XH2KE3,Acute myeloid leukaemia with inv(3)(q21;q26.2) or t(3.3)(q21;q26.2); RPN1EVI1
+XH7MR1,Acute basophilic leukaemia
+XH3PA4,Acute myeloid leukaemia with abnormal marrow eosinophils
+XH90G0,"Acute myeloid leukaemia, minimal differentiation"
+XH5AH8,Acute myeloid leukaemia without maturation
+XH1XJ9,Acute myeloid leukaemia with maturation
+XH2AB7,"Chronic myelogenous leukaemia, BCR/ABL positive"
+XH21X5,"Atypical chronic myeloid leukaemia, BCR/ABL negative"
+XH26U9,"Atypical chronic myeloid leukaemia, Philadelphia chromosome (Ph1) negative"
+XH9NE2,Acute monocytic leukaemia
+XH1K97,Acute monoblastic and monocytic leukaemia
+XH64R4,Acute myeloid leukaemia with myelodysplasiarelated changes
+XH3CX5,"Acute myeloid leukaemia, t(8;21)(q22;q22)"
+XH1E41,"Acute myeloid leukaemia, 11q23 abnormalities"
+XH6AQ7,Myeloid leukaemia associated with Down Syndrome
+XH4750,Acute megakaryoblastic leukaemia
+XH16K4,Acute myeloid leukaemia (megakaryoblastic) with t(1;22)(p13;q13); RBM15MKL1
+XH7045,Therapy related myeloid neoplasm
+XH6Z50,"Therapyrelated acute myeloid leukaemia, alkylating agent related"
+XH4EJ0,"Therapyrelated acute myeloid leukaemia, epipodophyllotoxinrelated"
+XH3L40,Myeloid sarcoma
+XH1075,Acute panmyelosis with myelofibrosis
+XH6FZ7,Acute myeloid leukemia with BCRABL1
+XH1EK4,Acute myeloid leukemia with mutated RUNX1
+XH67W4,Transient abnormal myelopoiesis
+XH86N4,"Chronic myelomonocytic leukaemia, NOS"
+XH0FC4,"Chronic myelomonocytic leukaemia, Type I"
+XH7HJ7,"Chronic myelomonocytic leukaemia, Type II"
+XH4QZ1,Juvenile myelomonocytic leukaemia
+XH9MA0,Aggressive NKcell leukaemia
+XH5J10,Hairy cell leukaemia
+XH5FJ5,"Malignant lymphoma, NOS"
+XH50P3,"Malignant lymphoma, nonHodgkin, NOS"
+XH5RG7,"B cell lymphoma, NOS"
+XH9MU1,"Lymphosarcoma, NOS"
+XH8226,"Malignant lymphoma, diffuse, NOS"
+XH5WX8,"Malignant lymphoma, noncleaved cell, NOS"
+XH51A9,"Reticulum cell sarcoma, NOS"
+XH9E18,Hairy cell leukaemia variant
+XH1SK1,"Malignant lymphoma, lymphocytic, intermediate differentiation, nodular"
+XH06Q4,"Malignant lymphoma, lymphocytic, poorly differentiated, diffuse"
+XH9PT6,"Malignant lymphoma, small cell, noncleaved, diffuse"
+XH2TN1,"Malignant lymphoma, small cleaved cell, diffuse"
+XH75T5,"Splenic Bcell lymphoma/leukaemia, unclassifiable"
+XH99V9,Splenic diffuse red pulp small Bcell lymphoma
+XH3BP6,Composite Hodgkin and nonHodgkin lymphoma
+XH04Y1,"Bcell lymphoma, unclassifiable, with features intermediate between diffuse large Bcell lymphoma and classical Hodgkin lymphoma"
+XH1FZ7,Primary cutaneous follicle centre lymphoma
+XH73D5,"Monoclonal Bcell lymphocytosis, NOS"
+XH5M35,"Monoclonal Bcell lymphocytosis, nonCLL type"
+XH94F7,"Hodgkin lymphoma, NOS"
+XH22K3,Classical Hodgkin lymphoma posttransplant lymphoproliferative disease
+XH8CB2,"Hodgkin lymphoma, lymphocyterich"
+XH7KX4,"Hodgkin disease, lymphocyte predominance, NOS"
+XH9NJ5,"Hodgkin lymphoma, mixed cellularity, NOS"
+XH7RN9,"Hodgkin lymphoma, lymphocyte depletion, NOS"
+XH7299,"Hodgkin lymphoma, lymphocyte depletion, diffuse fibrosis"
+XH4E19,"Hodgkin lymphoma, lymphocyte depletion, reticular"
+XH2FG7,"Hodgkin lymphoma, nodular lymphocyte predominant"
+XH13B0,Hodgkin granuloma
+XH11Y2,Hodgkin sarcoma
+XH6SC5,"Hodgkin lymphoma, nodular sclerosis, NOS"
+XH51K7,"Hodgkin lymphoma, nodular sclerosis, cellular phase"
+XH62T3,"Hodgkin lymphoma, nodular sclerosis, grade 1"
+XH8K28,"Hodgkin lymphoma, nodular sclerosis, grade 2"
+XH0QZ9,Lymphoplasmacytic lymphoma
+XH43K4,Immunocytoma
+XH9TT4,"Malignant lymphoma, plasmacytoid"
+XH3KQ3,Plasmacytic lymphoma
+XH1VV1,Mantle cell lymphoma
+XH1J80,"Malignant lymphoma, mixed small and large cell, diffuse"
+XH2LN1,Primary effusion lymphoma
+XH8U09,Mediastinal large Bcell lymphoma
+XH0RM6,Fibrinassociated EBV+ diffuse large Bcell lymphoma
+XH1VQ1,"Malignant lymphoma, centroblastic, NOS"
+XH9JY8,"Malignant lymphoma, centroblastic, diffuse"
+XH78W3,Anaplastic large Bcell lymphoma
+XH9L43,"Bcell lymphoma, unclassifiable, with features intermediate between diffuse large Bcell lymphoma and Burkitt lymphoma"
+XH3N15,Diffuse large Bcell lymphoma associated with chronic inflammation
+XH1QK0,EBV positive diffuse large Bcell lymphoma
+XH8657,"Primary cutaneous DLBCL, leg type"
+XH2MP0,Primary diffuse large Bcell lymphoma of CNS
+XH2WM7,"High grade Bcell lymphoma, NOS"
+XH23Z3,High grade Bcell lymphoma with MYC and BCL2 and/or BCL6 rearrangements
+XH86B5,Vitreoretinal lymphoma
+XH7Z25,"Malignant lymphoma, large Bcell, diffuse, immunoblastic, NOS"
+XH4KA9,"Burkitt lymphoma, NOS"
+XH0H23,Burkittlike lymphoma
+XH6B12,Burkitt cell leukaemia
+XH0WP6,Tcell/histiocyte rich large Bcell lymphoma
+XH0MV1,Splenic marginal zone Bcell lymphoma
+XH0LK1,"Follicular lymphoma, NOS"
+XH9RH9,"Follicular lymphoma, pediatric type"
+XH79L3,"Follicular lymphoma, grade 2"
+XH6Y69,"Follicular lymphoma, grade 1"
+XH9L76,"Follicular lymphoma, duodenal type"
+XH6RN1,"Follicular lymphoma, grade 3"
+XH6SU8,Large Bcell lymphoma with IRF4 rearrangement
+XH1X21,"Marginal zone Bcell lymphoma, NOS"
+XH1V99,Extranodal marginal zone lymphoma of mucosaassociated lymphoid tissue
+XH6JB5,Primary choroidal lymphoma
+XH8EM2,In situ mantle cell neoplasia
+XH3SG2,EBV positive mucocutaneous ulcer
+XH4L38,In situ follicular neoplasia
+XH8R56,Mycosis fungoides
+XH0EH1,Granulomatous slack skin
+XH8HN3,Sezary syndrome
+XH3HJ2,"Mature Tcell lymphoma, NOS"
+XH92G2,Lymphoepithelioid lymphoma
+XH14S3,Follicular Tcell lymphoma
+XH6SR1,Nodal peripheral Tcell lymphoma with T follicular helper phenotype
+XH1J86,Angioimmunoblastic Tcell lymphoma
+XH3NV1,Subcutaneous panniculitislike Tcell lymphoma
+XH1951,"Cutaneous Tcell lymphoma, NOS"
+XH2513,Primary cutaneous CD8positive aggressive epidermotropic cytotoxic Tcell lymphoma
+XH7S84,Primary cutaneous acral CD8 positive Tcell lymphoma
+XH7EZ9,"Anaplastic large cell lymphoma, T cell and Null cell type"
+XH1LC0,"Anaplastic large cell lymphoma, NOS"
+XH9484,"Anaplastic large cell lymphoma, ALK positive"
+XH8D49,Hepatosplenic Tcell lymphoma
+XH9FT0,Intestinal Tcell lymphoma
+XH1AG7,Monomorphic epitheliotropic intestinal Tcell lymphoma
+XH5SC3,Primary cutaneous anaplastic large cell lymphoma
+XH0353,Primary mucosal CD30+ Tcell lymphoproliferative disorder
+XH5LU6,"NK/Tcell lymphoma, nasal and nasaltype"
+XH0B02,Indolent Tcell lymphoproliferative disorder of gastrointestinal tract
+XH3QE7,Primary cutaneous CD4 positive small/medium Tcell lymphoproliferative disorder
+XH7EL2,Primary cutaneous CD4positive small/medium Tcell lymphoma
+XH50S7,Intravascular large Bcell lymphoma
+XH9T74,"Anaplastic large cell lymphoma, ALK negative"
+XH05D8,Breast implantassociated anaplastic large cell lymphoma
+XH40C0,Primary cutaneous CD30+ Tcell lymphoproliferative disorder
+XH6TZ4,Systemic EBV positive Tcell lymphoproliferative disease of childhood
+XH84A5,Primary cutaneous gamma/delta Tcell lymphoma
+XH14N1,"Precursor cell lymphoblastic lymphoma, NOS"
+XH42X4,Blastic NKcell lymphoma
+XH1DB1,Blastic plasmacytoid dendritic cell neoplasm
+XH0AK5,Hydroa vacciniformelike lymphoproliferative disorder
+XH4KF3,"Immunoproliferative disease, NOS"
+XH8GW4,Waldenstrom macroglobulinemia
+XH7RJ1,"Heavy chain disease, NOS"
+XH1Y65,Alpha heavy chain disease
+XH1EA7,Gamma heavy chain disease
+XH2JK2,Mu heavy chain disease
+XH3SS7,Immunoproliferative small intestinal disease
+XH71D5,"Lymphomatoid granulomatosis, grade 3"
+XH1NV1,Monoclonal gammopathy of undetermined significance
+XH3U73,Angiocentric immunoproliferative lesion
+XH4P09,Lymphomatoid granulomatosis
+XH2A53,Angioimmunoblastic lymphadenopathy (AIL)
+XH0HS7,Tgamma lymphoproliferative disease
+XH2WA6,Immunoglobulin deposition disease
+XH4F97,"Lymphomatoid granulomatosis, grade 1"
+XH7BG6,"Lymphomatoid granulomatosis, grade 2"
+XH16T1,IgM monoclonal gammopathy of undetermined significance
+XH4BL1,"Plasmacytoma, NOS"
+XH4XA9,Plasma cell myeloma
+XH7GC9,Plasma cell leukaemia
+XH0N40,"Plasmacytoma, extramedullary"
+XH6YR5,Plasmablastic lymphoma
+XH1EB9,ALK positive large Bcell lymphoma
+XH5HJ5,Large Bcell lymphoma arising in HHV8associated multicentric Castleman disease
+XH6A72,Mast cell sarcoma
+XH2992,Malignant mastocytosis
+XH10N1,Aggressive systemic mastocytosis
+XH1H01,Systemic mastocytosis with AHNMD
+XH5191,Systemic mastocytosis with associated haematological clonal nonmast cell disorder
+XH5ER6,Mast cell leukaemia
+XH1VJ3,ErdheimChester disease
+XH1J17,"Mastocytoma, NOS"
+XH74F2,Cutaneous mastocytosis
+XH2RG8,Diffuse cutaneous mastocytosis
+XH8VS0,Urticaria pigmentosa
+XH2Y59,Indolent systemic mastocytosis
+XH2RL8,Solitary mastocytoma of skin
+XH2WJ3,Malignant histiocytosis
+XH7PV7,Histiocytic medullary reticulosis
+XH4XT4,Acute progressive histiocytosis X
+XH8VV4,"Histiocytosis X, NOS"
+XH86U0,HandSchullerChristian disease
+XH60Q1,LettererSiwe disease
+XH0YE1,Nonlipid reticuloendotheliosis
+XH40U7,"Langerhans cell histiocytosis, disseminated"
+XH4JD4,Histiocytic sarcoma
+XH46Q0,True histiocytic lymphoma
+XH8J76,Langerhans cell sarcoma
+XH7UM7,Interdigitating dendritic cell sarcoma
+XH8Q19,"Dendritic cell sarcoma, NOS"
+XH3ZM0,Indeterminate dendritic cell tumour
+XH1JT6,Follicular dendritic cell sarcoma
+XH6ZR5,Follicular dendritic cell tumour
+XH0124,Fibroblastic reticular cell tumour
+XH75E6,Eosinophilic granuloma
+XH0RF4,"Langerhans cell histiocytosis, monostotic"
+XH2PY9,"Langerhans cell histiocytosis, polyostotic"
+XH1J18,Langerhans cell histiocytosis

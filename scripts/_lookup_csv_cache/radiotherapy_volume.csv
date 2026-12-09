@@ -1,0 +1,7 @@
+code,radiotherapy_volume_type
+gtv,Gross Tumor Volume
+ctv,Clinical Target Volume
+ptv,Planning Target Volume
+oar,Organ at Risk
+roi,Region of Interest
+itv,Internal Target Volume

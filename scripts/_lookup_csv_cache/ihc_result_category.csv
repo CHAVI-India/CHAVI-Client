@@ -1,0 +1,10 @@
+code,label
+POSITIVE,Positive
+NEGATIVE,Negative
+EQ,Equivocal
+IND,Indeterminate
+NR,Not Reported
+INTACT,Intact
+LOSS,Loss
+RETAINED,Retained
+nan,Null

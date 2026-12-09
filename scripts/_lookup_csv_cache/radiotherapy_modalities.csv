@@ -1,0 +1,8 @@
+code,label
+Photon EBRT,Photon External Beam Radiation Therapy
+Brachytherapy,Brachytherapy
+Proton EBRT,Proton External Beam Radiation Therapy
+Carbon Ion EBRT,Carbon Ion External Beam Radiation Therapy
+Electron Beam EBRT,Electron Beam External Beam Radiation Therapy
+Neutron EBRT,Neutron External Beam Radiation Therapy
+Other Hadron EBRT,Other Hadron External Beam Radiation Therapy

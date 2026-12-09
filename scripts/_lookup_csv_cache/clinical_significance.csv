@@ -1,0 +1,8 @@
+code,label
+PATH,Pathogenic
+LPATH,Likely Pathogenic
+BEN,Benign
+LBEN,Likely Benign
+VUS,Variant of Unknown Significance
+NR,Not Reported
+NORM,Normal

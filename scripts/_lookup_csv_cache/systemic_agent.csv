@@ -1,0 +1,311 @@
+code,systemic_agent_name
+CHEMBL3301610,Abemaciclib
+CHEMBL254328,Abiraterone
+CHEMBL3707348,Acalabrutinib
+CHEMBL502620,Aclarubicin
+CHEMBL4594350,Adagrasib
+CHEMBL4802254,Afamitresgene Autoleucel
+CHEMBL1173655,Afatinib
+CHEMBL1742982,Aflibercept
+CHEMBL1201438,Aldesleukin
+CHEMBL1738797,Alectinib
+CHEMBL1201587,Alemtuzumab
+CHEMBL705,Alitretinoin
+CHEMBL2396661,Alpelisib
+CHEMBL1455,Altretamine
+CHEMBL601,Aminolevulinic Acid
+CHEMBL4297774,Amivantamab
+CHEMBL1186894,Amrubicin
+CHEMBL43,Amsacrine
+CHEMBL1399,Anastrozole
+CHEMBL3183409,Apalutamide
+CHEMBL1200978,Arsenic Trioxide
+CHEMBL4208229,Asciminib
+CHEMBL2108989,Asparaginase
+CHEMBL3707227,Atezolizumab
+CHEMBL4204794,Avapritinib
+CHEMBL3833373,Avelumab
+CHEMBL3989989,Axicabtagene Ciloleucel
+CHEMBL1289926,Axitinib
+CHEMBL1489,Azacitidine
+CHEMBL2108905,BCG Vaccine
+CHEMBL4298209,Belantamab Mafodotin
+CHEMBL408513,Belinostat
+CHEMBL2111084,Belotecan
+CHEMBL4585668,Belzutifan
+CHEMBL487253,Bendamustine
+CHEMBL1201583,Bevacizumab
+CHEMBL1023,Bexarotene
+CHEMBL409,Bicalutamide
+CHEMBL3187723,Binimetinib
+CHEMBL403664,Bleomycin
+CHEMBL1742992,Blinatumomab
+CHEMBL325041,Bortezomib
+CHEMBL288441,Bosutinib
+CHEMBL1742994,Brentuximab vedotin
+CHEMBL4594618,Brexucabtagene Autoleucel
+CHEMBL3545311,Brigatinib
+CHEMBL2110824,Buserelin
+CHEMBL820,Busulfan
+CHEMBL1201748,Cabazitaxel
+CHEMBL2105717,Cabozantinib
+CHEMBL2108728,Calaspargase Pegol
+CHEMBL1773,Capecitabine
+CHEMBL2325741,Capivasertib
+CHEMBL3188267,Capmatinib
+CHEMBL1351,Carboplatin
+CHEMBL451887,Carfilzomib
+CHEMBL460499,Carmofur
+CHEMBL513,Carmustine
+CHEMBL4297723,Cemiplimab
+CHEMBL2403108,Ceritinib
+CHEMBL1201577,Cetuximab
+CHEMBL515,Chlorambucil
+CHEMBL4802263,Ciltacabtagene Autoleucel
+CHEMBL2068237,Cisplatin
+CHEMBL1619,Cladribine
+CHEMBL1750,Clofarabine
+CHEMBL2146883,Cobimetinib
+CHEMBL3218576,Copanlisib
+CHEMBL601719,Crizotinib
+CHEMBL88,Cyclophosphamide
+CHEMBL803,Cytarabine
+CHEMBL2028663,Dabrafenib
+CHEMBL476,Dacarbazine
+CHEMBL2110732,Dacomitinib
+CHEMBL1554,Dactinomycin
+CHEMBL1743007,Daratumumab
+CHEMBL4297185,Darolutamide
+CHEMBL1421,Dasatinib
+CHEMBL178,Daunorubicin
+CHEMBL1201129,Decitabine
+CHEMBL415606,Degarelix
+CHEMBL1201550,Denileukin Diftitox
+CHEMBL1237023,Denosumab
+CHEMBL384467,Dexamethasone
+CHEMBL411,Diethylstilbestrol
+CHEMBL3137342,Dinutuximab
+CHEMBL92,Docetaxel
+CHEMBL4298124,Dostarlimab
+CHEMBL53463,Doxorubicin
+CHEMBL3301587,Durvalumab
+CHEMBL3039502,Duvelisib
+CHEMBL408350,Edotreotide
+CHEMBL830,Eflornithine
+CHEMBL4297509,Elacestrant
+CHEMBL1743010,Elotuzumab
+CHEMBL4297809,Elranatamab
+CHEMBL3989977,Emapalumab
+CHEMBL3989908,Enasidenib
+CHEMBL3301612,Encorafenib
+CHEMBL3301589,Enfortumab Vedotin
+CHEMBL1983268,Entrectinib
+CHEMBL1082407,Enzalutamide
+CHEMBL4650393,Epcoritamab
+CHEMBL417,Epirubicin
+CHEMBL3545376,Erdafitinib
+CHEMBL1683590,Eribulin
+CHEMBL553,Erlotinib
+CHEMBL1575,Estramustine
+CHEMBL44657,Etoposide
+CHEMBL1908360,Everolimus
+CHEMBL1200374,Exemestane
+CHEMBL1287853,Fedratinib
+CHEMBL1568,Fludarabine
+CHEMBL185,Fluorouracil
+CHEMBL1445,Fluoxymesterone
+CHEMBL806,Flutamide
+CHEMBL549386,Fotemustine
+CHEMBL4303214,Fruquintinib
+CHEMBL1358,Fulvestrant
+CHEMBL3701238,Futibatinib
+CHEMBL939,Gefitinib
+CHEMBL888,Gemcitabine
+CHEMBL1201506,Gemtuzumab Ozogamicin
+CHEMBL3301622,Gilteritinib
+CHEMBL2043437,Glasdegib
+CHEMBL4298092,Glofitamab
+CHEMBL1201247,Goserelin
+CHEMBL90,Histamine dihydrochloride
+CHEMBL1201255,Histrelin
+CHEMBL467,Hydroxyurea
+CHEMBL1201606,Ibritumomab Tiuxetan
+CHEMBL1873475,Ibrutinib
+CHEMBL1117,Idarubicin
+CHEMBL4298199,Idecabtagene Vicleucel
+CHEMBL2216870,Idelalisib
+CHEMBL1024,Ifosfamide
+CHEMBL941,Imatinib
+CHEMBL1282,Imiquimod
+CHEMBL4650215,Inavolisib
+CHEMBL1852688,Infigratinib
+CHEMBL2108611,Inotuzumab Ozogamicin
+CHEMBL1201558,Interferon Alfa-2b
+CHEMBL1615779,Iobenguane I-131
+CHEMBL1789844,Ipilimumab
+CHEMBL481,Irinotecan
+CHEMBL3545131,Isatuximab
+CHEMBL3989958,Ivosidenib
+CHEMBL1201752,Ixabepilone
+CHEMBL2141296,Ixazomib
+CHEMBL1201185,Lanreotide
+CHEMBL554,Lapatinib
+CHEMBL3889654,Larotrectinib
+CHEMBL4558324,Lazertinib
+CHEMBL848,Lenalidomide
+CHEMBL1289601,Lenvatinib
+CHEMBL1444,Letrozole
+CHEMBL1201199,Leuprolide
+CHEMBL4298200,Lifileucel
+CHEMBL4297236,Lisocabtagene Maraleucel
+CHEMBL514,Lomustine
+CHEMBL4297778,Loncastuximab Tesirine
+CHEMBL3286830,Lorlatinib
+CHEMBL3989924,Lu 177-Dotatate
+CHEMBL4297516,Lurbinectedin
+CHEMBL4594406,Lutetium Lu 177 Vipivotide Tetraxetan
+CHEMBL2364649,Margetuximab
+CHEMBL427,Mechlorethamine
+CHEMBL717,Medroxyprogesterone
+CHEMBL1201139,Megestrol Acetate
+CHEMBL852,Melphalan
+CHEMBL4303060,Melphalan Flufenamide
+CHEMBL1425,Mercaptopurine
+CHEMBL34259,Methotrexate
+CHEMBL608533,Midostaurin
+CHEMBL2107354,Mifamurtide
+CHEMBL3545132,Mirvetuximab Soravtansine
+CHEMBL105,Mitomycin
+CHEMBL58,Mitoxantrone
+CHEMBL4650319,Mobocertinib
+CHEMBL1743041,Mogamulizumab
+CHEMBL4297788,Mosunetuzumab
+CHEMBL1743043,Moxetumomab Pasudotox
+CHEMBL428647,Nab-Paclitaxel
+CHEMBL413,Nab-Sirolimus
+CHEMBL3990041,Nadofaragene Firadenovec
+CHEMBL4297984,Naxitamab
+CHEMBL1743047,Necitumumab
+CHEMBL1201112,Nelarabine
+CHEMBL180022,Neratinib
+CHEMBL255863,Nilotinib
+CHEMBL1274,Nilutamide
+CHEMBL502835,Nintedanib
+CHEMBL1094636,Niraparib
+CHEMBL4298153,Nirogacestat Hydrobromide
+CHEMBL2108738,Nivolumab
+CHEMBL1743048,Obinutuzumab
+CHEMBL4298084,Odronextamab
+CHEMBL1201836,Ofatumumab
+CHEMBL521686,Olaparib
+CHEMBL1743049,Olaratumab
+CHEMBL4297610,Olutasidenib
+CHEMBL46286,Omacetaxine Mepesuccinate
+CHEMBL3353410,Osimertinib
+CHEMBL414804,Oxaliplatin
+CHEMBL4298112,Padeliporfin
+CHEMBL189963,Palbociclib
+CHEMBL1201827,Panitumumab
+CHEMBL483254,Panobinostat
+CHEMBL477772,Pazopanib
+CHEMBL2108546,Pegaspargase
+CHEMBL1201561,Peginterferon Alfa-2b
+CHEMBL3137343,Pembrolizumab
+CHEMBL225072,Pemetrexed
+CHEMBL4297522,Pemigatinib
+CHEMBL1580,Pentostatin
+CHEMBL2007641,Pertuzumab
+CHEMBL1585,Pipobroman
+CHEMBL2354444,Pirarubicin
+CHEMBL4650485,Pirtobrutinib
+CHEMBL167731,Pixantrone
+CHEMBL3301582,Polatuzumab Vedotin
+CHEMBL1201477,Polyestradiol Phosphate
+CHEMBL43452,Pomalidomide
+CHEMBL1171837,Ponatinib
+CHEMBL1201481,Porfimer
+CHEMBL1201746,Pralatrexate
+CHEMBL4297597,Pralsetinib
+CHEMBL131,Prednisolone
+CHEMBL635,Prednisone
+CHEMBL1321,Procarbazine
+CHEMBL576982,Quizartinib
+CHEMBL1743059,Racotumomab
+CHEMBL2107816,Radium 223 Dichloride
+CHEMBL225071,Raltitrexed
+CHEMBL1743062,Ramucirumab
+CHEMBL2105348,Ranimustine
+CHEMBL1946170,Regorafenib
+CHEMBL3990044,"Relatlimab ,  Nivolumab"
+CHEMBL1800159,Relugolix
+CHEMBL4298138,Repotrectinib
+CHEMBL4298037,Retifanlimab
+CHEMBL3545110,Ribociclib
+CHEMBL4216467,Ripretinib
+CHEMBL1201576,Rituximab
+CHEMBL343448,Romidepsin
+CHEMBL1173055,Rucaparib
+CHEMBL1789941,Ruxolitinib
+CHEMBL3545262,Sacituzumab Govitecan
+CHEMBL3545185,Selinexor
+CHEMBL4559134,Selpercatinib
+CHEMBL1237024,Sipuleucel-T
+CHEMBL2105737,Sonidegib
+CHEMBL1336,Sorafenib
+CHEMBL4535757,Sotorasib
+CHEMBL1651906,Streptozocin
+CHEMBL4594535,Sugemalimab
+CHEMBL535,Sunitinib
+CHEMBL4298047,Tafasitamab
+CHEMBL4297573,Tagraxofusp
+CHEMBL3137320,Talazoparib
+CHEMBL2108727,Talimogene Laherparepvec
+CHEMBL4594503,Talquetamab
+CHEMBL83,Tamoxifen
+CHEMBL5095292,Tarlatamab
+CHEMBL3414621,Tazemetostat
+CHEMBL4297990,Tebentafusp
+CHEMBL4594505,Teclistamab
+CHEMBL20883,"Tegafur, Gimeracil, Oteracil"
+CHEMBL500576,Temoporfin
+CHEMBL810,Temozolomide
+CHEMBL1201182,Temsirolimus
+CHEMBL3402762,Tepotinib
+CHEMBL468,Thalidomide
+CHEMBL727,Thioguanine
+CHEMBL671,Thiotepa
+CHEMBL3301574,Tisagenlecleucel
+CHEMBL4297840,Tislelizumab
+CHEMBL4297841,Tisotumab Vedotin
+CHEMBL1289494,Tivozanib
+CHEMBL84,Topotecan
+CHEMBL1655,Toremifene
+CHEMBL4297843,Toripalimab
+CHEMBL3348923,Tovorafenib
+CHEMBL450449,Trabectedin
+CHEMBL2103875,Trametinib
+CHEMBL1201585,Trastuzumab
+CHEMBL4297844,Trastuzumab Deruxtecan
+CHEMBL1743082,Trastuzumab Emtansine
+CHEMBL2108658,Tremelimumab
+CHEMBL38,Tretinoin
+CHEMBL1129,"Trifluridine, Tipiracil"
+CHEMBL1201334,Triptorelin
+CHEMBL462019,Trofosfamide
+CHEMBL3989868,Tucatinib
+CHEMBL3948730,Umbralisib
+CHEMBL1096885,Valrubicin
+CHEMBL24828,Vandetanib
+CHEMBL1229517,Vemurafenib
+CHEMBL3137309,Venetoclax
+CHEMBL159,Vinblastine
+CHEMBL90555,Vincristine
+CHEMBL501867,Vincristine Liposome
+CHEMBL238071,Vindesine
+CHEMBL2110725,Vinflunine
+CHEMBL553025,Vinorelbine
+CHEMBL473417,Vismodegib
+CHEMBL4279047,Vorasidenib
+CHEMBL98,Vorinostat
+CHEMBL3936761,Zanubrutinib
+CHEMBL2109427,Zolbetuximab

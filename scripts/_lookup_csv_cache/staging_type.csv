@@ -1,0 +1,8 @@
+code,label
+CLINICAL,Clinical
+PATHOLOGICAL,Pathological
+RADIOLOGICAL,Radiological
+POSTTHERAPY,Post Therapy
+PRETHERAPY,Pre Therapy
+RECURRENT,Recurrent
+UNK,Unknown

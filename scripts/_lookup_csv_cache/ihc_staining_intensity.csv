@@ -1,0 +1,7 @@
+code,label
+STRONG,Strong
+MODERATE,Modearate
+WEAK,Weak
+INDETERMINATE,Indeterminate
+UNKNOWN,Unknown
+STAIN_FAILURE,Stain Failure

@@ -1,3 +1,4 @@
+import datetime
 import json
 import logging
 import os
@@ -11,9 +12,10 @@ from django.db.models import Case, Count, Exists, F, IntegerField, Max, OuterRef
 from django.http import JsonResponse, Http404, FileResponse, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
+from django.utils import timezone
 from django.views.generic import ListView, View
 
-from client_app.models import Patient, DICOMStudy, DICOMSeries, DICOMInstance
+from client_app.models import Patient, DICOMStudy, DICOMSeries, DICOMInstance, Project
 from deidentification.models import DeidPatient, DeidentificationJob
 
 logger = logging.getLogger(__name__)
@@ -76,6 +78,56 @@ def _annotate_patient_list(qs):
     )
 
 
+def _parse_datetime_bound(date_value, time_value):
+    """Parse a ``YYYY-MM-DD`` date with an optional ``HH:MM`` time.
+
+    Returns a timezone-aware :class:`datetime.datetime` when a time part is
+    present (interpreted in the server TIME_ZONE), a
+    :class:`datetime.date` when only a date is given, or ``None`` when the
+    date is missing/invalid. Callers use the returned type to decide between
+    an exact ``__gte``/``__lte`` bound and a ``__date__gte``/
+    ``__date__lte`` whole-day bound on a DateTimeField.
+    """
+    date_value = (date_value or '').strip()
+    if not date_value:
+        return None
+    try:
+        day = datetime.date.fromisoformat(date_value)
+    except ValueError:
+        return None
+    time_value = (time_value or '').strip()
+    if time_value:
+        try:
+            return timezone.make_aware(
+                datetime.datetime.combine(day, datetime.time.fromisoformat(time_value)))
+        except ValueError:
+            pass
+    return day
+
+
+def _apply_datetime_range(qs, field, params, from_key, to_key):
+    """Apply an inclusive from/to range to a DateTimeField-backed lookup.
+
+    A time part (e.g. ``created_from_time=14:30``) tightens the bound to
+    that exact time; without a time the date part is used so the whole day
+    is included.
+    """
+    bound_from = _parse_datetime_bound(
+        params.get(from_key), params.get(f'{from_key}_time'))
+    if isinstance(bound_from, datetime.datetime):
+        qs = qs.filter(**{f'{field}__gte': bound_from})
+    elif bound_from:
+        qs = qs.filter(**{f'{field}__date__gte': bound_from})
+
+    bound_to = _parse_datetime_bound(
+        params.get(to_key), params.get(f'{to_key}_time'))
+    if isinstance(bound_to, datetime.datetime):
+        qs = qs.filter(**{f'{field}__lte': bound_to})
+    elif bound_to:
+        qs = qs.filter(**{f'{field}__date__lte': bound_to})
+    return qs
+
+
 def apply_patient_list_filters(qs, params):
     """Apply the patient list filter params (QueryDict or plain dict) to a Patient queryset."""
     qs = _annotate_patient_list(qs)
@@ -99,6 +151,24 @@ def apply_patient_list_filters(qs, params):
     gender = params.get('gender', 'all')
     if gender and gender != 'all':
         qs = qs.filter(gender=gender)
+
+    # --- Project filter (patient-level M2M enrolment) ---
+    project = params.get('project', '').strip()
+    if project and project != 'all':
+        qs = qs.filter(
+            pk__in=Patient.objects.filter(
+                patient_project__chavi_project_id=project
+            ).values('pk')
+        )
+
+    # --- Diagnosis filter (ICD code/label text search) ---
+    diagnosis = params.get('diagnosis', '').strip()
+    if diagnosis:
+        qs = qs.filter(
+            pk__in=Patient.objects.filter(
+                diagnosis__diagnosis__label__icontains=diagnosis
+            ).values('pk')
+        )
 
     # --- Job status filter ---
     job_status = params.get('job_status', 'all')
@@ -124,45 +194,32 @@ def apply_patient_list_filters(qs, params):
         elif study_count_op == 'gt':
             qs = qs.filter(study_count__gt=val)
 
-    # --- Created date range ---
-    created_from = params.get('created_from', '').strip()
-    created_to = params.get('created_to', '').strip()
-    if created_from:
-        qs = qs.filter(created_at__date__gte=created_from)
-    if created_to:
-        qs = qs.filter(created_at__date__lte=created_to)
+    # --- Created date range (with optional time) ---
+    qs = _apply_datetime_range(qs, 'created_at', params, 'created_from', 'created_to')
 
-    # --- Updated date range ---
-    updated_from = params.get('updated_from', '').strip()
-    updated_to = params.get('updated_to', '').strip()
-    if updated_from:
-        qs = qs.filter(updated_at__date__gte=updated_from)
-    if updated_to:
-        qs = qs.filter(updated_at__date__lte=updated_to)
+    # --- Updated date range (with optional time) ---
+    qs = _apply_datetime_range(qs, 'updated_at', params, 'updated_from', 'updated_to')
 
     # --- Latest study created/updated date range (DICOMStudy aggregates) ---
-    study_created_from = params.get('study_created_from', '').strip()
-    study_created_to = params.get('study_created_to', '').strip()
-    if study_created_from:
-        qs = qs.filter(latest_study_created__date__gte=study_created_from)
-    if study_created_to:
-        qs = qs.filter(latest_study_created__date__lte=study_created_to)
+    qs = _apply_datetime_range(
+        qs, 'latest_study_created', params, 'study_created_from', 'study_created_to')
+    qs = _apply_datetime_range(
+        qs, 'latest_study_updated', params, 'study_updated_from', 'study_updated_to')
 
-    study_updated_from = params.get('study_updated_from', '').strip()
-    study_updated_to = params.get('study_updated_to', '').strip()
-    if study_updated_from:
-        qs = qs.filter(latest_study_updated__date__gte=study_updated_from)
-    if study_updated_to:
-        qs = qs.filter(latest_study_updated__date__lte=study_updated_to)
-
-    # --- Deid updated date range (DeidPatient.updated_at) ---
-    deid_updated_from = params.get('deid_updated_from', '').strip()
-    deid_updated_to = params.get('deid_updated_to', '').strip()
+    # --- Deid updated date range (DeidPatient.updated_at, with optional time) ---
+    deid_updated_from = _parse_datetime_bound(
+        params.get('deid_updated_from'), params.get('deid_updated_from_time'))
+    deid_updated_to = _parse_datetime_bound(
+        params.get('deid_updated_to'), params.get('deid_updated_to_time'))
     if deid_updated_from or deid_updated_to:
         deid_patient_ids = DeidPatient.objects.all()
-        if deid_updated_from:
+        if isinstance(deid_updated_from, datetime.datetime):
+            deid_patient_ids = deid_patient_ids.filter(updated_at__gte=deid_updated_from)
+        elif deid_updated_from:
             deid_patient_ids = deid_patient_ids.filter(updated_at__date__gte=deid_updated_from)
-        if deid_updated_to:
+        if isinstance(deid_updated_to, datetime.datetime):
+            deid_patient_ids = deid_patient_ids.filter(updated_at__lte=deid_updated_to)
+        elif deid_updated_to:
             deid_patient_ids = deid_patient_ids.filter(updated_at__date__lte=deid_updated_to)
         qs = qs.filter(pk__in=deid_patient_ids.values_list('patient_id', flat=True))
 
@@ -248,19 +305,32 @@ class DeidPatientListView(DeidPermissionRequiredMixin, ListView):
         context['search'] = self.request.GET.get('search', '')
         context['deid_status'] = self.request.GET.get('deid_status', 'all')
         context['gender'] = self.request.GET.get('gender', 'all')
+        context['project'] = self.request.GET.get('project', '')
+        context['diagnosis'] = self.request.GET.get('diagnosis', '')
         context['job_status'] = self.request.GET.get('job_status', 'all')
         context['study_count_op'] = self.request.GET.get('study_count_op', 'all')
         context['study_count_val'] = self.request.GET.get('study_count_val', '')
         context['created_from'] = self.request.GET.get('created_from', '')
         context['created_to'] = self.request.GET.get('created_to', '')
+        context['created_from_time'] = self.request.GET.get('created_from_time', '')
+        context['created_to_time'] = self.request.GET.get('created_to_time', '')
         context['updated_from'] = self.request.GET.get('updated_from', '')
         context['updated_to'] = self.request.GET.get('updated_to', '')
+        context['updated_from_time'] = self.request.GET.get('updated_from_time', '')
+        context['updated_to_time'] = self.request.GET.get('updated_to_time', '')
         context['study_created_from'] = self.request.GET.get('study_created_from', '')
         context['study_created_to'] = self.request.GET.get('study_created_to', '')
+        context['study_created_from_time'] = self.request.GET.get('study_created_from_time', '')
+        context['study_created_to_time'] = self.request.GET.get('study_created_to_time', '')
         context['study_updated_from'] = self.request.GET.get('study_updated_from', '')
         context['study_updated_to'] = self.request.GET.get('study_updated_to', '')
+        context['study_updated_from_time'] = self.request.GET.get('study_updated_from_time', '')
+        context['study_updated_to_time'] = self.request.GET.get('study_updated_to_time', '')
         context['deid_updated_from'] = self.request.GET.get('deid_updated_from', '')
         context['deid_updated_to'] = self.request.GET.get('deid_updated_to', '')
+        context['deid_updated_from_time'] = self.request.GET.get('deid_updated_from_time', '')
+        context['deid_updated_to_time'] = self.request.GET.get('deid_updated_to_time', '')
+        context['projects'] = Project.objects.order_by('project_name')
         # Sort / page-size state
         sort = self.request.GET.get('sort', self.DEFAULT_SORT)
         context['current_sort'] = sort if sort in self.SORT_MAP else self.DEFAULT_SORT

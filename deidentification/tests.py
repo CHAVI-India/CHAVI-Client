@@ -1,4 +1,6 @@
+import datetime
 import tempfile
+from decimal import Decimal
 from unittest.mock import MagicMock, patch
 
 from django.test import SimpleTestCase, TestCase, override_settings
@@ -395,3 +397,169 @@ class DeidQueueRoutingTests(SimpleTestCase):
             'deidentification.tasks.import_legacy_mapping_task',
         ):
             self.assertEqual(self._route_queue(name), 'default', name)
+
+
+class PatientListFilterTests(TestCase):
+    """Project / diagnosis / time-bounded date filters on the deid patient list."""
+
+    def setUp(self):
+        from django.contrib.auth.models import Permission, User
+        from django.utils import timezone
+
+        from client_app.models import Patient, Project, SiteConfiguration
+        from lookup.models import (
+            LookupFMACode,
+            LookupICDCode,
+            LookupLaterality,
+            LookupMajorCancerCategory,
+            LookupPresentation,
+        )
+
+        SiteConfiguration.objects.create(
+            chavi_center_id='TEST', center_name='Test Center')
+
+        self.project_a = Project.objects.create(
+            chavi_project_id='PROJ-A', project_name='Project Alpha')
+        self.project_b = Project.objects.create(
+            chavi_project_id='PROJ-B', project_name='Project Beta')
+
+        self.cancer_cat = LookupMajorCancerCategory.objects.create(
+            code='TEST-BREAST', label='Breast (test)')
+        self.icd = LookupICDCode.objects.create(
+            code='TEST-ICD-1', label='Malignant neoplasm of breast (test)',
+            icd_version=Decimal('11.0'))
+        self._presentation = LookupPresentation.objects.create(
+            code='TEST-NEW', label='New primary (test)')
+        self._fma = LookupFMACode.objects.create(code='TEST-F1', label='Breast (test)')
+        self._laterality = LookupLaterality.objects.create(code='TEST-L', label='Left (test)')
+
+        self.tz = timezone
+
+        # P1: enrolled in project A, breast diagnosis, created 08:00 on 2024-01-01
+        p1 = Patient.objects.create(patient_id='P1')
+        p1.patient_project.add(self.project_a)
+        p1.diagnosis_set.create(
+            cancer_system=self.cancer_cat,
+            diagnosis=self.icd,
+            presentation_type=self._presentation,
+            cancer_site=self._fma,
+            cancer_side=self._laterality,
+        )
+        self._set_created_at(p1, timezone.make_aware(
+            datetime.datetime(2024, 1, 1, 8, 0)))
+
+        # P2: enrolled in project B, no diagnosis, created 09:00 on 2024-01-01
+        p2 = Patient.objects.create(patient_id='P2')
+        p2.patient_project.add(self.project_b)
+        self._set_created_at(p2, timezone.make_aware(
+            datetime.datetime(2024, 1, 1, 9, 0)))
+
+        self.user = User.objects.create_user(username='deidlist', password='pw')
+        self.user.user_permissions.add(
+            Permission.objects.get(
+                content_type__app_label='deidentification',
+                codename='view_deidpatient'))
+        self.client.force_login(self.user)
+
+    @staticmethod
+    def _set_created_at(patient, dt):
+        """Persist an explicit created_at. `auto_now_add` only fires on
+        insert, so a second save preserves the value we assign."""
+        patient.created_at = dt
+        patient.save()
+
+    def _get(self, **params):
+        response = self.client.get('/deidentification/', params)
+        self.assertEqual(response.status_code, 200)
+        return response
+
+    def _ids(self, response):
+        return {p.patient_id for p in response.context['patients']}
+
+    def test_project_filter_narrows_list(self):
+        response = self._get(project='PROJ-A')
+        self.assertEqual(self._ids(response), {'P1'})
+        self.assertEqual(response.context['total_count'], 1)
+
+    def test_project_all_shows_everyone(self):
+        response = self._get(project='all')
+        self.assertEqual(response.context['total_count'], 2)
+
+    def test_diagnosis_filter_narrows_list(self):
+        response = self._get(diagnosis='breast')
+        self.assertEqual(self._ids(response), {'P1'})
+
+    def test_project_and_diagnosis_filters_combine(self):
+        # AND semantics: P1 matches both; P2 matches neither.
+        response = self._get(project='PROJ-A', diagnosis='breast')
+        self.assertEqual(self._ids(response), {'P1'})
+        # No patient is enrolled in PROJ-B AND has a breast diagnosis.
+        response = self._get(project='PROJ-B', diagnosis='breast')
+        self.assertEqual(response.context['total_count'], 0)
+
+    def test_created_from_time_excludes_earlier_same_day(self):
+        response = self._get(created_from='2024-01-01', created_from_time='08:30')
+        self.assertEqual(self._ids(response), {'P2'})
+
+    def test_created_date_only_includes_whole_day(self):
+        response = self._get(created_from='2024-01-01', created_to='2024-01-01')
+        self.assertEqual(response.context['total_count'], 2)
+
+    def test_created_to_time_excludes_later_same_day(self):
+        response = self._get(created_to='2024-01-01', created_to_time='08:30')
+        self.assertEqual(self._ids(response), {'P1'})
+
+    def test_time_filter_combines_with_project_filter(self):
+        # P1 (project A) was created at 08:00, before the 08:30 bound.
+        response = self._get(
+            project='PROJ-A', created_from='2024-01-01',
+            created_from_time='08:30')
+        self.assertEqual(response.context['total_count'], 0)
+
+    def test_pagination_respects_filters(self):
+        from client_app.models import Patient
+
+        # Eleven more patients enrolled in project A (12 total in PROJ-A).
+        for i in range(3, 14):
+            p = Patient.objects.create(patient_id=f'P{i}')
+            p.patient_project.add(self.project_a)
+            self._set_created_at(p, self.tz.make_aware(
+                datetime.datetime(2024, 1, 1, 10, 0)))
+
+        response = self._get(project='PROJ-A', per_page=10, page=1)
+        self.assertEqual(len(response.context['patients']), 10)
+        self.assertEqual(response.context['total_count'], 12)
+        # Pagination links must carry the active filter forward.
+        self.assertIn('project=PROJ-A', response.context['query_string'])
+        self.assertIn('per_page=10', response.context['query_string'])
+
+        last = self._get(project='PROJ-A', per_page=10, page=2)
+        self.assertEqual(len(last.context['patients']), 2)
+
+
+class DatetimeBoundParsingTests(SimpleTestCase):
+    """_parse_datetime_bound handles date, date+time and invalid inputs."""
+
+    def _bound(self, date_value, time_value):
+        from deidentification.views import _parse_datetime_bound
+        return _parse_datetime_bound(date_value, time_value)
+
+    def test_date_only(self):
+        self.assertEqual(self._bound('2024-01-01', ''), datetime.date(2024, 1, 1))
+
+    def test_date_and_time(self):
+        from django.utils import timezone
+        self.assertEqual(
+            self._bound('2024-01-01', '14:30'),
+            timezone.make_aware(datetime.datetime(2024, 1, 1, 14, 30)))
+
+    def test_missing_date(self):
+        self.assertIsNone(self._bound('', '14:30'))
+        self.assertIsNone(self._bound(None, None))
+
+    def test_invalid_date_ignored(self):
+        self.assertIsNone(self._bound('01-01-2024', ''))
+
+    def test_invalid_time_falls_back_to_date(self):
+        self.assertEqual(
+            self._bound('2024-01-01', '99:99'), datetime.date(2024, 1, 1))

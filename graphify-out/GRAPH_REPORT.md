@@ -1,35 +1,35 @@
-# Graph Report - CHAVI-Client  (2026-12-06)
+# Graph Report - CHAVI-Client  (2026-12-09)
 
 ## Corpus Check
-- 713 files · ~1,531,539 words
+- 714 files · ~1,533,001 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 222 file(s) not represented in the graph (top: .doctree 152, (none) 24, .csv 13)
+- Unclassified: 278 file(s) not represented in the graph (top: .doctree 152, .csv 69, (none) 24)
 
 ## Summary
-- 13811 nodes · 31936 edges · 630 communities (286 shown, 344 thin omitted)
-- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 3823 edges (avg confidence: 0.91)
+- 13848 nodes · 31949 edges · 678 communities (294 shown, 384 thin omitted)
+- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 3751 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `84834d4c`
+- Built from commit: `635e0e78`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- ExtractionJobTaskRunTests
+- BackgroundTask
 - Extractor Forms & Deid Config
 - ResponseModel
 - InstructorExtractionService
-- RetrievalBatch
-- django_db_models_deletion
+- patient_data.py
+- ArchiveConfiguration
 - QRClientTests
-- ArchiveLocationForm
+- prepare_location
 - TestCase
 - DicomPermissionRequiredMixin
 - TextDeidentificationService
 - list_views.py
-- resources.py
-- RemoteDICOMNode
+- DateValidationMixin
+- make_study
 - TaskRun
 - Clinical List Views
 - SchemaDiscoveryService
@@ -60,11 +60,11 @@
 - DICOM Instance Selection
 - Qu
 - Patient
-- extractor/tests.py
+- review.py
 - qe
 - lookup/views.py
 - url_policy.py
-- json
+- ArchivedStudy
 - viewsets.py
 - jedison.js
 - 0035_recover_archived_studies.py
@@ -93,9 +93,9 @@
 - TestNodeCRUD
 - StagedPipelineTests
 - $e
-- embedding_index.py
+- embeddings.py
 - InstructorExtractionService
-- TestPageRendering
+- ArchiveViewTestCase
 - find_patient
 - oe
 - DICOM Server
@@ -105,28 +105,28 @@
 - client_app/forms.py
 - django
 - i
-- meddeid_pipeline_db_test.py
+- json
 - DICOMStudy
 - c
 - main.js
 - clinical_data_deidentification.py
 - DICOM Archive
-- pathlib
+- test_j2k_roundtrip.py
 - time
 - TextDeidentificationService
 - i
 - qr_client.py
-- sync_service.py
+- ArchiveLocation
 - text_deidentification.py
 - BulkDICOMMatchingView
 - Independent Validation — MedDeID English Synthetic Benchmark
-- find_patient
-- model_capabilities.py
+- Li
+- re
 - Li
 - LlmDeidEndToEndTests
 - re
 - import_serializers.py
-- BulkPatientListTests
+- LookupPresentation
 - en
 - Iu
 - TestLocationCrud
@@ -143,16 +143,16 @@
 - is
 - tests_task_resume.py
 - ee
-- ModelSetupMixin
+- dicom_server/tasks.py
 - ExtractionPlanTests
-- CsvRowPipelineTests
+- make_rt_dataset
 - In
 - Django Admin UI
 - AccountAdapter
 - import_serializers.py
 - PatientDataExportView
 - TestManualTriggers
-- _upsert_study
+- README.md
 - Be
 - DICOM Data Export
 - EpigeneticData
@@ -166,7 +166,7 @@
 - register
 - TestTaskStatusView
 - ue
-- encrypted_model_fields_fields
+- $n
 - De-identification
 - AdverseEffectsResource
 - ComorbidityResource
@@ -200,7 +200,7 @@
 - LoopbackSCPTests
 - ._execute_table_call
 - Cytogenetics
-- re
+- qa
 - DateFormatParser
 - GermlineGenomicAlterations
 - te
@@ -208,10 +208,10 @@
 - H
 - ye
 - ._selected
-- Qi
+- Ve
 - 0034_seed_default_pipeline.py
-- $n
-- H
+- z
+- ui
 - Je
 - SomaticGenomicAlterations
 - CHAVI-Client
@@ -235,11 +235,11 @@
 - PatientAssessmentImportSerializer
 - xs
 - PatientReportedOutcomeImportSerializer
-- Ii
+- embedding_index.py
 - SurgeryImportSerializer
 - SystemicTherapyImportSerializer
-- validate_transforms
-- Je
+- EmbeddingIndexTests
+- H
 - LiveDicomServerTest
 - BaseCommand
 - .get_search_results
@@ -247,15 +247,14 @@
 - 0006_alter_symptom_duration_of_symptom.py
 - 0009_patientdicomfile_processed_and_more.py
 - matcherFromTokens
-- .stage_extract
+- make_field
 - LlmNerClient
 - .get_export_resource_class
 - D
 - KwargComponent
-- DICOM Archive — Docker deployment
 - .get_export_resource_class
-- TestLocationCrud
-- le
+- _auto_retrieve_patient_node
+- views_lookup_embeddings.py
 - Te
 - export_dicom_data
 - de
@@ -269,7 +268,7 @@
 - 0027_model_max_tokens_nullable.py
 - Migration Diagnostic and Repair Scripts
 - select2.full.min.js
-- DeidentificationChainTests
+- PatientListFilterTests
 - pandas
 - Results
 - Ya
@@ -280,7 +279,7 @@
 - SelectAdapter
 - CeleryProgressBar
 - n
-- TestLocationTestView
+- Se
 - review.js
 - FK Relationship Tracking
 - Extractor App (LLM Extraction)
@@ -298,33 +297,29 @@
 - webauthn-json.js
 - Body
 - Ks
-- schedule_bulk.py
 - PatientAutoRetrievalSignalTests
-- hi
 - Hr
-- Ji
-- nt
+- gs
+- LookupEmbedding
 - .get_template_data
 - ForeignKeyInitMixin
 - AttachBody
 - _classCallCheck
 - Headers
 - chaviclient-dicom
-- LookupAJCCStagePrefix
+- Features and Functionality
 - .readthedocs.yaml
 - actions.js
 - domManip
 - BaseSelection
 - 0037_fileupload_file_size.py
-- Ii
+- SemanticSearchService
 - tu
 - settings.py
 - Containers
 - Help Text Expansion Plan (client_app models)
 - Search
-- K
 - LintUITest
-- LookupClinicalSignificance
 - Information about icons in this directory
 - FileImportJSON
 - Animation
@@ -338,11 +333,12 @@
 - qn
 - Lookup App API Integration
 - chunk_text
-- LookupDrugRoute
+- Global Constraints
+- ks
 - UrlTemplate
 - js/wNumb.min.js
 - wnumb/wNumb.min.js
-- bulk_selection.py
+- FileImportUUIDValues
 - Da
 - LookupResponseType
 - chaviclient-celery-beat
@@ -353,35 +349,44 @@
 - chaviclient-proxy
 - chaviclient-rabbitmq
 - Comorbidity
-- LookupSurgicalProcedures
-- SimpleTestCase
-- BulkScheduleForm
-- LookupTreatmentEffect
+- qe
+- DurationFilterTests
+- EmbeddingConfiguration
+- ChunkedEmbeddingServiceTests
 - static/extractor/review.js
 - LookupPerformanceStatus
-- ae
+- dicom_archive/admin.py
 - t
 - s
-- TestTaskStatusView
-- .sync_with_api
-- ie
-- 0013_lookup_treatment_sequence.py
-- 0015_lookup_units.py
-- 0041_lookup_staging_type.py
+- dicom_archive/views.py
+- _SourceIndex
+- cs
+- ChunkedEmbeddingTaskTests
+- LookupAJCCMStageDescriptor
+- LookupAJCCNStageDescriptor
+- LookupCytogeneticAbnormality
+- LookupExpressionUnits
 - LookupNodalAssessmentType
-- data_import/models.py
+- LookupFMACode
+- LookupGrade
+- LookupICDCode
+- Step6DateFormatForm
 - LookupLabResultsUnits
 - nodeName
+- LookupIHCAntibody
 - ._initBody
 - primitiveToNode
 - LookupRadiotherapyVolumeType
+- LookupIHCResult
 - services
 - healthcheck
 - LookupSystemicTherapyType
 - Client-App Model Docstrings Implementation Plan
 - diagnose-migrations.sh
 - repair-migrations.sh
+- LookupIHCStainingIntensity
 - api.js
+- LookupLaboratoryTest
 - LookupStagingSystem
 - ThemeUnfold
 - ajax-form.js
@@ -391,61 +396,86 @@
 - LookupSystemicAgent
 - export_selectable_fields.js
 - js/alpine.persist.js
+- LookupRTLocation
 - html/_static/doctools.js
 - _highlight
 - _build/_static/doctools.js
 - _highlight
+- LookupStageDescriptor
 - buildAstral
 - getContextualTokenSeparator
+- LookupSystemicTherapyRegimen
+- LookupTreatmentIntent
 - Command
 - django_apps
-- P
+- Vs
 - _serialize_patient_clinical_data
-- DICOMServerConfiguration
-- TemplateView
+- find_studies
+- RbacPermissionRequiredMixin
+- Symptom
+- TestPermissionGating
 - ts
-- chavi_client/urls.py
-- LookupDoseUnits
+- _find_studies_on_assoc
+- OtherTreatmentResource
+- 0005_lookup_fma_code.py
+- 0006_lookup_presentation.py
 - PatientSearchView
-- LookupEpigeneticAbnormalityType
-- LookupLesionType
+- 0007_lookup_outcome_type.py
+- 0011_lookup_cosmic.py
+- 0016_lookup_drug_route.py
+- 0018_lookup_outcome.py
+- 0022_lookup_ajcc_tstage.py
 - bi
 - SystemicTherapyResource
+- 0025_lookup_diagnostic_modality.py
+- 0029_lookup_pathology.py
+- 0037_lookup_ihc_result.py
 - 0008_lookup_lesion_type.py
+- 0038_lookup_ihc_staining_intensity.py
+- 0040_lookup_treatment_effect.py
+- 0043_lookup_mass_units.py
+- 0047_lookup_radiotherapy_anatomical_location.py
+- 0049_lookup_symptoms.py
+- 0050_lookup_severity.py
+- 0054_lookup_gene_expression_units.py
 - verify_easyocr_model_store.sh
+- PatientAssessmentListView
 - theme.js
 - AjaxAdapter
 - CeleryWebSocketProgressBar
-- LookupRadiotherapyModality
 - Stepper
 - MedDeID English synthetic data v3
-- FileTypeBadge
-- LookupRadiotherapyTechnique
 - initSidebarQuickFilter
 - urlify.js
 - resolve
 - initHeavy
-- LookupRadiotherapyType
+- Accordion
 - BulkActionToolbar
-- LookupSeverity
-- LookupSizeUnits
-- BackLink
+- Button
+- Card
+- FeatureTile
 - ui.py
 - FilterBar
-- SectionHeader
+- LinkChip
+- LogFeed
+- Message
 - html/_static/documentation_options.js
 - _build/_static/documentation_options.js
 - SOFTWARE-AND-MODEL-LICENSING.md
 - INSTALL_PGVECTOR.sh
 - inspect
-- LookupSymptoms
+- PageHeader
+- SearchBar
+- Step8LookupMappingForm
+- Step9MissingRelationsForm
+- Step4FieldMappingForm
+- Step5ColumnValueMappingForm
 - InfiniteScroll
 - DiagnosisListView
 - EpigeneticDataListView
 - D
 - Pe
-- DICOMStudy
-- 0034_seed_default_pipeline.py
+- DICOM Server (`dicom_server`)
 - 0002_lookup_laterality.py
 - 0004_lookup_icd_code.py
 - 0009_lookup_response_type.py
@@ -481,27 +511,19 @@
 - 0057_lookup_surgical_procedure.py
 - 0058_lookup_nodal_assessment_type.py
 - A
-- ImmunohistochemistryListView
-- SystemicTherapyListView
 - Pagination
-- Alert
 - CheckCard
-- FormField
-- IconButton
-- Modal
-- NotificationDropdown
 - Progress
-- StatCard
 - createCache
 
 ## God Nodes (most connected - your core abstractions)
-1. `Patient` - 150 edges
+1. `Patient` - 139 edges
 2. `lt()` - 136 edges
-3. `DICOMStudy` - 129 edges
+3. `DICOMStudy` - 121 edges
 4. `c()` - 118 edges
 5. `is` - 115 edges
 6. `UnifiedClinicalDataResource` - 114 edges
-7. `TaskRun` - 113 edges
+7. `TaskRun` - 109 edges
 8. `gi` - 87 edges
 9. `gi` - 87 edges
 10. `RemoteDICOMNode` - 83 edges
@@ -513,151 +535,155 @@
   README.md → extractor/models.py
 - `Recommendation` --references--> `ClientConfiguration`  [INFERRED]
   docs/superpowers/plans/2026-10-17-deid-pipeline-test.md → extractor/models.py
+- ``TextDeidentificationPipelineConfig` (new)` --references--> `TextDeidentificationPipelineConfig`  [INFERRED]
+  docs/superpowers/plans/2026-10-17-deid-pipeline-config.md → extractor/models.py
 - ``data-*` attributes` --references--> `KwargComponent`  [INFERRED]
-  docs/ui-styleguide.md → components/ui.py
-- `Rules` --references--> `KwargComponent`  [INFERRED]
   docs/ui-styleguide.md → components/ui.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (630 total, 344 thin omitted)
+## Communities (678 total, 384 thin omitted)
 
-### Community 1 - "ExtractionJobTaskRunTests"
-Cohesion: 0.09
-Nodes (5): CsvRowTaskRunTests, DeidTaskRunTests, ExtractionJobTaskRunTests, ExtractorTaskRunVisibilityTests, _make_user()
+### Community 1 - "BackgroundTask"
+Cohesion: 0.04
+Nodes (11): BackgroundTask, Meta, process_csv_row_task(), CsvRowPipelineTests, CsvRowTaskRunTests, DeidTaskRunTests, ExtractionJobTaskRunTests, ExtractorTaskRunVisibilityTests (+3 more)
 
 ### Community 2 - "Extractor Forms & Deid Config"
-Cohesion: 0.02
-Nodes (113): File Map, Task 1: `extraction_fields_per_call` client configuration, 3-way A/B on the synthetic Indian docs (scripts/ab_deid_test.py), Engine architecture note (evaluated), File Structure, Follow-up (2026-10-15): OpenMed engine + age/duration/allowlist fixes, Global Constraints, LLM NER Alternative for Text Deidentification — Implementation Plan (+105 more)
+Cohesion: 0.03
+Nodes (95): File Map, Task 1: `extraction_fields_per_call` client configuration, 3-way A/B on the synthetic Indian docs (scripts/ab_deid_test.py), Engine architecture note (evaluated), File Structure, Follow-up (2026-10-15): OpenMed engine + age/duration/allowlist fixes, Global Constraints, LLM NER Alternative for Text Deidentification — Implementation Plan (+87 more)
 
 ### Community 3 - "ResponseModel"
 Cohesion: 0.04
-Nodes (21): Task 4: Per-chunk pydantic models (`build_chunk_response_model`), ResponseModel, Meta, ResponseModelTable, Meta, ResponseModelTableField, Meta, describe() (+13 more)
+Nodes (18): Task 4: Per-chunk pydantic models (`build_chunk_response_model`), ResponseModel, Meta, describe(), clean_records(), child_key(), PydanticModelBuilder, check() (+10 more)
 
 ### Community 4 - "InstructorExtractionService"
 Cohesion: 0.02
-Nodes (115): a(), b(), c(), u(), Aa(), add(), addControllers(), addPlugins() (+107 more)
+Nodes (123): a(), b(), c(), u(), Aa(), add(), addControllers(), addPlugins() (+115 more)
 
-### Community 5 - "RetrievalBatch"
-Cohesion: 0.09
-Nodes (23): BulkRetrievalSchedule, Meta, Mode, RetrievalBatch, Meta, Status, _aggregate_retrieval_batch(), _dispatch_retrieval_chunk() (+15 more)
+### Community 5 - "patient_data.py"
+Cohesion: 0.05
+Nodes (35): ExtractedRecord, Meta, RecordCreation, Meta, build_patient_data_tree(), build_records_data_tree(), make_grid_record(), _cell_value() (+27 more)
 
-### Community 6 - "django_db_models_deletion"
-Cohesion: 0.04
-Nodes (24): Migration, Migration, Migration, Migration, Migration, Migration, Migration, Migration (+16 more)
+### Community 6 - "ArchiveConfiguration"
+Cohesion: 0.06
+Nodes (21): ArchiveConfiguration, Meta, sync_archive_schedule(), study_deleted_receiver(), _sync_archive_schedule_on_save(), ArchiveConfigurationTests, TaskTypeAdditionsTests, ArchiveConfigurationSignalTests (+13 more)
 
 ### Community 7 - "QRClientTests"
-Cohesion: 0.04
-Nodes (7): get_series(), get_study(), move_study(), probe_qr_capabilities(), QRClientTests, _StubPACS, Self-review notes
+Cohesion: 0.05
+Nodes (5): find_studies_with_series(), move_study(), probe_qr_capabilities(), QRClientTests, _StubPACS
 
-### Community 8 - "ArchiveLocationForm"
-Cohesion: 0.18
-Nodes (6): ArchiveConfigurationForm, Meta, ArchiveLocationForm, Meta, TestArchiveConfigurationForm, TestArchiveLocationForm
+### Community 8 - "prepare_location"
+Cohesion: 0.07
+Nodes (20): ArchiveConfigurationForm, Meta, ArchiveLocationForm, Meta, prepare_location(), TestArchiveConfigurationForm, TestArchiveLocationForm, PrepareLocationTests (+12 more)
 
 ### Community 9 - "TestCase"
 Cohesion: 0.05
 Nodes (8): ClientConfigurationDeidValidationTests, ClientConfigurationDeidViewTests, ClientConfigurationSystem1CapabilityTests, CsvRowViewTests, DeidDispatchViewTests, DeidPipelineResolutionTests, FileUploadDetailDeidRenderTests, LlmDeidEndToEndTests
 
 ### Community 10 - "DicomPermissionRequiredMixin"
-Cohesion: 0.04
-Nodes (25): BatchDetailView, BatchListView, BatchQueryView, BatchSelectView, BatchStatusView, BulkLookupSearchView, BulkPatientListView, ConfigUpdateView (+17 more)
+Cohesion: 0.03
+Nodes (45): Diagnosis, Meta, BulkRetrieveForm, DICOMServerConfigForm, Meta, RemoteDICOMNodeForm, Meta, apply_transforms() (+37 more)
 
 ### Community 11 - "TextDeidentificationService"
 Cohesion: 0.03
-Nodes (21): build_indian_id_recognizers(), Task 5: Build the analyzer + run deid from a pipeline, Command, FileUpload, Meta, ProcessedText, Meta, ProcessingStatusChoices (+13 more)
+Nodes (23): build_indian_id_recognizers(), Task 5: Build the analyzer + run deid from a pipeline, Command, FileUpload, Meta, ProcessedText, Meta, ProcessingStatusChoices (+15 more)
 
 ### Community 12 - "list_views.py"
 Cohesion: 0.05
 Nodes (27): BaseUpdateView, AdverseEffectsUpdateView, ComorbidityUpdateView, ConcomitantMedicationsUpdateView, CytogeneticsUpdateView, EpigeneticDataUpdateView, GeneExpressionDataUpdateView, GermlineGenomicAlterationsUpdateView (+19 more)
 
-### Community 13 - "resources.py"
-Cohesion: 0.04
-Nodes (29): AdverseEffects, Meta, ConcomitantMedications, Meta, Cytogenetics, Meta, DateValidationMixin, GermlineGenomicAlterations (+21 more)
+### Community 13 - "DateValidationMixin"
+Cohesion: 0.07
+Nodes (13): AdverseEffects, Meta, ConcomitantMedications, Meta, DateValidationMixin, Radiotherapy, Meta, RadiotherapyVolume (+5 more)
 
-### Community 14 - "RemoteDICOMNode"
-Cohesion: 0.10
-Nodes (11): Command, RemoteDICOMNode, Meta, _periodic_task_name(), sync_all_node_schedules(), sync_node_schedule(), _disable_bulk_schedule_on_delete(), _disable_node_schedule_on_delete() (+3 more)
+### Community 14 - "make_study"
+Cohesion: 0.08
+Nodes (12): archive_study(), task_scheduled_archive(), ArchiveStudiesBatchTests, ArchiveStudyTests, ArchiveTestBase, CleanupTests, ArchiveStudiesTaskTests, DearchiveStudiesTaskTests (+4 more)
 
 ### Community 15 - "TaskRun"
 Cohesion: 0.02
-Nodes (120): Notification, Meta, NotificationType, PatientDicomFile, TaskRun, Meta, Status, TaskType (+112 more)
+Nodes (118): BulkDICOMStudyMatch, MatchStatus, Meta, BulkDICOMUpload, Meta, DICOMStudyProject, Meta, Notification (+110 more)
 
 ### Community 16 - "Clinical List Views"
-Cohesion: 0.04
-Nodes (24): BaseListView, AdverseEffectsListView, ComorbidityListView, ConcomitantMedicationsListView, CytogeneticsListView, GeneExpressionDataListView, GermlineGenomicAlterationsListView, LaboratoryResultsListView (+16 more)
+Cohesion: 0.03
+Nodes (25): BaseListView, AdverseEffectsListView, ComorbidityListView, ConcomitantMedicationsListView, CytogeneticsListView, GeneExpressionDataListView, GermlineGenomicAlterationsListView, ImmunohistochemistryListView (+17 more)
 
 ### Community 18 - "form_views.py"
-Cohesion: 0.05
+Cohesion: 0.04
 Nodes (30): AdverseEffectsCreateView, BaseFormView, ComorbidityCreateView, ConcomitantMedicationsCreateView, CytogeneticsCreateView, DiagnosisCreateView, EpigeneticDataCreateView, GeneExpressionDataCreateView (+22 more)
 
 ### Community 19 - "data_import/models.py"
-Cohesion: 0.06
-Nodes (18): FileImportSessionStep, FileMappedField, Meta, FileMappedModel, Meta, CSVProcessorService, FieldIntrospectionService, ModelHierarchyService (+10 more)
+Cohesion: 0.07
+Nodes (26): Step7DurationDateForm, DateFormat, DurationUnits, FileDurationDateMapping, Meta, FileImportSession, Meta, FileImportSessionStep (+18 more)
 
 ### Community 20 - "DatabaseField"
 Cohesion: 0.03
-Nodes (46): Global Constraints, Execution Handoff, File Map, Global Constraints, Per-Table Question-Style Prompt Redesign Implementation Plan, Self-Review, Task 1: `table_docstring()` + `build_table_question_prompt`, Task 2: Gap-fill re-ask helper (+38 more)
+Nodes (62): Global Constraints, Execution Handoff, File Map, Global Constraints, Per-Table Question-Style Prompt Redesign Implementation Plan, Self-Review, Task 1: `table_docstring()` + `build_table_question_prompt`, Task 2: Gap-fill re-ask helper (+54 more)
+
+### Community 21 - "Data Import Model Writers"
+Cohesion: 0.06
+Nodes (6): ModalityChoices, QualitativeLaboratoryResult, SpecimenTypeChoices, TumorFocalityChoices, UnifiedClinicalDataResource, Meta
 
 ### Community 23 - "django_db"
-Cohesion: 0.02
-Nodes (53): Migration, Migration, Migration, Migration, Migration, Migration, Migration, Migration (+45 more)
+Cohesion: 0.01
+Nodes (91): Migration, Migration, Migration, Migration, Migration, Migration, Migration, Migration (+83 more)
 
 ### Community 24 - "Bulk Patient Study Query"
-Cohesion: 0.07
-Nodes (8): RetrievalBatchPatient, Meta, QueryStatus, task_query_patient_studies(), _finish(), BulkViewTests, CandidateIDTests, QueryTaskTests
+Cohesion: 0.08
+Nodes (3): BulkPatientListTests, BulkViewTests, CandidateIDTests
 
 ### Community 26 - "Data Import Field Introspection"
-Cohesion: 0.06
-Nodes (3): Step2PatientIDMappingForm, Step3ModelSelectionForm, Step10MissingRelationsView
+Cohesion: 0.04
+Nodes (4): Step2PatientIDMappingForm, Step3ModelSelectionForm, ModelHierarchyService, Step10MissingRelationsView
 
 ### Community 27 - "extractor/admin.py"
-Cohesion: 0.07
-Nodes (21): ClientConfigurationAdmin, DatabaseFieldAdmin, DatabaseFieldInline, DatabaseTableAdmin, EmbeddingConfigurationAdmin, ExtractionJobAdmin, ExtractionResultAdmin, ExtractionResultInline (+13 more)
+Cohesion: 0.06
+Nodes (25): ClientConfigurationAdmin, DatabaseFieldAdmin, DatabaseFieldInline, DatabaseTableAdmin, EmbeddingConfigurationAdmin, ExtractionJobAdmin, ExtractionResultAdmin, ExtractionResultInline (+17 more)
 
 ### Community 28 - "Django Admin Registrations"
-Cohesion: 0.07
+Cohesion: 0.09
 Nodes (39): AdverseEffectsAdmin, BulkDICOMUploadAdmin, ComorbidityAdmin, ConcomitantMedicationsAdmin, CytogeneticsAdmin, DiagnosisAdmin, DICOMStudyProjectAdmin, EpigeneticDataAdmin (+31 more)
 
 ### Community 30 - "django_db_models_deletion"
 Cohesion: 0.02
-Nodes (130): Aa(), add(), addControllers(), addElements(), addPlugins(), addScales(), Ai(), apply() (+122 more)
+Nodes (101): Aa(), add(), addControllers(), addElements(), addPlugins(), addScales(), Ai(), apply() (+93 more)
 
 ### Community 31 - "Admin Export Resources & Settings"
 Cohesion: 0.05
-Nodes (31): AdverseEffectsExportResource, Meta, CytogeneticsInline, DiagnosisExportResource, Meta, DICOMStudyProjectInline, EpigeneticDataInline, GeneExpressionDataInline (+23 more)
+Nodes (29): AdverseEffectsExportResource, Meta, CytogeneticsInline, DiagnosisExportResource, Meta, DICOMStudyProjectInline, EpigeneticDataInline, GeneExpressionDataInline (+21 more)
 
 ### Community 32 - "dicom_server/admin.py"
-Cohesion: 0.11
-Nodes (9): AutoRetrievalStateAdmin, DICOMServerConfigurationAdmin, InboundDICOMInstanceAdmin, PatientIDAliasInline, RemoteDICOMNodeAdmin, RetrievalBatchAdmin, RetrievalBatchPatientAdmin, RetrievalJobAdmin (+1 more)
+Cohesion: 0.05
+Nodes (26): AutoRetrievalStateAdmin, DICOMServerConfigurationAdmin, InboundDICOMInstanceAdmin, PatientIDAliasInline, RemoteDICOMNodeAdmin, RetrievalBatchAdmin, RetrievalBatchPatientAdmin, RetrievalJobAdmin (+18 more)
 
 ### Community 33 - "LLM Extraction UI Pages"
 Cohesion: 0.09
 Nodes (42): Extraction Wizard Flow, LLM-Powered Data Extraction, Base (page), Form Template (page), Homepage (page), Model List (page), Client Configuration Create (page), Client Configuration Detail (page) (+34 more)
 
 ### Community 34 - "bulk_selection.py"
-Cohesion: 0.24
-Nodes (7): build_selections_for_patient(), select_study(), SelectionCriteria, BulkSelectionTests, _rt_study(), _series(), _study()
+Cohesion: 0.13
+Nodes (19): ancestors_of(), _approval_visible(), _dcm_date_to_iso(), descendants_of(), _plan_approval_state(), _rt_labels(), select_study(), SelectionCriteria (+11 more)
 
 ### Community 35 - "ae"
-Cohesion: 0.07
-Nodes (16): Ht(), ae, e, ee(), Et(), ie(), It(), jt() (+8 more)
+Cohesion: 0.05
+Nodes (21): ae, at(), de(), dt(), e, ee(), Et(), Fa (+13 more)
 
 ### Community 36 - "make_test_dataset"
-Cohesion: 0.06
-Nodes (17): ingest_dataset(), reject(), IngestResult, sanitize(), _selection_reject_reason(), _upsert_series_instance(), _upsert_study(), _StubRemotePACS (+9 more)
+Cohesion: 0.09
+Nodes (10): ingest_dataset(), reject(), IngestResult, sanitize(), _selection_reject_reason(), _StubRemotePACS, IngestDatasetTests, SanitizeTests (+2 more)
 
 ### Community 38 - "Navbar Visibility Tests"
 Cohesion: 0.08
 Nodes (4): NavbarVisibilityTests, PatientSummaryPermissionTests, PermissionGatingTests, RoleGroupTests
 
 ### Community 39 - "django_core_validators"
-Cohesion: 0.04
-Nodes (61): Ae(), beforeinput(), compositionend(), compositionstart(), compositionupdate(), copy(), cut(), d() (+53 more)
+Cohesion: 0.03
+Nodes (73): Ae(), backspace(), beforeinput(), compositionend(), compositionstart(), compositionupdate(), copy(), cut() (+65 more)
 
 ### Community 40 - "Os"
 Cohesion: 0.05
-Nodes (22): addElements(), _calculateBarValuePixels(), ct(), getLabelAndValue(), _getRuler(), ks(), ma, Ms() (+14 more)
+Nodes (23): addElements(), _calculateBarValuePixels(), ct(), getLabelAndValue(), getMaxOverflow(), _getRuler(), ks(), ma (+15 more)
 
 ### Community 41 - "BulkScheduleForm"
 Cohesion: 0.03
@@ -665,39 +691,39 @@ Nodes (74): Ae(), backspace(), beforeinput(), compositionend(), compositionstart
 
 ### Community 42 - "DICOM Instance Selection"
 Cohesion: 0.10
-Nodes (11): instance_ancestors(), normalize_selection(), SelectionError, _series_by_uid(), _sop_index(), sop_series_uid(), InstanceAncestorsTests, NormalizeSelectionTests (+3 more)
+Nodes (10): instance_ancestors(), normalize_selection(), SelectionError, _series_by_uid(), _sop_index(), sop_series_uid(), InstanceAncestorsTests, NormalizeSelectionTests (+2 more)
 
 ### Community 43 - "Qu"
-Cohesion: 0.17
-Nodes (22): co(), ds(), fs(), Ho(), ie(), ku(), _l(), le() (+14 more)
+Cohesion: 0.19
+Nodes (20): ao(), co(), ds(), fs(), ie(), ku(), _l(), le() (+12 more)
 
 ### Community 44 - "Patient"
 Cohesion: 0.03
-Nodes (109): n(), $n(), A(), Ae(), ar(), at(), Bn(), Br() (+101 more)
+Nodes (117): A(), Ae(), zr(), ar(), at(), Bn(), Br(), Bt() (+109 more)
 
-### Community 45 - "extractor/tests.py"
-Cohesion: 0.02
-Nodes (110): DataAccuracyChoices, DatabaseTable, Meta, _delete_processed_file(), ExtractedRecord, Meta, ExtractionBasisChoices, ExtractionResult (+102 more)
+### Community 45 - "review.py"
+Cohesion: 0.07
+Nodes (56): ExtractionResult, Meta, RecordOperationChoices, ResultSourceChoices, ReviewChangeChoices, ReviewStatusChoices, _format_existing_cell(), _apply_snapshot() (+48 more)
 
 ### Community 47 - "lookup/views.py"
 Cohesion: 0.04
-Nodes (82): LookupAJCCNStageDescriptor, LookupIHCAntibody, LookupSystemicTherapyRegimen, LookupAJCCNStageDescriptorSerializer, Meta, LookupExpressionUnitsSerializer, Meta, LookupICDCodeSerializer (+74 more)
+Nodes (79): LookupMajorCancerCategory, LookupMarginStatus, LookupComorbiditySerializer, Meta, LookupMajorCancerCategorySerializer, Meta, LookupMarginStatusSerializer, Meta (+71 more)
 
 ### Community 48 - "url_policy.py"
-Cohesion: 0.03
-Nodes (83): ai(), Ao(), ar(), bn(), bo(), br(), Bt(), Ce() (+75 more)
-
-### Community 49 - "json"
 Cohesion: 0.02
-Nodes (106): ArchiveConfigurationAdmin, ArchivedStudyAdmin, ArchiveLocationAdmin, ArchiveConfiguration, Meta, ArchivedStudy, Meta, Reason (+98 more)
+Nodes (113): ae(), ai(), an(), Ao(), ar(), bn(), bo(), br() (+105 more)
+
+### Community 49 - "ArchivedStudy"
+Cohesion: 0.06
+Nodes (33): ArchivedStudy, Meta, Reason, Status, StorageType, archive_studies(), ArchiveError, cleanup_study_files() (+25 more)
 
 ### Community 50 - "viewsets.py"
 Cohesion: 0.03
-Nodes (66): LookupAJCCMStageDescriptor, LookupAJCCTStageDescriptor, LookupCTCAEGrade, LookupGrade, LookupLaboratoryTest, LookupMarginStatus, LookupPathologyDescriptors, LookupAJCCMStageDescriptorSerializer (+58 more)
+Nodes (74): LookupCTCAEGrade, LookupAJCCStagePrefixSerializer, Meta, LookupAJCCStageSuffixSerializer, Meta, LookupAJCCTStageDescriptorSerializer, Meta, LookupClinicalSignificanceSerializer (+66 more)
 
 ### Community 51 - "jedison.js"
 Cohesion: 0.03
-Nodes (79): a(), adaptForHorizontalArrayControl(), adaptForHorizontalCheckboxesControl(), adaptForHorizontalInputControl(), adaptForHorizontalMultipleControl(), adaptForHorizontalObjectControl(), adaptForHorizontalRadiosControl(), adaptForHorizontalSelectControl() (+71 more)
+Nodes (76): a(), adaptForHorizontalArrayControl(), adaptForHorizontalCheckboxesControl(), adaptForHorizontalInputControl(), adaptForHorizontalMultipleControl(), adaptForHorizontalObjectControl(), adaptForHorizontalRadiosControl(), adaptForHorizontalSelectControl() (+68 more)
 
 ### Community 52 - "0035_recover_archived_studies.py"
 Cohesion: 0.14
@@ -709,19 +735,19 @@ Nodes (26): Allauth Auth UI, Alert (page), Badge (page), Button (page), Button G
 
 ### Community 54 - "lookup/serializers.py"
 Cohesion: 0.04
-Nodes (36): Usage in CSV Import, LookupAbstract, Meta, LookupAJCCStageSuffix, LookupComorbidity, LookupCytogeneticAbnormality, LookupDiagnosticModality, LookupExpressionUnits (+28 more)
+Nodes (32): RadiationCourseTypeChoices, Usage in CSV Import, LookupAbstract, Meta, LookupAJCCStagePrefix, LookupAJCCStageSuffix, LookupAJCCTStageDescriptor, LookupClinicalSignificance (+24 more)
 
 ### Community 55 - "ArchiveLocationForm"
 Cohesion: 0.06
 Nodes (78): #A(), #Ae(), ajax(), #at(), #b(), #Be(), #C(), #ce() (+70 more)
 
 ### Community 56 - "RetrievalBatchPatient"
-Cohesion: 0.04
-Nodes (7): keypress(), kn, Li, perform(), Si, "Tab+Shift"(), yi
+Cohesion: 0.06
+Nodes (3): kn, perform(), "Tab+Shift"()
 
 ### Community 57 - "fn"
 Cohesion: 0.09
-Nodes (29): A(), an(), Be(), cn(), de(), dn(), fn(), I() (+21 more)
+Nodes (28): A(), Be(), de(), dn(), fn(), I(), j(), jo() (+20 more)
 
 ### Community 58 - "EmbeddingIndexTests"
 Cohesion: 0.08
@@ -732,24 +758,24 @@ Cohesion: 0.16
 Nodes (4): ArchiveRecoveryTests, make_dcm(), MigrationBase, VerifyLocalStudiesTests
 
 ### Community 60 - "LlmNerClient"
-Cohesion: 0.05
-Nodes (3): kn, perform(), "Tab+Shift"()
+Cohesion: 0.06
+Nodes (4): kn, perform(), tab(), "Tab+Shift"()
 
 ### Community 62 - "bt"
-Cohesion: 0.02
-Nodes (16): as, be, bt(), cs, ds, je, ls, ms (+8 more)
+Cohesion: 0.03
+Nodes (13): as, bt(), ds, gs, je, ls, ms, ns (+5 more)
 
 ### Community 63 - "lt"
-Cohesion: 0.10
+Cohesion: 0.11
 Nodes (6): getDescription(), getInfo(), lt(), Ne, ps, ze
 
 ### Community 64 - "json_generator.py"
 Cohesion: 0.05
-Nodes (15): Step10ReviewForm, FieldLookupValues, Meta, FileDateFieldMapping, Meta, FileDefaultValues, Meta, FileImportUUIDValues (+7 more)
+Nodes (16): Step10ReviewForm, FieldLookupValues, Meta, FileColumnFieldValueMapping, Meta, FileDateFieldMapping, Meta, FileDefaultValues (+8 more)
 
 ### Community 65 - "rs"
-Cohesion: 0.09
-Nodes (41): as(), bs(), cs(), cu(), dn(), dr(), du(), ec() (+33 more)
+Cohesion: 0.11
+Nodes (33): as(), bs(), cs(), cu(), dn(), ec(), es(), gn() (+25 more)
 
 ### Community 66 - "Data Import Wizard"
 Cohesion: 0.17
@@ -757,47 +783,43 @@ Nodes (17): Step 10 Missing FK Relationships, CSV Data Import Workflow, Data Imp
 
 ### Community 70 - "$n"
 Cohesion: 0.05
-Nodes (21): afterInit(), An(), Ci(), Di(), Fn(), generateLabels(), He(), I() (+13 more)
+Nodes (23): afterInit(), An(), Ci(), Di(), Fn(), generateLabels(), He(), I() (+15 more)
 
 ### Community 71 - "Os"
-Cohesion: 0.05
-Nodes (19): _calculateBarValuePixels(), ct(), getLabelAndValue(), _getRuler(), ks(), ma, Ms(), Os (+11 more)
+Cohesion: 0.06
+Nodes (12): _calculateBarValuePixels(), ks(), Ms(), Os, Ps(), _s(), Ss(), updateElements() (+4 more)
 
 ### Community 72 - "csv_rows.py"
 Cohesion: 0.13
 Nodes (7): build_row_markdown(), csv_header_names(), expand_csv_to_row_documents(), _find_column(), _match_patients(), _read_csv(), CsvRowExpansionTests
 
 ### Community 73 - "TemplateView"
-Cohesion: 0.09
-Nodes (57): LookupAJCCMStageDescriptorAdmin, LookupAJCCNStageDescriptorAdmin, LookupAJCCStagePrefixAdmin, LookupAJCCStageSuffixAdmin, LookupAJCCTStageDescriptorAdmin, LookupClinicalSignificanceAdmin, LookupComorbidityAdmin, LookupCTCAEGradeAdmin (+49 more)
-
-### Community 74 - "pa"
-Cohesion: 0.15
-Nodes (8): ca(), da(), getMaxOverflow(), pa, parseArrayData(), parseObjectData(), parsePrimitiveData(), resolveDataElementOptions()
-
-### Community 75 - "TestNodeCRUD"
-Cohesion: 0.09
-Nodes (5): DicomFrontendTestCase, TestConfigView, TestNodeCRUD, TestPermissionGating, TestRetrieveView
+Cohesion: 0.06
+Nodes (60): LookupAJCCMStageDescriptorAdmin, LookupAJCCNStageDescriptorAdmin, LookupAJCCStagePrefixAdmin, LookupAJCCStageSuffixAdmin, LookupAJCCTStageDescriptorAdmin, LookupClinicalSignificanceAdmin, LookupComorbidityAdmin, LookupCTCAEGradeAdmin (+52 more)
 
 ### Community 76 - "StagedPipelineTests"
-Cohesion: 0.07
-Nodes (8): d(), Es(), Is(), L(), Rs(), Si(), zs, e()
+Cohesion: 0.06
+Nodes (10): buildTicks(), d(), Es(), ia(), L(), Le(), Rs(), Si() (+2 more)
 
 ### Community 77 - "$e"
-Cohesion: 0.07
-Nodes (4): $e, ge, ke, Ye
+Cohesion: 0.05
+Nodes (5): $e, ge, ke, Se, Ye
 
-### Community 78 - "embedding_index.py"
-Cohesion: 0.02
-Nodes (49): Chunked Lookup Embeddings Implementation Plan, Global Constraints, Task 1: Add chunk primitives to the embedding service, Task 2: Refactor `compute_lookup_table_embeddings` onto the chunk primitives, Task 3: Add the self-perpetuating chunk task + table-advance helper, Task 5: Full-suite regression gate + docs, ExtractorConfig, _warm_embedding_provider() (+41 more)
+### Community 78 - "embeddings.py"
+Cohesion: 0.09
+Nodes (10): Task 3: Add the self-perpetuating chunk task + table-advance helper, _warm_embedding_provider(), Command, BaseEmbeddingProvider, build_provider(), _CudaSmokeTestFailed, EmbeddingUnavailableError, get_provider() (+2 more)
 
 ### Community 79 - "InstructorExtractionService"
-Cohesion: 0.03
-Nodes (14): Task 3: Per-call prompt builder (`build_chunk_prompt`), FieldSnippetEntry, InstructorExtractionService, walk(), run_entry(), skip_descendants(), submit(), LookupSnippetMap (+6 more)
+Cohesion: 0.02
+Nodes (30): Task 4: Live validation run, Task 3: Per-call prompt builder (`build_chunk_prompt`), ExtractionJob, Meta, FieldSnippetEntry, InstructorExtractionService, walk(), run_entry() (+22 more)
+
+### Community 80 - "ArchiveViewTestCase"
+Cohesion: 0.04
+Nodes (8): TestNavIntegration, TestComponentExtraClassIsolation, TestLocationTestButtons, TestPageRendering, ArchiveViewTestCase, TestLocationCrud, TestLocationTestView, TestPermissionGating
 
 ### Community 81 - "find_patient"
 Cohesion: 0.06
-Nodes (10): buildTicks(), d(), Es(), ia(), Is(), L(), Le(), Rs() (+2 more)
+Nodes (10): buildTicks(), d(), Es(), He(), ia(), Is(), L(), Rs() (+2 more)
 
 ### Community 82 - "oe"
 Cohesion: 0.06
@@ -812,36 +834,36 @@ Cohesion: 0.16
 Nodes (5): Migration, add_archive_perms_to_dicom_admin(), _archive_perm_codenames(), Migration, remove_archive_perms_from_dicom_admin()
 
 ### Community 86 - "P"
-Cohesion: 0.11
-Nodes (12): _calculateBarIndexPixels(), dt(), Fa, _getStackCount(), _getStackIndex(), _getStacks(), label(), lt() (+4 more)
+Cohesion: 0.16
+Nodes (9): _calculateBarIndexPixels(), _getStackCount(), _getStackIndex(), _getStacks(), label(), P(), stop(), _update() (+1 more)
 
 ### Community 87 - "client_app/forms.py"
-Cohesion: 0.03
-Nodes (88): AdverseEffectsForm, Meta, ComorbidityForm, Meta, ConcomitantMedicationsForm, Meta, CrispyFormMixin, CytogeneticsForm (+80 more)
+Cohesion: 0.02
+Nodes (97): AdverseEffectsForm, Meta, ComorbidityForm, Meta, ConcomitantMedicationsForm, Meta, CrispyFormMixin, CytogeneticsForm (+89 more)
 
 ### Community 88 - "django"
 Cohesion: 0.10
 Nodes (6): get_item(), get_nested_item(), index(), sort_link(), basename(), get_item()
 
 ### Community 89 - "i"
-Cohesion: 0.06
-Nodes (12): Ce(), ea(), fs(), i, k(), oa(), Qs(), ra() (+4 more)
+Cohesion: 0.07
+Nodes (6): Ce(), ea(), i, k(), ra(), ta()
 
-### Community 90 - "meddeid_pipeline_db_test.py"
-Cohesion: 0.12
-Nodes (14): _aggregate(), _append_doc(), _load_done(), load_notes(), load_pipelines(), main(), match_ratio(), pipeline_info() (+6 more)
+### Community 90 - "json"
+Cohesion: 0.05
+Nodes (29): De-Identification Pipeline Configuration Implementation Plan, Global Constraints, Open items / assumptions, Status: COMPLETE (2026-10-17), Verification / Done, TextDeidentificationPipelineConfig, Meta, LlmNerRecognizer (+21 more)
 
 ### Community 91 - "DICOMStudy"
-Cohesion: 0.05
-Nodes (63): DICOMInstance, Meta, DICOMSeries, Meta, build_homepage_metrics(), DeidentificationJobAdmin, DeidInstanceAdmin, DeidPatientAdmin (+55 more)
+Cohesion: 0.04
+Nodes (63): BulkDICOMUploadSession, Meta, StatusChoices, build_homepage_metrics(), DeidentificationJobAdmin, DeidInstanceAdmin, DeidPatientAdmin, DeidSeriesAdmin (+55 more)
 
 ### Community 92 - "c"
-Cohesion: 0.11
-Nodes (44): at(), b(), c(), ct(), d(), dt(), et(), f() (+36 more)
+Cohesion: 0.14
+Nodes (44): at(), b(), c(), ct(), d(), dt(), e(), et() (+36 more)
 
 ### Community 93 - "main.js"
 Cohesion: 0.05
-Nodes (41): _a(), Aa(), ar(), at(), n(), Ba(), Bo(), Br() (+33 more)
+Nodes (46): _a(), Aa(), ar(), at(), n(), Ba(), Br(), Bu() (+38 more)
 
 ### Community 94 - "clinical_data_deidentification.py"
 Cohesion: 0.21
@@ -851,17 +873,17 @@ Nodes (10): deidentify_clinical_data(), find_date_fields(), find_patient_id_keys
 Cohesion: 0.18
 Nodes (11): Archive Operator Role, Archive Viewer Role, DICOM Administrator Role, DICOM Archive Permissions, DICOM Archive, Archived List (page), Browse (page), Config Edit (page) (+3 more)
 
-### Community 96 - "pathlib"
-Cohesion: 0.03
-Nodes (42): Migration, Migration, _expected_folder_path(), fix_dicomstudy_folder_paths(), Migration, _sanitize(), BulkDICOMStudyMatch, MatchStatus (+34 more)
+### Community 96 - "test_j2k_roundtrip.py"
+Cohesion: 0.14
+Nodes (11): is_compressible(), check_file(), check_image(), check_no_pixel(), check_uncompressible(), discover(), load_dotenv(), main() (+3 more)
 
 ### Community 97 - "time"
 Cohesion: 0.10
-Nodes (15): Command, llm_chat(), _nearest_occurrence(), _norm_span(), parse_tagged(), run_match(), run_tag(), score_entities_pairs() (+7 more)
+Nodes (14): Command, llm_chat(), _norm_span(), parse_tagged(), run_match(), run_tag(), score_entities_pairs(), iou() (+6 more)
 
 ### Community 98 - "TextDeidentificationService"
 Cohesion: 0.03
-Nodes (20): build_patient_recognizers(), build_text_recognizers(), _load_gazetteer(), build_context(), endpoint(), judge_span(), _so_post(), _dateparser_languages() (+12 more)
+Nodes (28): Task 1: Decompose `_filter_results` into `_filter_mechanical` + `_filter_dates` + `_filter_clinical`, build_patient_recognizers(), build_text_recognizers(), _load_gazetteer(), _dateparser_languages(), _dateparser_settings(), _FakeResult, _has_date_component() (+20 more)
 
 ### Community 99 - "i"
 Cohesion: 0.07
@@ -869,11 +891,11 @@ Nodes (6): Ce(), ea(), i, k(), ra(), ta()
 
 ### Community 100 - "qr_client.py"
 Cohesion: 0.04
-Nodes (40): handle_store(), _backfill_rt_references(), _backfill_study_fields(), _collect_subop_stats(), _connect(), echo(), _enrich_series_instances(), _find_instances_on_assoc() (+32 more)
+Nodes (29): DICOMServerConfiguration, Meta, handle_store(), _backfill_rt_references(), _backfill_study_fields(), _collect_subop_stats(), _enrich_series_instances(), _find_instances_on_assoc() (+21 more)
 
-### Community 101 - "sync_service.py"
-Cohesion: 0.18
-Nodes (5): fetch_lookup_data(), get_auth_headers(), get_proxies(), map_api_data_to_model(), sync_model_from_api()
+### Community 101 - "ArchiveLocation"
+Cohesion: 0.08
+Nodes (10): ArchiveLocation, Meta, resolve_location_path(), study_age_days(), test_location(), CandidateStudiesTests, LocationPathTestBase, ResolveLocationPathTests (+2 more)
 
 ### Community 102 - "text_deidentification.py"
 Cohesion: 0.09
@@ -887,21 +909,21 @@ Nodes (65): a(), at(), b(), C(), ct(), d(), dt(), e() (+57 more)
 Cohesion: 0.14
 Nodes (13): De-Identification Pipeline Test Implementation Plan, Effect on the recommendation, Findings, Global Constraints, Independent Validation — MedDeID English Synthetic Benchmark, Per-category recall (R2+gemma, P1), Recommendation, Results (+5 more)
 
-### Community 105 - "find_patient"
-Cohesion: 0.11
-Nodes (5): PatientIDAlias, Meta, find_patient(), CMovePatientIDFlowTests, FindPatientTests
+### Community 105 - "Li"
+Cohesion: 0.09
+Nodes (4): keypress(), Li, Si, yi
 
-### Community 106 - "model_capabilities.py"
-Cohesion: 0.27
-Nodes (6): _discover_anthropic(), discover_capabilities(), _discover_ollama(), _discover_openai_compatible(), _is_reasoning_model(), _is_vision_model()
+### Community 106 - "re"
+Cohesion: 0.10
+Nodes (15): backfill(), Migration, _expected_folder_path(), fix_dicomstudy_folder_paths(), Migration, _sanitize(), _discover_anthropic(), discover_capabilities() (+7 more)
 
 ### Community 107 - "Li"
-Cohesion: 0.12
-Nodes (3): Li, Si, yi
+Cohesion: 0.10
+Nodes (4): keypress(), Li, Si, yi
 
 ### Community 108 - "LlmDeidEndToEndTests"
 Cohesion: 0.07
-Nodes (52): a(), b(), c(), h(), v(), A(), b(), Be() (+44 more)
+Nodes (52): pn(), a(), b(), c(), h(), v(), A(), b() (+44 more)
 
 ### Community 109 - "re"
 Cohesion: 0.32
@@ -911,17 +933,17 @@ Nodes (13): c(), ee(), F(), I(), ne(), o(), Q(), re() (+5 more)
 Cohesion: 0.03
 Nodes (44): AdverseEffectImportSerializer, Meta, ComorbidityImportSerializer, Meta, CytogeneticsImportSerializer, Meta, DiagnosisImportSerializer, Meta (+36 more)
 
-### Community 111 - "BulkPatientListTests"
-Cohesion: 0.07
-Nodes (14): BulkPatientListTests, BulkRetrieveView, LookupFMACode, LookupMajorCancerCategory, LookupPresentation, LookupFMACodeSerializer, Meta, LookupMajorCancerCategorySerializer (+6 more)
+### Community 111 - "LookupPresentation"
+Cohesion: 0.12
+Nodes (9): BulkRetrieveView, LookupDiagnosticModality, LookupPresentation, LookupDiagnosticModalitySerializer, Meta, LookupPresentationSerializer, Meta, LookupDiagnosticModalityViewSet (+1 more)
 
 ### Community 112 - "en"
 Cohesion: 0.05
-Nodes (21): buildTicks(), configure(), determineDataLimits(), en, g(), _generate(), getPixelForTick(), getPixelForValue() (+13 more)
+Nodes (19): configure(), determineDataLimits(), en, g(), _generate(), getPixelForTick(), getPixelForValue(), _getTimestampsForTable() (+11 more)
 
 ### Community 113 - "Iu"
-Cohesion: 0.33
-Nodes (9): ca(), da(), fa(), ia(), oa(), sa(), sl(), tl() (+1 more)
+Cohesion: 0.23
+Nodes (13): ca(), da(), fa(), fu(), ia(), Iu(), ju(), oa() (+5 more)
 
 ### Community 114 - "TestLocationCrud"
 Cohesion: 0.13
@@ -933,11 +955,11 @@ Nodes (3): DiagnosisUpdateView, ModelPermissionMixin, PatientUpdateView
 
 ### Community 119 - "chunk_text"
 Cohesion: 0.05
-Nodes (20): configure(), determineDataLimits(), en, r(), g(), _generate(), getPixelForTick(), getPixelForValue() (+12 more)
+Nodes (19): determineDataLimits(), en, r(), g(), _generate(), getPixelForTick(), getPixelForValue(), _getTimestampsForTable() (+11 more)
 
 ### Community 120 - "system1_judge.py"
 Cohesion: 0.09
-Nodes (39): an(), o(), b(), ce(), cn(), ct(), De(), dt() (+31 more)
+Nodes (40): an(), o(), b(), ce(), cn(), ct(), De(), dt() (+32 more)
 
 ### Community 121 - "components"
 Cohesion: 0.25
@@ -949,23 +971,27 @@ Nodes (47): A(), At(), b(), Bt(), C(), ct(), Dt(), E() (+39 more)
 
 ### Community 124 - "le"
 Cohesion: 0.06
-Nodes (3): hs, le, qe
+Nodes (4): es, fe, hs, le
 
 ### Community 126 - "tests_task_resume.py"
 Cohesion: 0.07
-Nodes (9): ArchiveIdempotencyTests, _encrypt_value(), _ensure_site(), LegacyImportServiceTests, LegacyImportTaskTests, _make_legacy_db(), StuckBatchRecoveryTests, TaskProgressResumeBarTests (+1 more)
+Nodes (8): _encrypt_value(), _ensure_site(), LegacyImportServiceTests, LegacyImportTaskTests, _make_legacy_db(), StuckBatchRecoveryTests, TaskProgressResumeBarTests, TaskRegistryCoverageTests
 
 ### Community 127 - "ee"
-Cohesion: 0.09
-Nodes (3): ce, de, ee
+Cohesion: 0.07
+Nodes (5): ce, de, ee, ie, le
 
-### Community 128 - "ModelSetupMixin"
-Cohesion: 0.06
-Nodes (17): AggregateTests, BulkScheduleTemplateTests, BulkScheduleViewTests, ChunkRelayTests, _fake_result(), _fake_studies(), FinalizeQueryTests, FinalizeRetrievalTests (+9 more)
+### Community 128 - "dicom_server/tasks.py"
+Cohesion: 0.03
+Nodes (65): BulkScheduleForm, Meta, BulkRetrievalSchedule, Meta, Mode, RetrievalBatch, Meta, Status (+57 more)
 
 ### Community 129 - "ExtractionPlanTests"
 Cohesion: 0.07
 Nodes (5): ce, de, ee, ie, le
+
+### Community 130 - "make_rt_dataset"
+Cohesion: 0.13
+Nodes (7): IngestSelectionFilterTests, RtInstanceSelectionE2ETests, make_rt_dataset(), _ref_sop_item(), Global Constraints, RT Instance Selection Implementation Plan (Bulk DICOM Retrieval), Self-Review (run before executing)
 
 ### Community 132 - "Django Admin UI"
 Cohesion: 0.33
@@ -976,12 +1002,12 @@ Cohesion: 0.11
 Nodes (12): AccountAdapter, Boundaries, Components (`{% component %}`), `data-*` attributes, Layout scheme (Cool Canvas + V6), Lint, Modal JS contract, Palette (+4 more)
 
 ### Community 135 - "PatientDataExportView"
-Cohesion: 0.12
-Nodes (4): BurnedInAnnotationGateTests, DeidQueueRoutingTests, IndianIdRecognizerTests, OcrWholeTextScrubTests
+Cohesion: 0.09
+Nodes (5): BurnedInAnnotationGateTests, DatetimeBoundParsingTests, DeidQueueRoutingTests, IndianIdRecognizerTests, OcrWholeTextScrubTests
 
-### Community 137 - "_upsert_study"
-Cohesion: 0.05
-Nodes (39): Accessing the Application, Administrative Features, Adverse Effects, Assign Roles, Background workers, Best Practices, Clinical Data Management, Clinical Monitoring (+31 more)
+### Community 137 - "README.md"
+Cohesion: 0.11
+Nodes (18): Accessing the Application, Assign Roles, Best Practices, Contributing, Create a Superuser, Create Site, Create User, Data Entry Workflow (+10 more)
 
 ### Community 139 - "DICOM Data Export"
 Cohesion: 0.33
@@ -996,36 +1022,44 @@ Cohesion: 0.05
 Nodes (43): condition, container_name, env_file, healthcheck, image, ports, restart, volumes (+35 more)
 
 ### Community 143 - "a"
-Cohesion: 0.15
-Nodes (30): a(), ao(), C(), ee(), eu(), Fl(), Go(), hu() (+22 more)
+Cohesion: 0.13
+Nodes (34): a(), C(), du(), ee(), Eo(), Fl(), G(), gu() (+26 more)
 
 ### Community 144 - "Bulk DICOM Import"
 Cohesion: 0.33
 Nodes (6): Bulk DICOM Import, Bulk Dicom Complete (page), Bulk Dicom Confirmation (page), Bulk Dicom Matching (page), Bulk Dicom Session List (page), Bulk Dicom Upload (page)
 
 ### Community 146 - "burnt_in_pixel_scrubbing.py"
-Cohesion: 0.12
-Nodes (8): _burnt_in_annotation_is_no(), _get_engine(), _get_ocr(), _get_skip_modalities(), _ocr_burnt_in_text_bboxes(), scrub_burnt_in_pixels(), _UnusedAnalyzer, EasyOCROCR
+Cohesion: 0.09
+Nodes (9): _burnt_in_annotation_is_no(), _get_engine(), _get_ocr(), _get_skip_modalities(), _ocr_burnt_in_text_bboxes(), scrub_burnt_in_pixels(), _UnusedAnalyzer, EasyOCROCR (+1 more)
+
+### Community 147 - "Xe"
+Cohesion: 0.14
+Nodes (5): be(), n(), r(), formatter(), Xe
 
 ### Community 148 - "register"
-Cohesion: 0.12
-Nodes (8): Accordion, ActionTile, CodeBlock, InfoBox, LinkChip, LoadingOverlay, LogFeed, Tabs
+Cohesion: 0.11
+Nodes (8): ActionTile, BackLink, Dropzone, FileTypeBadge, IconButton, Modal, Table, Tabs
 
 ### Community 149 - "TestTaskStatusView"
 Cohesion: 0.07
 Nodes (4): ge, Ni, Qt, Xt
 
-### Community 151 - "encrypted_model_fields_fields"
-Cohesion: 0.10
-Nodes (10): Migration, Migration, Migration, Migration, Migration, Migration, Migration, Migration (+2 more)
+### Community 150 - "ue"
+Cohesion: 0.14
+Nodes (4): getObjectControl(), i(), n(), ue
+
+### Community 151 - "$n"
+Cohesion: 0.13
+Nodes (10): afterInit(), Fn(), hn(), initialize(), jn(), ln(), $n, rn() (+2 more)
 
 ### Community 152 - "De-identification"
 Cohesion: 0.40
 Nodes (5): De-identification, Legacy Import (page), Legacy Import Results (page), Patient Detail (page), Patient List (page)
 
 ### Community 178 - "vi"
-Cohesion: 0.09
-Nodes (28): ae(), ai(), b(), be(), bi(), de(), di(), ei() (+20 more)
+Cohesion: 0.12
+Nodes (22): ae(), ai(), be(), de(), di(), ei(), gi(), he() (+14 more)
 
 ### Community 181 - "LesionImportSerializer"
 Cohesion: 0.07
@@ -1039,44 +1073,40 @@ Nodes (12): ajaxConvert(), ajaxHandleResponses(), computeStyleTests(), dataAttr(
 Cohesion: 0.07
 Nodes (4): ge, Ni, Qt, Xt
 
-### Community 185 - "re"
-Cohesion: 0.32
-Nodes (7): is_shiftable_surface(), is_single_component(), main(), month_number(), parse_date_span(), shift_document(), shifted_date_text()
+### Community 185 - "qa"
+Cohesion: 0.11
+Nodes (9): _calculateBarIndexPixels(), _getRuler(), _getStackCount(), _getStackIndex(), _getStacks(), label(), P(), qa (+1 more)
 
 ### Community 187 - "GermlineGenomicAlterations"
-Cohesion: 0.09
-Nodes (11): ae, ee(), Et(), ie(), It(), jt(), ke(), se() (+3 more)
+Cohesion: 0.05
+Nodes (24): ae, at(), de(), dt(), e, ee(), Et(), Fa (+16 more)
 
 ### Community 190 - "H"
-Cohesion: 0.11
-Nodes (5): Ft, H, hi, Oi, Yt
+Cohesion: 0.08
+Nodes (6): Ft, H, hi, Ii, Oi, Yt
 
 ### Community 191 - "ye"
-Cohesion: 0.06
-Nodes (6): be(), n(), r(), formatter(), nt, ye
+Cohesion: 0.04
+Nodes (7): be(), n(), r(), formatter(), nt, X, ye
 
 ### Community 192 - "._selected"
 Cohesion: 0.16
 Nodes (18): b(), c(), n(), r(), t(), d(), f(), g() (+10 more)
 
-### Community 193 - "Qi"
-Cohesion: 0.07
-Nodes (14): backspace(), dragover(), insertFromPaste(), keydown(), keypress(), Ki, o(), paste() (+6 more)
+### Community 193 - "Ve"
+Cohesion: 0.09
+Nodes (3): be, us, Ve
 
 ### Community 194 - "0034_seed_default_pipeline.py"
 Cohesion: 0.08
 Nodes (20): addInlineTemplateHandler(), applyLastClass(), checkFormsetEmpty(), crispyFormset(), crispyFormsetAdd(), crispyFormsetDelete(), crispyFormsetReindex(), crispyFormsetToggleAdd() (+12 more)
 
-### Community 195 - "$n"
-Cohesion: 0.05
-Nodes (24): afterInit(), An(), Ci(), Di(), Fn(), generateLabels(), He(), hn() (+16 more)
-
-### Community 196 - "H"
+### Community 195 - "z"
 Cohesion: 0.06
-Nodes (6): Ft, H, Oi, ui, X, Yt
+Nodes (31): An(), beforeDatasetDraw(), beforeDatasetsDraw(), beforeDraw(), Ci(), configure(), Di(), draw() (+23 more)
 
 ### Community 198 - "SomaticGenomicAlterations"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (22): score(), load_notes(), main(), match_ratio(), run(), score_note(), apply_precision(), judge() (+14 more)
 
 ### Community 201 - "OpenMedNerRecognizer"
@@ -1086,6 +1116,10 @@ Nodes (3): OpenMedNerError, OpenMedNerRecognizer, OpenMedNerRecognizerTests
 ### Community 202 - "A"
 Cohesion: 0.08
 Nodes (22): A(), afterDatasetsUpdate(), bs, _e(), ei(), Fs, Gs(), H() (+14 more)
+
+### Community 203 - "pa"
+Cohesion: 0.11
+Nodes (8): ca(), da(), ma, pa, parseArrayData(), parseObjectData(), parsePrimitiveData(), resolveDataElementOptions()
 
 ### Community 204 - "Base Layout & Auth"
 Cohesion: 0.50
@@ -1112,20 +1146,20 @@ Cohesion: 0.07
 Nodes (3): getCookie(), SessionAuthentication(), trim()
 
 ### Community 216 - "6.1 Unit/integration tests (per fixed task)"
-Cohesion: 0.18
-Nodes (11): 5.2 `templates/client_app/taskrun_list.html`, 5.3 `templates/client_app/taskrun_detail.html`, 5.4 `templates/client_app/task_progress.html`, 6.1 Unit/integration tests (per fixed task), 6.2 UI tests, 6.3 Manual E2E (pre-prod), Out of scope / follow-ups (noted, not planned here), PART 3 — UI CHANGES, VERIFICATION, ROLLOUT (+3 more)
+Cohesion: 0.29
+Nodes (7): 5.2 `templates/client_app/taskrun_list.html`, 5.3 `templates/client_app/taskrun_detail.html`, 5.4 `templates/client_app/task_progress.html`, Out of scope / follow-ups (noted, not planned here), PART 3 — UI CHANGES, VERIFICATION, ROLLOUT, Phase 5 — Task Runs UI (F9), Rollout order
 
 ### Community 217 - "PatientAssessmentImportSerializer"
 Cohesion: 0.09
 Nodes (32): Ae(), $e(), Ee(), ge(), f(), r(), H(), h() (+24 more)
 
-### Community 218 - "xs"
-Cohesion: 0.08
-Nodes (4): bs, es, fe, xs
-
 ### Community 219 - "PatientReportedOutcomeImportSerializer"
 Cohesion: 0.06
 Nodes (30): Gender, 1. `test_import_basic.csv` - Basic Import with Missing Relationships, 2. `test_import_duration.csv` - Duration Field Testing, 3. `test_import_wide_format.csv` - Column-Value Mapping (Wide Format), 4. `test_import_long_format.csv` - Repeating Rows (Long Format), 5. `test_import_hierarchy.csv` - Deep Hierarchy Testing, 6. `test_import_missing_values.csv` - Missing Values & Default Values, Expected Results (+22 more)
+
+### Community 220 - "embedding_index.py"
+Cohesion: 0.15
+Nodes (12): Task 1: Add chunk primitives to the embedding service, Task 2: Refactor `compute_lookup_table_embeddings` onto the chunk primitives, collect_pending_rows(), compute_lookup_table_embeddings(), embed_one_chunk(), _lookup_model(), prepare_table(), _source_rows() (+4 more)
 
 ### Community 221 - "SurgeryImportSerializer"
 Cohesion: 0.10
@@ -1135,9 +1169,17 @@ Nodes (13): G(), _arrayLikeToArray(), augment(), cacheInvertedBmp(), charCode(),
 Cohesion: 0.12
 Nodes (5): CloseOnSelect(), Defaults(), Dropdown(), EventRelay(), Translation()
 
-### Community 223 - "validate_transforms"
+### Community 223 - "EmbeddingIndexTests"
 Cohesion: 0.12
-Nodes (8): RemoteDICOMNodeForm, Meta, apply_transforms(), parse_transform_lines(), transforms_to_lines(), validate_transforms(), TransformTests, Task 6: `BulkScheduleForm`
+Nodes (3): compute_lookup_embeddings(), EmbeddingIndexTests, embed()
+
+### Community 224 - "H"
+Cohesion: 0.08
+Nodes (6): Ft, H, Ii, Je, Oi, Yt
+
+### Community 225 - "LiveDicomServerTest"
+Cohesion: 0.12
+Nodes (3): get_study(), LiveDicomServerTest, push_dataset()
 
 ### Community 226 - "BaseCommand"
 Cohesion: 0.07
@@ -1163,9 +1205,9 @@ Nodes (14): J(), B(), C(), E(), L(), e(), h(), m() (+6 more)
 Cohesion: 0.18
 Nodes (17): addCombinator(), assert(), compile(), condense(), createPositionalPseudo(), elementMatcher(), find(), markFunction() (+9 more)
 
-### Community 233 - ".stage_extract"
-Cohesion: 0.05
-Nodes (16): Global Constraints, clean_records(), save_record(), DeidUnshiftOnSaveTests, InferenceContractTests, create(), create(), make_field() (+8 more)
+### Community 233 - "make_field"
+Cohesion: 0.11
+Nodes (8): Global Constraints, build_job_data_tree(), ChunkModelTests, ExtractionPlanTests, make_field(), make_response_model(), make_table(), ReviewDropdownTests
 
 ### Community 234 - "LlmNerClient"
 Cohesion: 0.16
@@ -1181,19 +1223,23 @@ Nodes (8): calendarMonth(), onClick(), kt(), m(), Tt(), Ut(), b(), D()
 
 ### Community 237 - "KwargComponent"
 Cohesion: 0.12
-Nodes (8): Badge, Card, EmptyState, FeatureTile, KwargComponent, PageHeader, StatTile, Table
-
-### Community 238 - "DICOM Archive — Docker deployment"
-Cohesion: 0.29
-Nodes (6): DICOM Archive — Docker deployment, Scenario 1 — another folder inside the app's media volume, Scenario 2 — NAS/LAN drive mounted on the Docker host, Scenario 3 — Windows host with an SMB share (Docker Desktop), Scenario 4 — Docker-managed share volume (no host-side mount), Verification
+Nodes (8): Alert, CodeBlock, DataList, EmptyState, KwargComponent, LoadingOverlay, NavDropdownItem, NotificationDropdown
 
 ### Community 239 - ".get_export_resource_class"
-Cohesion: 0.08
-Nodes (22): A(), afterDatasetsUpdate(), bs, _e(), ei(), Fs, Gs(), H() (+14 more)
+Cohesion: 0.06
+Nodes (23): A(), afterDatasetsUpdate(), bs, _e(), ei(), Fs, Gs(), H() (+15 more)
+
+### Community 240 - "_auto_retrieve_patient_node"
+Cohesion: 0.17
+Nodes (5): _auto_retrieve_patient_node(), task_auto_retrieve_patient_batch(), AutoRetrievalTaskTests, _fake_async_result(), Task 2: Update `tasks.py` to write new relations
+
+### Community 241 - "views_lookup_embeddings.py"
+Cohesion: 0.17
+Nodes (7): compute_embeddings(), embedding_config_activate(), embedding_config_create(), embedding_config_delete(), embedding_config_edit(), get_embedding_progress(), lookup_embeddings()
 
 ### Community 242 - "Te"
-Cohesion: 0.09
-Nodes (4): j(), Te, Ve, Xe
+Cohesion: 0.13
+Nodes (3): j(), Te, Xe
 
 ### Community 245 - "TaskRunResumeRetryViewTests"
 Cohesion: 0.14
@@ -1201,15 +1247,15 @@ Nodes (3): FlashMessageRenderingTests, ModelDocstringTests, TaskRunResumeRetryVi
 
 ### Community 246 - "Patient"
 Cohesion: 0.02
-Nodes (91): backfill(), Migration, Patient, Meta, Project, Meta, SiteConfiguration, Meta (+83 more)
+Nodes (99): Migration, DICOMInstance, Meta, DICOMSeries, Meta, DICOMStudy, Meta, _make_canonical_id() (+91 more)
 
 ### Community 247 - "0007_databasetable_date_validation_pairs.py"
-Cohesion: 0.07
-Nodes (15): Ge(), Ae(), as(), cs(), de(), ds(), gs, hs() (+7 more)
+Cohesion: 0.08
+Nodes (13): Ge(), Ae(), as(), cs(), ds(), gs, hs(), Ji (+5 more)
 
 ### Community 248 - "llm_ner.py"
-Cohesion: 0.18
-Nodes (4): LlmNerError, LlmNerParseError, _parse_entity_output(), LlmNerParseTests
+Cohesion: 0.29
+Nodes (3): LlmNerParseError, _parse_entity_output(), LlmNerParseTests
 
 ### Community 249 - "l"
 Cohesion: 0.50
@@ -1235,20 +1281,24 @@ Nodes (17): 1. `diagnose-migrations.sh`, 2. `repair-migrations.sh`, Apply migrat
 Cohesion: 0.16
 Nodes (17): L(), N(), T(), A(), c(), e(), i(), l() (+9 more)
 
+### Community 255 - "PatientListFilterTests"
+Cohesion: 0.12
+Nodes (3): DeidentificationChainTests, PatientListFilterTests, Task 4: Verification — run the existing deidentification suite (no regression)
+
 ### Community 256 - "pandas"
-Cohesion: 0.03
-Nodes (36): import_csv_data(), Migration, import_csv_data(), Migration, import_csv_data(), Migration, import_csv_data(), Migration (+28 more)
+Cohesion: 0.15
+Nodes (8): import_csv_data(), Migration, import_csv_data(), Migration, import_csv_data(), Migration, import_csv_data(), Migration
 
 ### Community 258 - "Ya"
-Cohesion: 0.29
-Nodes (19): F(), js(), Qa(), Ya(), c(), d(), f(), h() (+11 more)
+Cohesion: 0.28
+Nodes (20): b(), F(), js(), Qa(), Ya(), c(), d(), f() (+12 more)
 
 ### Community 259 - "Utils"
 Cohesion: 0.15
 Nodes (5): BaseConstructor(), ctr(), getMethods(), Utils, Options()
 
 ### Community 260 - "Ks"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (4): Bs(), js(), Ks, Xs()
 
 ### Community 261 - "html/_static/english-stemmer.js"
@@ -1291,10 +1341,6 @@ Nodes (10): addPopupIndex(), dismissAddRelatedObjectPopup(), dismissChangeRelate
 Cohesion: 0.16
 Nodes (14): _arrayLikeToArray(), augment(), clipDuplicates(), copyRegex(), _createForOfIteratorHelper(), getNativeFlags(), hasNamedCapture(), isType() (+6 more)
 
-### Community 297 - "resolve_spans"
-Cohesion: 0.18
-Nodes (3): resolve_spans(), _SourceIndex, ResolveSpansTests
-
 ### Community 298 - "webauthn-json.js"
 Cohesion: 0.27
 Nodes (9): base64urlToBuffer(), bufferToBase64url(), convert(), create(), createRequestFromJSON(), createResponseToJSON(), get(), getRequestFromJSON() (+1 more)
@@ -1307,21 +1353,17 @@ Nodes (9): Body(), consumed(), decode(), extractProtocol(), fileReaderReady(), r
 Cohesion: 0.14
 Nodes (4): Bs(), js(), Ks, Xs()
 
-### Community 301 - "schedule_bulk.py"
-Cohesion: 0.43
-Nodes (4): _dispatch_one_off(), _ensure_periodic(), revoke_one_off(), sync_bulk_schedule()
-
 ### Community 304 - "Hr"
-Cohesion: 0.10
-Nodes (27): An(), bl(), bn(), Ce(), cl(), Hr(), Ht(), In() (+19 more)
+Cohesion: 0.13
+Nodes (22): An(), bl(), bn(), n(), cl(), Hr(), Ht(), In() (+14 more)
 
-### Community 305 - "Ji"
-Cohesion: 0.08
-Nodes (10): Ae(), as(), de(), ds(), gs, Ji, ns(), numeric() (+2 more)
+### Community 305 - "gs"
+Cohesion: 0.14
+Nodes (11): Ae(), as(), cs(), ds(), gs, hs(), ns(), os() (+3 more)
 
-### Community 306 - "nt"
-Cohesion: 0.08
-Nodes (6): be(), n(), r(), formatter(), nt, X
+### Community 306 - "LookupEmbedding"
+Cohesion: 0.14
+Nodes (9): Command, LookupEmbedding, Meta, Background workers, Data lifecycle, Environment, Extractor (LLM extraction) — Operations, Lookup embeddings (+1 more)
 
 ### Community 307 - ".get_template_data"
 Cohesion: 0.20
@@ -1339,9 +1381,9 @@ Nodes (4): Headers(), iteratorFor(), normalizeName(), normalizeValue()
 Cohesion: 0.15
 Nodes (13): command, container_name, cpus, depends_on, env_file, image, mem_limit, ports (+5 more)
 
-### Community 314 - "LookupAJCCStagePrefix"
-Cohesion: 0.33
-Nodes (4): LookupAJCCStagePrefix, LookupAJCCStagePrefixSerializer, Meta, LookupAJCCStagePrefixViewSet
+### Community 314 - "Features and Functionality"
+Cohesion: 0.13
+Nodes (15): Administrative Features, Adverse Effects, Clinical Data Management, Clinical Monitoring, Data Export and Integration, Data Import/Export, Diagnosis Tracking, DICOM Integration (+7 more)
 
 ### Community 315 - ".readthedocs.yaml"
 Cohesion: 0.18
@@ -1356,8 +1398,8 @@ Cohesion: 0.22
 Nodes (11): buildFragment(), buildParams(), disableScript(), DOMEval(), domManip(), getAll(), isArrayLike(), remove() (+3 more)
 
 ### Community 321 - "tu"
-Cohesion: 0.13
-Nodes (23): au(), ea(), Eo(), fu(), gn(), hs(), io(), Iu() (+15 more)
+Cohesion: 0.12
+Nodes (23): au(), Bo(), ea(), eu(), Go(), Ho(), Jl(), lu() (+15 more)
 
 ### Community 323 - "Containers"
 Cohesion: 0.20
@@ -1367,20 +1409,12 @@ Nodes (9): Celery Configuration, Containers, DICOM Server, GPU Acceleration (Opt
 Cohesion: 0.04
 Nodes (46): 1.1 SiteConfiguration, 1.2 Project, 1.3 Patient, 1.4 PatientDicomFile, 2.1 DICOMStudy, 2.2 StudyTypeRule (admin config — human-only, no LLM exposure), 2.3 DICOMSeries / 2.4 DICOMInstance, 3.1 Diagnosis (+38 more)
 
-### Community 326 - "K"
-Cohesion: 0.07
-Nodes (33): jo(), Po(), ae(), ee(), entries(), every(), filter(), find() (+25 more)
-
-### Community 328 - "LookupClinicalSignificance"
-Cohesion: 0.33
-Nodes (4): LookupClinicalSignificance, LookupClinicalSignificanceSerializer, Meta, LookupClinicalSignificanceViewSet
-
 ### Community 329 - "Information about icons in this directory"
 Cohesion: 0.22
 Nodes (8): Adding a new icon, Contributing SVG Icons, Example SVG Structure, ⚠️ Important: Changing Font Awesome Version, Information about icons in this directory, License, Modifications, Usage
 
 ### Community 330 - "FileImportJSON"
-Cohesion: 0.16
+Cohesion: 0.17
 Nodes (5): PatientImportSerializer, Meta, FileImportJSON, Meta, ImportExecutorService
 
 ### Community 331 - "Animation"
@@ -1390,6 +1424,10 @@ Nodes (9): Animation(), camelCase(), createFxNow(), createTween(), defaultPrefil
 ### Community 334 - "webauthn.js"
 Cohesion: 0.44
 Nodes (8): addForm(), addOrSignupForm(), authenticateForm(), createCredentials(), dispatchError(), getData(), loginForm(), signupForm()
+
+### Community 337 - "Da"
+Cohesion: 0.12
+Nodes (5): Da, kn(), mn(), xn(), yn
 
 ### Community 338 - "chaviclient-database"
 Cohesion: 0.36
@@ -1404,12 +1442,16 @@ Cohesion: 0.25
 Nodes (7): API URL Format, Authentication, Configuration, Customizing API Endpoints, Error Handling, Lookup App API Integration, Using the API Sync
 
 ### Community 341 - "chunk_text"
-Cohesion: 0.25
-Nodes (5): Part 2 — LLM NER service (`extractor/services/llm_ner.py`), Task 3: Chunking + verbatim span resolution (pure, testable), Task 4: LlmNerClient + LlmNerRecognizer (LLM call + Presidio adapter), chunk_text(), ChunkTextTests
+Cohesion: 0.19
+Nodes (6): Part 2 — LLM NER service (`extractor/services/llm_ner.py`), Task 3: Chunking + verbatim span resolution (pure, testable), Task 4: LlmNerClient + LlmNerRecognizer (LLM call + Presidio adapter), chunk_text(), LlmNerError, ChunkTextTests
 
-### Community 342 - "LookupDrugRoute"
-Cohesion: 0.33
-Nodes (4): LookupDrugRoute, LookupDrugRouteSerializer, Meta, LookupDrugRouteViewSet
+### Community 342 - "Global Constraints"
+Cohesion: 0.21
+Nodes (6): Chunked Lookup Embeddings Implementation Plan, Global Constraints, Task 4: Point the dispatcher at the first chunk task, Task 5: Full-suite regression gate + docs, EmbeddingDispatcherTests, _inflight_embedding_tasks_alive()
+
+### Community 343 - "ks"
+Cohesion: 0.21
+Nodes (12): bi(), cr(), dr(), fr(), ja(), ks(), mr(), pr() (+4 more)
 
 ### Community 345 - "js/wNumb.min.js"
 Cohesion: 0.43
@@ -1419,13 +1461,13 @@ Nodes (6): f(), h(), n(), r(), w(), x()
 Cohesion: 0.43
 Nodes (6): f(), h(), n(), r(), w(), x()
 
-### Community 347 - "bulk_selection.py"
-Cohesion: 0.23
-Nodes (12): ancestors_of(), _approval_visible(), _dcm_date_to_iso(), descendants_of(), _plan_approval_state(), _rt_labels(), _series_by_uid(), _series_modality() (+4 more)
+### Community 347 - "FileImportUUIDValues"
+Cohesion: 0.20
+Nodes (3): FileImportUUIDValues, Meta, UUIDManager
 
 ### Community 348 - "Da"
-Cohesion: 0.13
-Nodes (4): Da, mn(), xn(), yn
+Cohesion: 0.12
+Nodes (5): Da, kn(), mn(), xn(), yn
 
 ### Community 349 - "LookupResponseType"
 Cohesion: 0.33
@@ -1459,21 +1501,9 @@ Nodes (9): container_name, cpus, depends_on, image, mem_limit, ports, restart, v
 Cohesion: 0.22
 Nodes (9): container_name, cpus, env_file, image, mem_limit, ports, restart, volumes (+1 more)
 
-### Community 358 - "LookupSurgicalProcedures"
-Cohesion: 0.33
-Nodes (4): LookupSurgicalProcedures, LookupSurgicalProceduresSerializer, Meta, LookupSurgicalProceduresViewSet
-
-### Community 359 - "SimpleTestCase"
-Cohesion: 0.08
-Nodes (6): Task 1: Decompose `_filter_results` into `_filter_mechanical` + `_filter_dates` + `_filter_clinical`, AgeDurationRegressionTests, ClinicalAllowlistTests, DurationFilterTests, FilterDecompositionTests, InferenceReviewContractTests
-
-### Community 360 - "BulkScheduleForm"
-Cohesion: 0.15
-Nodes (5): BulkScheduleForm, Meta, BulkScheduleFormTests, RemoteNodeCreateView, ScheduleCreateView
-
-### Community 361 - "LookupTreatmentEffect"
-Cohesion: 0.33
-Nodes (4): LookupTreatmentEffect, LookupTreatmentEffectSerializer, Meta, LookupTreatmentEffectViewSet
+### Community 360 - "EmbeddingConfiguration"
+Cohesion: 0.22
+Nodes (4): ExtractorConfig, EmbeddingConfiguration, Meta, finalize_lookup_index()
 
 ### Community 362 - "static/extractor/review.js"
 Cohesion: 0.37
@@ -1483,21 +1513,53 @@ Nodes (14): changed(), collect(), comparable(), fieldValue(), initialize(), init
 Cohesion: 0.33
 Nodes (4): LookupPerformanceStatus, LookupPerformanceStatusSerializer, Meta, LookupPerformanceStatusViewSet
 
+### Community 364 - "dicom_archive/admin.py"
+Cohesion: 0.33
+Nodes (3): ArchiveConfigurationAdmin, ArchivedStudyAdmin, ArchiveLocationAdmin
+
 ### Community 365 - "t"
-Cohesion: 0.14
-Nodes (14): get(), he(), Hi(), Ot(), pe(), qn(), ri(), set() (+6 more)
+Cohesion: 0.40
+Nodes (5): get(), set(), we(), vi(), t()
 
 ### Community 366 - "s"
 Cohesion: 0.35
 Nodes (14): l(), n(), r(), s(), b(), d(), f(), g() (+6 more)
 
+### Community 367 - "dicom_archive/views.py"
+Cohesion: 0.05
+Nodes (22): TestTaskStatusView, ArchiveConfigUpdateView, ArchiveDashboardView, ArchivedStudyListView, ArchiveLocationCreateView, ArchiveLocationDeleteView, ArchiveLocationListView, ArchiveLocationUpdateView (+14 more)
+
+### Community 371 - "LookupAJCCMStageDescriptor"
+Cohesion: 0.33
+Nodes (4): LookupAJCCMStageDescriptor, LookupAJCCMStageDescriptorSerializer, Meta, LookupAJCCMStageDescriptorViewSet
+
+### Community 372 - "LookupAJCCNStageDescriptor"
+Cohesion: 0.33
+Nodes (4): LookupAJCCNStageDescriptor, LookupAJCCNStageDescriptorSerializer, Meta, LookupAJCCNStageDescriptorViewSet
+
+### Community 373 - "LookupCytogeneticAbnormality"
+Cohesion: 0.33
+Nodes (4): LookupCytogeneticAbnormality, LookupCytogeneticAbnormalitySerializer, Meta, LookupCytogeneticAbnormalityViewSet
+
+### Community 374 - "LookupExpressionUnits"
+Cohesion: 0.33
+Nodes (4): LookupExpressionUnits, LookupExpressionUnitsSerializer, Meta, LookupExpressionUnitsViewSet
+
 ### Community 375 - "LookupNodalAssessmentType"
 Cohesion: 0.33
 Nodes (4): LookupNodalAssessmentType, LookupNodalAssessmentTypeSerializer, Meta, LookupNodalAssessmentTypeViewSet
 
-### Community 379 - "data_import/models.py"
-Cohesion: 0.07
-Nodes (18): Step4FieldMappingForm, Step5ColumnValueMappingForm, Step6DateFormatForm, Step7DurationDateForm, Step8LookupMappingForm, Step9MissingRelationsForm, DateFormat, DurationUnits (+10 more)
+### Community 376 - "LookupFMACode"
+Cohesion: 0.33
+Nodes (4): LookupFMACode, LookupFMACodeSerializer, Meta, LookupFMACodeViewSet
+
+### Community 377 - "LookupGrade"
+Cohesion: 0.33
+Nodes (4): LookupGrade, LookupGradeSerializer, Meta, LookupGradeViewSet
+
+### Community 378 - "LookupICDCode"
+Cohesion: 0.33
+Nodes (4): LookupICDCode, LookupICDCodeSerializer, Meta, LookupICDCodeViewSet
 
 ### Community 380 - "LookupLabResultsUnits"
 Cohesion: 0.33
@@ -1506,6 +1568,10 @@ Nodes (4): LookupLabResultsUnits, LookupLabResultsUnitsSerializer, Meta, LookupL
 ### Community 381 - "nodeName"
 Cohesion: 0.29
 Nodes (7): boxModelAdjustment(), createButtonPseudo(), createInputPseudo(), curCSS(), getWidthOrHeight(), manipulationTarget(), nodeName()
+
+### Community 382 - "LookupIHCAntibody"
+Cohesion: 0.33
+Nodes (4): LookupIHCAntibody, LookupIHCAntibodySerializer, Meta, LookupIHCAntibodyViewSet
 
 ### Community 383 - "._initBody"
 Cohesion: 0.29
@@ -1518,6 +1584,10 @@ Nodes (7): getArray(), getBoolean(), getContent(), getObject(), getString(), pri
 ### Community 385 - "LookupRadiotherapyVolumeType"
 Cohesion: 0.33
 Nodes (4): LookupRadiotherapyVolumeType, LookupRadiotherapyVolumeTypeSerializer, Meta, LookupRadiotherapyVolumeTypeViewSet
+
+### Community 386 - "LookupIHCResult"
+Cohesion: 0.33
+Nodes (4): LookupIHCResult, LookupIHCResultSerializer, Meta, LookupIHCResultViewSet
 
 ### Community 387 - "services"
 Cohesion: 0.33
@@ -1543,6 +1613,14 @@ Nodes (4): count_data_import_tables(), migration_applied(), migration_not_applie
 Cohesion: 0.53
 Nodes (4): count_data_import_tables(), migration_applied(), migration_not_applied(), repair-migrations.sh script
 
+### Community 393 - "LookupIHCStainingIntensity"
+Cohesion: 0.33
+Nodes (4): LookupIHCStainingIntensity, LookupIHCStainingIntensitySerializer, Meta, LookupIHCStainingIntensityViewSet
+
+### Community 395 - "LookupLaboratoryTest"
+Cohesion: 0.33
+Nodes (4): LookupLaboratoryTest, LookupLaboratoryTestSerializer, Meta, LookupLaboratoryTestViewSet
+
 ### Community 396 - "LookupStagingSystem"
 Cohesion: 0.33
 Nodes (4): LookupStagingSystem, LookupStagingSystemSerializer, Meta, LookupStagingSystemViewSet
@@ -1552,8 +1630,8 @@ Cohesion: 0.50
 Nodes (3): RFC-2046, doAjaxSubmit(), replaceDocument()
 
 ### Community 401 - "sys"
-Cohesion: 0.18
-Nodes (3): entrypoint.docker.sh script, main(), main()
+Cohesion: 0.13
+Nodes (7): entrypoint.docker.sh script, main(), export_csvs(), main(), parse_migrations(), patch_read_csv(), main()
 
 ### Community 403 - "LookupSystemicAgent"
 Cohesion: 0.33
@@ -1567,6 +1645,10 @@ Nodes (3): hideUnselectedResourceFields(), onResourceSelected(), showSelectedRes
 Cohesion: 0.70
 Nodes (4): d(), g(), m(), p()
 
+### Community 408 - "LookupRTLocation"
+Cohesion: 0.33
+Nodes (4): LookupRTLocation, LookupRTLocationSerializer, Meta, LookupRTLocationViewSet
+
 ### Community 410 - "_highlight"
 Cohesion: 0.67
 Nodes (3): _highlight(), _highlightText(), SphinxHighlight
@@ -1574,6 +1656,18 @@ Nodes (3): _highlight(), _highlightText(), SphinxHighlight
 ### Community 412 - "_highlight"
 Cohesion: 0.67
 Nodes (3): _highlight(), _highlightText(), SphinxHighlight
+
+### Community 413 - "LookupStageDescriptor"
+Cohesion: 0.33
+Nodes (4): LookupStageDescriptor, LookupStageDescriptorSerializer, Meta, LookupStageDescriptorViewSet
+
+### Community 416 - "LookupSystemicTherapyRegimen"
+Cohesion: 0.33
+Nodes (4): LookupSystemicTherapyRegimen, LookupSystemicTherapyRegimenSerializer, Meta, LookupSystemicTherapyRegimenViewSet
+
+### Community 417 - "LookupTreatmentIntent"
+Cohesion: 0.33
+Nodes (4): LookupTreatmentIntent, LookupTreatmentIntentSerializer, Meta, LookupTreatmentIntentViewSet
 
 ### Community 418 - "Command"
 Cohesion: 0.40
@@ -1583,85 +1677,45 @@ Nodes (3): Command, line_of(), ok()
 Cohesion: 0.07
 Nodes (7): ClientAppConfig, DataImportConfig, DeidentificationConfig, DicomArchiveConfig, DicomServerConfig, LookupConfig, StyleguideConfig
 
-### Community 420 - "P"
-Cohesion: 0.07
-Nodes (19): at(), _calculateBarIndexPixels(), dt(), e, Fa, getCenterPoint(), _getStackCount(), _getStackIndex() (+11 more)
+### Community 420 - "Vs"
+Cohesion: 0.39
+Nodes (3): stop(), _update(), Vs
 
 ### Community 422 - "_serialize_patient_clinical_data"
-Cohesion: 0.02
-Nodes (90): Diagnosis, Meta, DICOMStudyProject, Meta, AdverseEffectsSerializer, Meta, BaseSerializer, Meta (+82 more)
+Cohesion: 0.03
+Nodes (89): AdverseEffectsSerializer, Meta, BaseSerializer, Meta, ComorbiditySerializer, Meta, ConcomitantMedicationsSerializer, Meta (+81 more)
 
-### Community 423 - "DICOMServerConfiguration"
-Cohesion: 0.05
-Nodes (18): DICOMServerConfiguration, Meta, _db_cleanup(), handle_echo(), handle_find(), build_ae(), run_server(), _subop_stats() (+10 more)
-
-### Community 424 - "TemplateView"
+### Community 423 - "find_studies"
 Cohesion: 0.07
-Nodes (6): BulkDICOMCompleteView, BulkDICOMConfirmationView, BulkDICOMUploadView, DICOMDataExportView, PatientDataExportView, PatientSummaryView
+Nodes (26): _upsert_study(), _connect(), echo(), find_studies(), find_studies_for_patient(), _scu_ae(), task_auto_retrieve_patient(), 2. Connect-path comparison — the code is identical (+18 more)
 
-### Community 432 - "chavi_client/urls.py"
-Cohesion: 0.20
-Nodes (4): get_custom_admin_urls(), custom_403_view(), documentation_view(), HomePageView
-
-### Community 438 - "LookupDoseUnits"
-Cohesion: 0.33
-Nodes (4): LookupDoseUnits, LookupDoseUnitsSerializer, Meta, LookupDoseUnitsViewSet
-
-### Community 441 - "LookupEpigeneticAbnormalityType"
-Cohesion: 0.33
-Nodes (4): LookupEpigeneticAbnormalityType, LookupEpigeneticAbnormalityTypeSerializer, Meta, LookupEpigeneticAbnormalityTypeViewSet
-
-### Community 442 - "LookupLesionType"
-Cohesion: 0.33
-Nodes (4): LookupLesionType, LookupLesionTypeSerializer, Meta, LookupLesionTypeViewSet
+### Community 424 - "RbacPermissionRequiredMixin"
+Cohesion: 0.03
+Nodes (23): get_custom_admin_urls(), BulkDICOMCompleteView, BulkDICOMConfirmationView, BulkDICOMMatchingView, BulkDICOMSessionListView, BulkDICOMUploadView, custom_403_view(), DICOMDataExportView (+15 more)
 
 ### Community 445 - "bi"
-Cohesion: 0.22
-Nodes (14): bi(), G(), Hr(), Ir(), L(), qr(), Se(), sn() (+6 more)
+Cohesion: 0.20
+Nodes (15): bi(), G(), Hr(), Ir(), L(), qr(), Se(), sn() (+7 more)
 
 ### Community 465 - "theme.js"
 Cohesion: 0.83
 Nodes (3): cycleTheme(), initTheme(), setTheme()
 
-### Community 471 - "LookupRadiotherapyModality"
-Cohesion: 0.33
-Nodes (4): LookupRadiotherapyModality, LookupRadiotherapyModalitySerializer, Meta, LookupRadiotherapyModalityViewSet
-
-### Community 475 - "LookupRadiotherapyTechnique"
-Cohesion: 0.33
-Nodes (4): LookupRadiotherapyTechnique, LookupRadiotherapyTechniqueSerializer, Meta, LookupRadiotherapyTechniqueViewSet
-
 ### Community 479 - "resolve"
 Cohesion: 0.67
 Nodes (3): Identity(), resolve(), Thrower()
 
-### Community 481 - "LookupRadiotherapyType"
-Cohesion: 0.33
-Nodes (4): LookupRadiotherapyType, LookupRadiotherapyTypeSerializer, Meta, LookupRadiotherapyTypeViewSet
-
-### Community 483 - "LookupSeverity"
-Cohesion: 0.33
-Nodes (4): LookupSeverity, LookupSeveritySerializer, Meta, LookupSeverityViewSet
-
-### Community 484 - "LookupSizeUnits"
-Cohesion: 0.33
-Nodes (4): LookupSizeUnits, LookupSizeUnitsSerializer, Meta, LookupSizeUnitsViewSet
-
 ### Community 486 - "ui.py"
 Cohesion: 0.12
-Nodes (7): Button, DataList, Dropzone, Message, NavDropdownItem, SearchBar, Tag
-
-### Community 619 - "LookupSymptoms"
-Cohesion: 0.33
-Nodes (4): LookupSymptoms, LookupSymptomsSerializer, Meta, LookupSymptomsViewSet
+Nodes (7): Badge, FormField, InfoBox, SectionHeader, StatCard, StatTile, Tag
 
 ### Community 624 - "D"
 Cohesion: 0.33
 Nodes (7): kt(), Tt(), Ut(), D(), e(), h(), b()
 
-### Community 633 - "DICOMStudy"
-Cohesion: 0.05
-Nodes (30): DICOMStudy, Meta, _make_canonical_id(), StudyTypeChoices, StudyTypeRule, Meta, Operator, ReferenceEvent (+22 more)
+### Community 633 - "DICOM Server (`dicom_server`)"
+Cohesion: 0.40
+Nodes (5): Configuration (staff only), DICOM Server (`dicom_server`), Running the SCP, Services, Testing
 
 ### Community 693 - "A"
 Cohesion: 1.00
@@ -1669,23 +1723,23 @@ Nodes (3): A(), et(), W()
 
 ## Knowledge Gaps
 - **39 isolated node(s):** `RFC-2046`, `Card (page)`, `403 (page)`, `FK Relationship Tracking`, `Schema Discovery Service` (+34 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4639 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **344 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4646 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **384 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Ei()` connect `url_policy.py` to `K`, `Li`, `Patient`, `RetrievalBatchPatient`, `fn`?**
-  _High betweenness centrality (0.057) - this node is a cross-community bridge._
-- **Are the 96 inferred relationships involving `Patient` (e.g. with `PatientForm` and `UnifiedClinicalDataResource`) actually correct?**
-  _`Patient` has 96 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `Ei()` connect `url_policy.py` to `Li`, `Li`, `Patient`, `fn`?**
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
+- **Are the 85 inferred relationships involving `Patient` (e.g. with `PatientForm` and `UnifiedClinicalDataResource`) actually correct?**
+  _`Patient` has 85 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `RFC-2046`, `Card (page)`, `403 (page)` to the rest of the system?**
   _39 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `xregexp.js` be split into smaller, more focused modules?**
   _Cohesion score 0.011627906976744186 - nodes in this community are weakly interconnected._
-- **Why does `l()` connect `c` to `InstructorExtractionService`, `jedison.js`, `PatientAssessmentImportSerializer`, `EmbeddingIndexTests`, `is`, `django_db_models_deletion`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Are the 82 inferred relationships involving `DICOMStudy` (e.g. with `DiagnosisUpdateView` and `ForeignKeyInitMixin`) actually correct?**
-  _`DICOMStudy` has 82 INFERRED edges - model-reasoned connections that need verification._
-- **Should `ExtractionJobTaskRunTests` be split into smaller, more focused modules?**
-  _Cohesion score 0.09113300492610837 - nodes in this community are weakly interconnected._
+- **Why does `l()` connect `c` to `z`, `InstructorExtractionService`, `jedison.js`, `PatientAssessmentImportSerializer`, `EmbeddingIndexTests`, `is`?**
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Are the 74 inferred relationships involving `DICOMStudy` (e.g. with `DiagnosisUpdateView` and `ForeignKeyInitMixin`) actually correct?**
+  _`DICOMStudy` has 74 INFERRED edges - model-reasoned connections that need verification._
+- **Should `BackgroundTask` be split into smaller, more focused modules?**
+  _Cohesion score 0.04341926729986431 - nodes in this community are weakly interconnected._

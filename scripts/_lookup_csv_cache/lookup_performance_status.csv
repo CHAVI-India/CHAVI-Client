@@ -1,0 +1,18 @@
+code,label
+ECOG: 0,"Fully active, able to carry on all pre-disease performance without restriction"
+ECOG: 1,Restricted in physically strenuous activity but ambulatory and able to carry out work of a light or sedentary character requiring only limited exertion
+ECOG: 2,Ambulatory and capable of all selfcare but unable to carry out any work activities; up and about more than 50% of waking hours
+ECOG: 3,Capable of only limited selfcare; confined to bed or chair more than 50% of waking hours
+ECOG: 4,Completely disabled; cannot carry on any selfcare; totally confined to bed or chair
+ECOG: 5,Dead
+KPS: 100,Normal no complaints; No evidence of disease
+KPS: 90,Able to carry on normal activity; some signs or symptoms of disease
+KPS: 80,Normal activity with effort; some signs or symptoms of disease
+KPS: 70,Cares for self; unable to carry on normal activity or to do active work
+KPS: 60,"Requires occasional assistance, but is able to care for most of their personal needs"
+KPS: 50,Requires considerable assistance and frequent medical care
+KPS: 40,Disabled; requires special care and assistance
+KPS: 30,Severely disabled; hospital admission is indicated although death not imminent
+KPS: 20,Very sick; hospital admission necessary; active supportive treatment necessary
+KPS: 10,Moribund; fatal processes progressing rapidly
+KPS: 0,Dead

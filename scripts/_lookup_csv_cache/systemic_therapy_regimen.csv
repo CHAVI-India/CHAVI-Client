@@ -1,0 +1,1441 @@
+code,label
+C9634,Asparaginase/Daunorubicin/Prednisone/Vincristine Regimen
+C63782,Dacarbazine/Interferon Alfa Regimen
+C63781,Dartmouth Regimen
+C63789,Liposomal Doxorubicin/Gemcitabine Regimen
+C63788,Cisplatin/Pemetrexed Regimen
+C63785,CVD-Aldesleukin-Interferon Alfa-2b Regimen
+C63780,Magrath Regimen
+C160565,FLOT Regimen
+C9523,BCD Regimen
+C156380,Trastuzumab/Pertuzumab/Vinorelbine Regimen
+C198532,High-dose Cytarabine/Idarubicin Regimen
+C181220,Low-dose Cytarabine/Glasdegib Regimen
+C134702,Capecitabine/Methotrexate/Vinorelbine Regimen
+C138050,Bevacizumab/Paclitaxel Regimen
+C142516,Dosage Regimen
+C191903,Mosunetuzumab Regimen
+C192153,Capecitabine/Cisplatin/Pembrolizumab Regimen
+C9511,AcFuCy Regimen
+C190532,Loncastuximab Tesirine Regimen
+C185945,Carboplatin/Ipilimumab/Nivolumab/Pemetrexed Regimen
+C203693,Enzalutamide/Talazoparib Regimen
+C9561,COMF Regimen
+C10214,Cyclophosphamide/Fluorouracil/Fluoxymesterone/Methotrexate Regimen
+C9580,DAVH Regimen
+C160105,Pazopanib Regimen
+C10053,CAFP Regimen
+C10058,Altretamine/Cisplatin/Cyclophosphamide/Fluorouracil Regimen
+C201526,R-ICE Plus Bortezomib Regimen
+C198667,Interferon gamma-1b Regimen
+C160553,TCF Regimen
+C156369,Fulvestrant/Palbociclib Regimen
+C161968,Doxorubicin/Fluorouracil/Levoleucovorin/Mitomycin Regimen
+C191912,Cisplatin/Cyclophosphamide/Vincristine Regimen
+C156260,Temozolomide/Veliparib Regimen
+C181204,Alemtuzumab/Rituximab Regimen
+C160520,Apalutamide/Leuprolide Regimen
+C156257,Anastrozole/Lapatinib Regimen
+C153480,Cetuximab/Irinotecan/Vemurafenib Regimen
+C190721,Azacitidine/Ivosidenib Regimen
+C188174,Cyclophosphamide/Prednisolone/Rituximab/Vinblastine Regimen
+C201529,High-dose Methotrexate/Rituximab Regimen
+C128248,PEB Regimen
+C138035,Dose-dense AC Regimen
+C186421,Everolimus/Imatinib Regimen
+C186496,Gilteritinib Regimen
+C156053,Cabazitaxel/Prednisone Regimen
+C64732,Dexamethasone/Lenalidomide Regimen
+C64731,VD Regimen
+C9668,SMF Regimen
+C161931,BCOP Regimen
+C161921,Doxorubicin/Melphalan Regimen
+C158079,GTP Regimen
+C140114,VIPD Regimen
+C157395,Atezolizumab/Bevacizumab Regimen
+C191758,Doxorubicin/Ifosfamide/Vincristine Regimen
+C181587,Bortezomib/Daratumumab/Dexamethasone/Thalidomide Regimen
+C189868,Capecitabine/Mitomycin Regimen
+C198825,Cisplatin/Nivolumab/Pemetrexed Regimen
+C156303,Exemestane/Lapatinib/Trastuzumab Regimen
+C180731,Dexamethasone/Liposomal Doxorubicin/Etoposide/Rituximab/Temozolomide Regimen
+C161991,NOVP Regimen
+C201531,Cyclophosphamide/Prednisone/Rituximab Regimen
+C187245,Ripretinib Regimen
+C198823,Doxorubicin/Streptozocin Regimen
+C198873,mFOLFOX6-Pembrolizumab Regimen
+C186475,Umbralisib Regimen
+C134622,Cisplatin/Methotrexate Regimen
+C187240,Ropeginterferon Alfa-2b Regimen
+C136243,Bevacizumab/Capecitabine Regimen
+C198021,Methotrexate/Vinblastine Regimen
+C201883,Cyclophosphamide/Fludarabine/Rituximab and Hyaluronidase Regimen
+C160566,DCEP/Bortezomib Regimen
+C198009,Antithymocyte Globulin Equine/Cyclosporine Regimen
+C161945,CFPT Regimen
+C140100,GDP Regimen
+C189673,Neratinib/Paclitaxel Regimen
+C11442,IROX Regimen
+C9636,DOAP Regimen
+C142859,Letrozole/Palbociclib Regimen
+C160556,Cyclophosphamide/Dexamethasone/Rituximab Regimen
+C160023,Denosumab Regimen
+C189867,Nivolumab/Relatlimab Regimen
+C140107,MRT Regimen
+C198709,Streptozocin Regimen
+C181790,Gemcitabine/Margetuximab Regimen
+C186442,Rituximab/Vemurafenib Regimen
+C9946,ABOS Regimen
+C202895,Cobimetinib Regimen
+C160516,Degarelix/Enzalutamide Regimen
+C181638,R-CHOP/Lenalidomide Regimen
+C154214,R-CEPP Regimen
+C156305,Exemestane/Lapatinib Regimen
+C136266,CRd Regimen
+C63436,PCH Regimen
+C63437,ABV Regimen
+C63435,TAC Regimen
+C63434,Epirubicin/Vinorelbine Regimen
+C63438,ChlVPP/EVA Regimen
+C181217,Decitabine/Venetoclax Regimen
+C181602,Dexamethasone/Lenolidomide/Panobinostat Regimen
+C198537,Retifanlimab Regimen
+C160065,Intralesional Vinblastine Regimen
+C136277,Dexamethasone/Pomalidomide Regimen
+C63717,IFL-Douillard Regimen
+C203690,Carboplatin/Durvalumab/Nab-paclitaxel/Tremelimumab Regimen
+C160806,Low-dose Cytarabine Regimen
+C188892,Recombinant Human Hyaluronidase/Pertuzumab/Trastuzumab Regimen
+C156381,Ixabepilone/Trastuzumab Regimen
+C160112,Ramucirumab Regimen
+C159995,Azacitidine Regimen
+C198708,Gemcitabine/Pazopanib Regimen
+C198004,Cyclosporine Regimen
+C198553,Clofarabine/Cytarabine/Idarubicin Regimen
+C134623,GNP Regimen
+C160013,Crizotinib Regimen
+C198672,Modified CODOX-M-R Regimen
+C136248,FOLFOX-Bevacizumab Regimen
+C160046,High-Dose Cytarabine Regimen
+C202587,Pola-R-CHP Regimen
+C154272,Ipilimumab/Nivolumab Regimen
+C71137,Dose Regimen
+C203452,Atezolizumab/Cisplatin/Etoposide Regimen
+C9613,COPADM Regimen
+C160567,R-CODOX-M Regimen
+C186419,Infigratinib Regimen
+C9628,CFL Regimen
+C181791,Margetuximab/Vinorelbine Regimen
+C160106,Peginterferon Alfa-2a Regimen
+C156262,Carboplatin/Liposomal Doxorubicin Regimen
+C9620,MOPP-ABV Regimen
+C160093,Nivolumab Regimen
+C191714,Amivantamab Regimen
+C189659,Octreotide/Octreotide Long-acting Release Regimen
+C136282,Bevacizumab/Cisplatin/Pemetrexed Regimen
+C10001,CONPADRI-I Regimen
+C10007,CytaBOM Regimen
+C159557,DHAX Regimen
+C189663,Pacritinib Regimen
+C160119,Sunitinib Regimen
+C161924,ASHAP Alternating with M-BACOS Regimen
+C160097,Olaparib Regimen
+C9598,Hexa-CAF Regimen
+C188898,Polatuzumab Vedotin Regimen
+C185955,TBF Regimen
+C136255,Bevacizumab/Fluorouracil Bolus/Leucovorin Regimen
+C160009,Cetuximab Regimen
+C181206,Reduced-dose FCR Regimen
+C181789,Eribulin/Margetuximab Regimen
+C10328,Cytarabine/Hydroxyurea Regimen
+C160118,Sorafenib Regimen
+C142860,Lapatinib/Letrozole Regimen
+C113827,RVD Regimen
+C188917,Pemigatinib Regimen
+C192146,Cabozantinib/Nivolumab Regimen
+C9984,Lomustine/Prednisone/Vincristine Regimen
+C11299,Estramustine/Etoposide/Paclitaxel Regimen
+C161997,TPCH Regimen
+C160114,Rituximab and Hyaluronidase Human Regimen
+C160533,Exemestane/Leuprolide Regimen
+C114101,OFF Regimen
+C197992,Asciminib Regimen
+C181199,Obinutuzumab/Venetoclax Regimen
+C138046,Pertuzumab/Trastuzumab/Paclitaxel Followed by FEC Regimen
+C157619,Carboplatin/Nab-Paclitaxel/Pembrolizumab Regimen
+C191913,Liposomal Doxorubicin/Ganciclovir Regimen
+C9560,VCF Regimen
+C11266,Etoposide/Ifosfamide/Mesna Regimen
+C160055,Interferon alfa-2b Regimen
+C9698,BACOD Regimen
+C189872,Intravesical Gemcitabine/Mitomycin Regimen
+C126792,Busulfan/Melphalan Regimen
+C64842,Estramustine/Vinblastine Regimen
+C64841,Estramustine-Etoposide Regimen
+C64843,Estramustine-Paclitaxel Regimen
+C64844,EVAC Regimen
+C161595,Encorafenib-Binimetinib-Cetuximab Regimen
+C160550,Letrozole/Leuprolide/Palbociclib Regimen
+C63446,ACVBP Regimen
+C63447,CODOX-M Regimen
+C63440,MINE Regimen
+C63445,PC Regimen
+C63441,DHAP Regimen
+C63448,CODOX-M Alternating with IVAC Regimen
+C63444,FC Regimen
+C191716,FMC/Alemtuzumab Regimen
+C140730,FCM Regimen
+C198707,Bexarotene/Peginterferon Alfa-2a Regimen
+C160006,Carboplatin Regimen
+C192217,Nadofaragene Firadenovec Regimen
+C160002,Bosutinib Regimen
+C136278,PVD Regimen
+C198509,Mitoxantrone/Tretinoin Regimen
+C198442,Arsenic Trioxide/Daunorubicin Regimen
+C159990,Apalutamide Regimen
+C186423,Methotrexate/Vinorelbine Regimen
+C186422,Zanubrutinib Regimen
+C136250,FOLFIRI-Ziv-aflibercept Regimen
+C9543,Cyclophosphamide/Lomustine/Vincristine Regimen
+C11899,COI Regimen
+C186427,Ifosfamide/Gemcitabine/Prednisone/Rituximab/Vinorelbine Regimen
+C140733,R-GVD Regimen
+C202586,R-mini-CHOP Regimen
+C198666,Ipilimumab/Nivolumab Followed by Nivolumab Regimen
+C160007,Carmustine Regimen
+C160812,Rucaparib Regimen
+C160562,Equine Anti-thymocyte Globulin/Prednisone/Tacrolimus Regimen
+C9629,POCC Regimen
+C191699,Trastuzumab Intrathecal Regimen
+C157345,Modified FOLFIRINOX Regimen
+C180769,Dexamethasone/Liposomal Doxorubicin/Etoposide/Ibrutinib/Rituximab/Temozolomide Regimen
+C140109,R-MPV Regimen
+C160016,Cytarabine Subcutaneous Regimen
+C160076,Lenalidomide Regimen
+C192041,CVAD/Rituximab Regimen
+C160800,Darbepoetin Regimen
+C159986,Alemtuzumab Regimen
+C10023,Doxorubicin/Mitomycin/Tegafur Regimen
+C10028,MCBP Regimen
+C10024,Asparaginase/Methotrexate Regimen
+C136284,Carboplatin/Pemetrexed Regimen
+C136245,Capecitabine/Panitumumab Regimen
+C153482,Irinotecan/Panitumumab/Vemurafenib Regimen
+C191202,Durvalumab/Tremelimumab Regimen
+C138045,Paclitaxel/Pertuzumab/Trastuzumab Regimen
+C169112,Capecitabine/Neratinib Regimen
+C9538,CAMP Regimen
+C9700,Cyclophosphamide/Etoposide/Methotrexate/Vincristine Regimen
+C10071,Cyclophosphamide/Mercaptopurine/Prednisone/Vincristine Regimen
+C10070,FACVP Regimen
+C156261,Cyclophosphamide/Dacarbazine/Vincristine Regimen
+C161941,CCV Alternating with AV Regimen
+C67340,MAPI Regimen
+C181203,Ibrutinib/Obinutuzumab Regimen
+C156378,Abemaciclib/Exemestane Regimen
+C191700,Pertuzumab/High-dose Trastuzumab Regimen
+C141508,EOX Regimen
+C191711,Acitretin Regimen
+C192215,Elacestrant Regimen
+C198669,Clofarabine/Cyclophosphamide/Etoposide Regimen
+C136253,FOLFOXIRI-Bevacizumab Regimen
+C160126,Topical Bexarotene Regimen
+C113828,Bortezomib/Dexamethasone/Pegylated Liposomal Doxorubicin Regimen
+C9552,Cisplatin/Fluorouracil/Methotrexate Regimen
+C140674,Carboplatin/Pembrolizumab/Pemetrexed Regimen
+C160037,Fluorouracil Continuous Infusion Regimen
+C141479,Bevacizumab/Pemetrexed Regimen
+C161972,ICE-V Regimen
+C186441,Ibrutinib/Venetoclax Regimen
+C161916,Carmustine/Cyclophosphamide/Doxorubicin Regimen
+C185952,Erlotinib/Ramucirumab Regimen
+C165843,Alpelisib/Fulvestrant Regimen
+C199235,Folfirinox-Cetuximab Regimen
+C9692,MADDOC Regimen
+C190718,Liposomal Cytarabine-Daunorubicin Regimen
+C166403,Cemiplimab Regimen
+C159991,Arsenic Trioxide Regimen
+C160078,Letrozole Regimen
+C136264,KRd Regimen
+C67170,OEPA-COPP Regimen
+C67175,DBVE-PC Regimen
+C67174,COPP Alternating with ABV Regimen
+C160011,Cisplatin Regimen
+C154327,Cobimetinib/Vemurafenib Regimen
+C160000,Blinatumomab Regimen
+C189664,Bevacizumab/Niraparib Regimen
+C160528,Bevacizumab/Temozolomide Regimen
+C136271,Elo-Vd Regimen
+C11545,Isotretinoin/Temozolomide Regimen
+C203729,Abiraterone/Niraparib/Prednisone Regimen
+C9557,CMFVP Regimen
+C187230,Sonidegib Regimen
+C203544,Topical Clobetasol/Mechlorethamine Regimen
+C9981,Fluorouracil/Levamisole Regimen
+C11797,Cisplatin/Cyclophosphamide/Dexamethasone/Etoposide/Thalidomide Regimen
+C9643,VACA Regimen
+C160525,Bevacizumab/Liposomal Doxorubicin Regimen
+C140094,BR Regimen
+C9638,VATH Regimen
+C160028,Enzalutamide Regimen
+C104152,FOLFIRI-Cetuximab Regimen
+C191910,Cyclophosphamide/Cytarabine/Mercaptopurine/Pegaspargase/Vincristine Regimen
+C161596,Encorafenib-Binimetinib-Panitumumab Regimen
+C192833,ICE/Bortezomib Regimen
+C159988,Anastrozole Regimen
+C189330,Folfirinox-Panitumumab Regimen
+C203540,Cisplatin/Cemiplimab/Pemetrexed Regimen
+C161953,COMLA Regimen
+C191920,Valganciclovir/Vinblastine Regimen
+C37597,PCC Regimen
+C156266,Gemcitabine/Cisplatin/Everolimus Regimen
+C136260,Irinotecan/Ramucirumab Regimen
+C202657,Quizartinib Regimen
+C198438,Arsenic Trioxide/Gemtuzumab Ozogamicin/Tretinoin Regimen
+C9609,Bleomycin/Cisplatin/Methotrexate Regimen
+C160750,Docetaxel/Leuprolide Regimen
+C11602,XELIRI Regimen
+C160811,Romidepsin Regimen
+C9688,EFP Regimen
+C160517,Docetaxel/Goserelin Regimen
+C187246,Letrozole/Ribociclib Regimen
+C62678,Gonzalez Regimen
+C189679,EDP-M Regimen
+C138030,AC Followed by Docetaxel Regimen
+C185942,Afatinib/Cetuximab Regimen
+C160061,Intralesional BCG Regimen
+C161939,CAMELEON Regimen
+C203711,Fluorouracil/Liposomal Irinotecan/Leucovorin/Oxaliplatin Regimen
+C140095,R-DHAP Regimen
+C188902,Polatuzumab Vedotin/Rituximab Regimen
+C136256,Fluorouracil Infusional/Leucovorin Regimen
+C198879,Intravesical Docetaxel Regimen
+C37525,Anastrozole/Fulvestrant Regimen
+C198440,Arsenic Trioxide/Gemtuzumab Ozogamicin Regimen
+C201879,Daratumumab and Hyaluronidase/Dexamethasone/Lenalidomide Regimen
+C9563,Cyclophosphamide/Vincristine/Prednisone/Bleomycin Regimen
+C138099,FAC Regimen
+C188915,Pentostatin/Rituximab Regimen
+C156373,Carboplatin/Trastuzumab Regimen
+C186426,Ifosfamide/Gemcitabine/Prednisone/Vinorelbine Regimen
+C63369,Stanford V Regimen
+C63366,MOPP/ABV Hybrid Regimen
+C63368,MOPP Alternating with ABVD Regimen
+C198002,Daratumumab/Hyaluronidase Regimen
+C9607,MACC Regimen
+C192829,Topical Carmustine Regimen
+C160539,AAP-D Regimen
+C185943,Dara-KRd Regimen
+C166359,Lapatinib/Temozolomide Regimen
+C160092,Nilutamide Regimen
+C160014,Cyclophosphamide Regimen
+C37554,Bevacizumab/Cetuximab/Irinotecan Regimen
+C37555,Bevacizumab/Cyclophosphamide Regimen
+C37557,Bevacizumab/Erlotinib Regimen
+C37553,Bevacizumab/Cetuximab Regimen
+C9533,CAF Regimen
+C67484,AIE Regimen
+C67486,ST-HD-86 Regimen
+C67485,MAE Regimen
+C67483,IDA-FLAG Regimen
+C67480,COG-C9710 APL Regimen
+C67482,CCG-0922 APL Regimen
+C67487,APE Regimen
+C138044,Pertuzumab/Trastuzumab/Docetaxel Followed by FEC Regimen
+C138053,VH Regimen
+C63454,FND Regimen
+C63458,m-BACOD Regimen
+C63459,PCR Regimen
+C63453,CNOP Regimen
+C63457,MACOP-B Regimen
+C63455,HyperCVAD Regimen
+C160005,Capecitabine Regimen
+C171431,Cetuximab/Docetaxel Regimen
+C160564,CEOP Regimen
+C9670,VAI Regimen
+C188468,KCRd Regimen
+C9610,CMC Regimen
+C63395,FAM Regimen
+C63397,FUP Regimen
+C63396,FAMTX Regimen
+C63398,FAP Regimen
+C63399,FLAP Regimen
+C198029,BV-AVD Regimen
+C159993,Avelumab Regimen
+C188871,Darolutamide Regimen
+C202668,Tisagenlecleucel Regimen
+C203538,Cisplatin/Cemiplimab/Paclitaxel Regimen
+C160569,Dose-adjusted R-EPOCH Plus High-dose Methotrexate Regimen
+C202670,Trastuzumab Emtansine Regimen
+C202888,Teclistamab Regimen
+C9717,MCV Regimen
+C187133,Dacomitinib Regimen
+C187236,Selinexor Regimen
+C64836,VMP Regimen
+C64839,VMCP Alternating with VBAP Regimen
+C64835,Gemcitabine/Irinotecan Regimen
+C64833,GemOx Regimen
+C64837,VBMCP Regimen
+C64834,GTX Regimen
+C140105,IVE Regimen
+C190526,BMDex Regimen
+C160052,Idelalisib Regimen
+C159997,Bendamustine Regimen
+C186425,Cisplatin/Imatinib Regimen
+C187239,Decitabine/Ruxolitinib Regimen
+C198433,Arsenic Trioxide/Idarubicin/Tretinoin Regimen
+C160008,Ceritinib Regimen
+C186509,Tivozanib Regimen
+C9846,VIE Regimen
+C185315,CAPOX-Nivolumab Regimen
+C161958,Methotrexate/Leucovorin/Vincristine Regimen
+C161930,BCAVe Regimen
+C138032,AC Followed by Pertuzumab/Trastuzumab/Paclitaxel Regimen
+C188903,Pola-BR Regimen
+C192830,Bendamustine/Carfilzomib/Dexamethasone Regimen
+C166361,Cisplatin/Epirubicin/Paclitaxel Regimen
+C136272,IRd Regimen
+C160558,R-DHA Regimen
+C136283,Carboplatin/Nab-paclitaxel Regimen
+C185946,Cisplatin/Ipilimumab/Nivolumab/Pemetrexed Regimen
+C166395,Fedratinib Regimen
+C11638,BEACOPP Regimen
+C10783,Bleomycin/Cyclophosphamide/Doxorubicin/Prednisolone/Vindesine Regimen
+C199225,Modified DCF Regimen
+C203686,Carboplatin/Durvalumab/Pemetrexed/Tremelimumab Regimen
+C9599,Bleomycin/Cytarabine/Doxorubicin/Prednisone/Vincristine Regimen
+C9529,MOBP Regimen
+C37560,Bicalutamide/Triptorelin Regimen
+C10223,FLAC Regimen
+C10220,Bleomycin/Vinblastine Regimen
+C186474,Atezolizumab/Cobimetinib/Vemurafenib Regimen
+C160017,Dabrafenib Regimen
+C159985,Alectinib Regimen
+C156370,Anastrozole/Ribociclib Regimen
+C15697,Treatment Regimen
+C203692,Enfortumab Vedotin/Pembrolizumab Regimen
+C186498,Topical Tazarotene Regimen
+C161985,MOAP Regimen
+C160057,Methotrexate Intra-Cerebrospinal Fluid Regimen
+C173953,Lenalidomide/Tafasitamab Regimen
+C186500,Tepotinib Regimen
+C99696,M-BACOP Regimen
+C99697,F-MACHOP Regimen
+C198431,Arsenic Trioxide/Tretinoin Regimen
+C191924,Etoposide/Ganciclovir Regimen
+C190522,Cytarabine/Midostaurin Regimen
+C161961,DCCMP Regimen
+C160015,Cytarabine Intrathecal Regimen
+C67210,APO Regimen
+C67211,LNH-92 Regimen
+C67213,HM91 Regimen
+C67216,NHL-BFM-95 Regimen
+C67212,HM89 Regimen
+C192895,Bevacizumab/Carboplatin/Docetaxel Regimen
+C140110,Nordic Regimen
+C117485,Exposure as Collected Intended Dose Regimen
+C181644,Gemcitabine/Rituximab/Vinorelbine Regimen
+C181582,Bortezomib/Lenalidomide Regimen
+C192179,Mercaptopurine/Methotrexate/Prednisone/Vincristine Regimen
+C203542,Clofarabine/High-dose Cytarabine Regimen
+C192052,MOpAD Regimen
+C159992,Atezolizumab Regimen
+C160070,Irinotecan Regimen
+C173976,Enfortumab Vedotin Regimen
+C61155,Preparative Regimen
+C202571,Capivasertib/Fulvestrant Regimen
+C198668,Low-dose Ipilimumab/Pembrolizumab Regimen
+C174559,Dinutuximab/Irinotecan/Temozolomide Regimen
+C202887,Idecabtagene Vicleucel Regimen
+C136285,Docetaxel/Ramucirumab Regimen
+C10122,TPDCV Regimen
+C186506,Prednisone/Thalidomide Regimen
+C160041,Fulvestrant Regimen
+C9548,CFP Regimen
+C181794,Nab-Paclitaxel/Pembrolizumab Regimen
+C10100,CMFT Regimen
+C11300,KAVE Regimen
+C160507,High-dose Methylprednisolone/Obinutuzumab Regimen
+C192226,Carfilzomib/Lenalidomide Regimen
+C63472,HyperCVAD Alternating with High-dose MTX AraC Regimen
+C63473,R-CVP Regimen
+C161996,Exemestane/Tamoxifen Regimen
+C187137,Sorafenib/Topotecan Regimen
+C136281,Bevacizumab/Carboplatin/Pemetrexed Regimen
+C140111,R-BAC Regimen
+C188173,Relugolix Regimen
+C157516,Unknown Regimen
+C198504,High-dose Cytarabine/Gemtuzumab Ozogamicin Regimen
+C186501,Erdafitinib Regimen
+C192187,Cyclophosphamide/Cytarabine/Daunorubicin/Idarubicin/Methotrexate/Pegaspargase/Prednisone/Vincristine Regimen
+C63408,MVP Regimen
+C63405,Cisplatin/Docetaxel Regimen
+C63406,Cisplatin/Gemcitabine Regimen
+C63407,Cisplatin/Vinorelbine Regimen
+C63404,Cisplatin/Paclitaxel Regimen
+C63402,Carboplatin/Paclitaxel Regimen
+C156367,Anastrozole/Palbociclib Regimen
+C198503,Epirubicin/Ifosfamide Regimen
+C63620,LMB-86 Regimen
+C63621,CALGB 9251 Regimen
+C64724,MPT Regimen
+C160804,Aldesleukin Regimen
+C159558,CHP-Brentuximab Vedotin Regimen
+C189666,Mogamulizumab Regimen
+C181585,Bortezomib/Daratumumab/Melphalan/Prednisone Regimen
+C161948,CisCAII Alternating with VBIV Regimen
+C9874,CMF Regimen
+C160001,Bortezomib Regimen
+C198028,R-ABVD Regimen
+C138037,Dose-dense AC Followed by Paclitaxel Regimen
+C9678,Fluorouracil/Methotrexate/Mitoxantrone Regimen
+C186420,Inotuzumab Ozogamicin Regimen
+C153313,RIVAC Regimen
+C191754,Vincristine Regimen
+C9539,FACP Regimen
+C160095,Octreotide Long-acting Release Regimen
+C160077,Lenvatinib Regimen
+C160543,Abiraterone/Goserelin/Prednisone Regimen
+C203543,Clofarabine Regimen
+C136273,Dexamethasone/Ixazomib Regimen
+C160515,Palbociclib/Tamoxifen Regimen
+C160802,Filgrastim Regimen
+C136268,Dara-Rd Regimen
+C160506,Everolimus/Letrozole Regimen
+C160538,High-dose Cytarabine/Rituximab Regimen
+C192053,MOpAD/Rituximab Regimen
+C188463,Cyclophosphamide/Temsirolimus/Vinorelbine Regimen
+C9507,Cytarabine/Doxorubicin Regimen
+C160098,Omacetaxine Regimen
+C137680,DPACE Regimen
+C160136,Tipiracil/Trifluridine Regimen
+C11210,Docetaxel/Epirubicin Regimen
+C11218,Docetaxel/Doxorubicin Regimen
+C171042,Cisplatin/Durvalumab/Etoposide Regimen
+C160502,Ifosfamide/Paclitaxel Regimen
+C160035,Exemestane Regimen
+C10279,FOAM Regimen
+C10270,PATCO Regimen
+C10278,Doxorubicin/Etoposide/Methotrexate Regimen
+C160795,Belinostat Regimen
+C155746,Modified FOLFOX6 Regimen
+C161979,Cisplatin/Fluorouracil/Mitomycin Regimen
+C160527,Bevacizumab/Carboplatin Regimen
+C63751,FP Regimen
+C63752,Chlorambucil/Prednisone Regimen
+C63755,FCR Regimen
+C199226,VRd-lite Regimen
+C160064,Intralesional Triamcinolone Regimen
+C9953,Cyclophosphamide/Doxorubicin/Fluorouracil/Fluoxymesterone/Tamoxifen Regimen
+C9711,Cyclophosphamide/Etoposide/Lomustine/Vincristine Regimen
+C160535,Paclitaxel/Ramucirumab Regimen
+C160084,Melphalan Regimen
+C154212,Bendamustine/Obinutuzumab Regimen
+C160120,Talazoparib Regimen
+C9551,CHVP Regimen
+C10701,Bicalutamide/Leuprolide Regimen
+C10702,Bicalutamide/Goserelin Regimen
+C157397,Cisplatin/Pembrolizumab/Pemetrexed Regimen
+C9600,Cisplatin/Doxorubicin/Ifosfamide Regimen
+C160508,Cisplatin/Paclitaxel/Intraperitoneal Paclitaxel Regimen
+C156265,Fluorouracil/Mitomycin Regimen
+C138040,Lapatinib/Trastuzumab Regimen
+C160004,Cabozantinib Regimen
+C198006,Bortezomib/Cyclophosphamide/Dexamethasone-Daratumumab/Hyaluronidase Regimen
+C187134,Capmatinib Regimen
+C63593,FOLFIRI Regimen
+C63591,FOLFOX-6 Regimen
+C63590,FOLFOX-4 Regimen
+C63597,XELOX Regimen
+C63594,IFL Regimen
+C63596,CAPOX Regimen
+C63592,FOLFOX-7 Regimen
+C63599,ATRA-Daunorubicin Regimen
+C161915,Cisplatin/Cytarabine/Dacarbazine/Hydroxyurea/Lomustine/Methylprednisolone/Procarbazine/Vincristine Regimen
+C138054,TC Regimen
+C192832,Carboplatin/Gemcitabine/Nivolumab Regimen
+C156371,Exemestane/Ribociclib Regimen
+C160073,Lapatinib Regimen
+C161936,BLT-D Regimen
+C186418,Ivosidenib Regimen
+C161919,Bleomycin/Dacarbazine/Doxorubicin Regimen
+C12001,Dexa-BEAM Regimen
+C136249,FOLFIRI-Panitumumab Regimen
+C9886,M-BACOS Regimen
+C167080,SEER Rx Interactive Antineoplastic Drugs Database-Regimen
+C203702,Medroxyprogesterone Alternating with Tamoxifen Regimen
+C192214,Pirtobrutinib Regimen
+C201868,Bortezomib/Daratumumab and Hyaluronidase/Dexamethasone Regimen
+C160068,Irinotecan Every 14 Days Regimen
+C114387,PAD Regimen
+C161590,FOLFOXIRI-Panitumumab Regimen
+C203689,Cisplatin/Durvalumab/Gemcitabine/Tremelimumab Regimen
+C198538,Ibrutinib/Nivolumab Regimen
+C154270,Everolimus/Lenvatinib Regimen
+C192192,Cyclophosphamide/Cytarabine/Dexamethasone/Etoposide/Mercaptopurine/Methotrexate/Pegaspargase/Vincristine Regimen
+C156307,Lapatinib/Letrozole/Trastuzumab Regimen
+C160036,Fludarabine Regimen
+C202669,Brexucabtagene Autoleucel Regimen
+C160066,Methotrexate Intrathecal Regimen
+C160054,Imatinib Regimen
+C138031,AC Followed by Pertuzumab/Trastuzumab/Docetaxel Regimen
+C9933,Chlorambucil/Dacarbazine/Dactinomycin/Doxorubicin/Methotrexate/Vincristine Regimen
+C9549,CHOP Regimen
+C156259,Anastrozole/Lapatinib/Trastuzumab Regimen
+C203688,Carboplatin/Durvalumab/Gemcitabine/Tremelimumab Regimen
+C10280,Doxorubicin/Fluorouracil/Semustine Regimen
+C186429,GVD/Pembrolizumab Regimen
+C160559,Rabbit Anti-thymocyte Globulin/Prednisone/Tacrolimus Regimen
+C191776,Irinotecan/Vincristine Regimen
+C136254,Bolus Fluorouracil/Leucovorin Regimen
+C160072,Ixazomib Regimen
+C148285,VIT Regimen
+C160103,Paclitaxel Weekly Regimen
+C9951,Carmustine/Dacarbazine/Hydroxyurea Regimen
+C159998,Bevacizumab Regimen
+C9679,ProMACE-MOPP Regimen
+C160091,Nilotinib Regimen
+C136252,FOLFOXIRI Regimen
+C160568,R-GCVP Regimen
+C161965,EOF Regimen
+C189847,Pralsetinib Regimen
+C160089,Nelarabine Regimen
+C181580,Bortezomib/Daratumumab/Dexamethasone/Lenalidomide Regimen
+C160551,Capecitabine/Cisplatin/Trastuzumab Regimen
+C192149,Calaspargase Pegol Regimen
+C160107,Peginterferon Alfa-2b Regimen
+C140102,Cytarabine/High-dose Methotrexate Regimen
+C63371,EVA Regimen
+C63379,CAE Regimen
+C63376,chlVPP Regimen
+C63377,ESHAP Regimen
+C63372,Mini-BEAM Regimen
+C156211,Carboplatin/Paclitaxel/Nivolumab Regimen
+C187233,Selpercatinib Regimen
+C203684,Cyclophosphamide/Cytarabine/Mercaptopurine/Methotrexate Regimen
+C9699,FAM-S Regimen
+C63727,PFL Regimen
+C63724,CAP Regimen
+C63729,BV Regimen
+C63726,TIC Regimen
+C67295,POG-8697 Liver Cancer Regimen
+C67299,VAC Regimen
+C67296,IPA Liver Cancer Regimen
+C67298,Vincristine-Dactinomycin Rhabdomyosarcoma Regimen
+C67293,EE-4A Regimen
+C160099,Etoposide Oral Regimen
+C161973,Fluorouracil/Ifosfamide/Mesna/Methotrexate Regimen
+C63483,Mitoxantrone/Prednisone Regimen
+C63488,BEP Regimen
+C63489,VeIP Regimen
+C63486,MVAC Regimen
+C63485,Docetaxel/Estramustine Regimen
+C63484,Docetaxel/Prednisone Regimen
+C160020,Dasatinib Regimen
+C161942,CAC Regimen
+C160510,Degarelix/Docetaxel Regimen
+C198670,SC-EPOCH-RR Regimen
+C9714,COPE Regimen
+C156375,Ribociclib/Tamoxifen Regimen
+C192831,Carboplatin/Nivolumab/Pemetrexed Regimen
+C150691,Cetuximab/Cisplatin/Fluorouracil Regimen
+C161591,FOLFOXIRI-Cetuximab Regimen
+C160134,Trabectedin Regimen
+C192180,Cyclophosphamide/Cytarabine/Daunorubicin/Idarubicin/Pegaspargase/Prednisone/Vincristine Regimen
+C10636,Doxorubicin/Vinorelbine Regimen
+C181563,Lenalidomide/Obinutuzumab Regimen
+C192836,DHAC/Rituximab Regimen
+C203695,Mirvetuximab Soravtansine Regimen
+C161976,LSA2L2 Regimen
+C160043,Gemcitabine Regimen
+C203451,Azacitidine/Gilteritinib Regimen
+C161947,CIM Regimen
+C203691,Elranatamab Regimen
+C10455,VIP-B Regimen
+C10452,PMFAC Regimen
+C154326,Binimetinib/Encorafenib Regimen
+C191698,Obinutuzumab/Vemurafenib Regimen
+C160104,Panitumumab Regimen
+C9567,COPP Regimen
+C140732,GVD Regimen
+C67232,VAdriaC Alternating with IE Regimen
+C67231,VAdriaC Regimen
+C67233,Cyclophosphamide/Topotecan Regimen
+C198881,Docetaxel/Fluorouracil/Oxaliplatin Regimen
+C160140,Vemurafenib Regimen
+C90383,Feeding Regimen
+C203450,Azacitidine/Enasidenib Regimen
+C160560,Dexamethasone/Elotuzumab/Pomalidomide Regimen
+C160799,Copanlisib Regimen
+C191708,Abiraterone/Dexamethasone Regimen
+C138038,FEC Followed by Pertuzumab/Trastuzumab/Docetaxel Regimen
+C10159,VACAD Regimen
+C161967,Cyclophosphamide/Doxorubicin/Fluorouracil/Levamisole Regimen
+C192897,Bevacizumab/Mirvetuximab Soravtansine Regimen
+C198001,Cedazuridine/Decitabine Regimen
+C161984,MMV Regimen
+C156366,Cisplatin/Trastuzumab Regimen
+C10801,Cyclophosphamide/Methotrexate Regimen
+C63382,EP Regimen
+C63381,Carboplatin/Etoposide Regimen
+C63388,FU-LV Regimen
+C63383,Cisplatin/Irinotecan Regimen
+C63386,Cyclophosphamide/Etoposide/Vincristine Regimen
+C63389,ECF Regimen
+C63384,PET Regimen
+C63380,CAV Regimen
+C156264,Leucovorin/High-dose Methotrexate Regimen
+C63520,Cisplatin/Doxorubicin/Paclitaxel Regimen
+C63525,CVD Regimen
+C67479,IDA-DCTER Regimen
+C136274,Low-dose Dexamethasone/Lenalidomide Regimen
+C161978,MACHO Regimen
+C191925,Etoposide/Valganciclovir Regimen
+C160059,Intra-CSF Topotecan Regimen
+C11934,IC Regimen
+C160003,Brentuximab Vedotin Regimen
+C192835,DHAC Regimen
+C141507,ECX Regimen
+C191760,Cyclophosphamide/Doxorubicin/Vincristine Regimen
+C10821,Cytarabine/Topotecan Regimen
+C203447,Adagrasib/Cetuximab Regimen
+C161974,Bevacizumab/Cisplatin/Irinotecan Regimen
+C153483,IROX-Bevacizumab Regimen
+C160541,Bortezomib/Dexamethasone/Venetoclax Regimen
+C202893,Lisocabtagene Maraleucel Regimen
+C168794,Hematopoietic Cell Transplantation Conditioning Regimen
+C161998,Paclitaxel/Rituximab/Topotecan Regimen
+C202671,Tisotumab Vedotin Regimen
+C160808,Palbociclib Regimen
+C123278,COPDAC Regimen
+C140101,R-GDP Regimen
+C181212,Dose-dense Rituximab Regimen
+C203696,Medroxyprogesterone Regimen
+C140108,MPV Regimen
+C37772,Exemestane/Trastuzumab Regimen
+C136262,BLD Regimen
+C189665,Mobocertinib Regimen
+C198000,Belzutifan Regimen
+C161593,Dabrafenib-Trametinib-Cetuximab Regimen
+C160135,Trastuzumab Regimen
+C161990,NFL Regimen
+C181216,Cytarabine/Filgrastim/Fludarabine/Gemtuzumab Ozogamicin/Idarubicin Regimen
+C9532,Carboplatin/Cyclophosphamide Regimen
+C160049,Histrelin Regimen
+C83277,Exposure Intended Dose Regimen
+C188916,Alemtuzumab/Pentostatin Regimen
+C9807,Carboplatin/Fluorouracil Regimen
+C9595,FEC Regimen
+C160121,Tamoxifen Regimen
+C9690,CNF Regimen
+C9623,Cytarabine/Mitoxantrone Regimen
+C11343,VACOP-B Regimen
+C10110,Cytarabine/Daunorubicin/Prednisone/Thioguanine Regimen
+C160141,Venetoclax Regimen
+C160029,Epirubicin Regimen
+C160561,Atezolizumab/Carboplatin/Etoposide Regimen
+C160075,Lenalidomide Maintenance Regimen
+C160047,High-dose Ipilimumab Regimen
+C160063,Talimogene Laherparepvec Intralesional Regimen
+C160096,Ofatumumab Regimen
+C138034,Cyclophosphamide/Docetaxel/Trastuzumab Regimen
+C198824,Fluorouracil/Streptozocin Regimen
+C9562,COMP Regimen
+C140097,Dose-adjusted EPOCH-R Regimen
+C153481,Irinotecan/Panitumumab Regimen
+C160524,Bendamustine/Brentuximab Vedotin Regimen
+C173100,MVI Regimen
+C160798,Carfilzomib Regimen
+C189670,Lenalidomide/Obinutuzumab Followed by Obinutuzumab Regimen
+C140103,Cytarabine/High-dose Methotrexate/Rituximab Regimen
+C160031,Erlotinib Regimen
+C156246,R-CHOP-Methotrexate Regimen
+C192026,Bevacizumab/Cisplatin/Pemetrexed Followed by Bevacizumab Regimen
+C181649,Cyclophosphamide/Epirubicin/Prednisone/Rituximab/Vincristine Regimen
+C198505,Tretinoin Regimen
+C136247,FOLFOX-Panitumumab Regimen
+C156302,Everolimus/Tamoxifen Regimen
+C138033,Capecitabine/Trastuzumab Regimen
+C160959,Carboplatin/Fluorouracil/Pembrolizumab Regimen
+C160522,Chlorambucil/Obinutuzumab Regimen
+C160523,Abemaciclib/Tamoxifen Regimen
+C37610,LCF Regimen
+C9579,ADE Regimen
+C190720,Dexamethasone/Ixazomib/Rituximab Regimen
+C192194,Cytarabine/Dexamethasone/Etoposide/Vincristine Regimen
+C186428,BeGEV Regimen
+C161949,CLAG Regimen
+C11640,GFP Regimen
+C10693,Cisplatin/Fluorouracil/Paclitaxel Regimen
+C159984,Nab-paclitaxel Regimen
+C9788,MVPP Regimen
+C192896,Bevacizumab/Ixabepilone Regimen
+C161964,5-Azacitidine/Gemcitabine Regimen
+C159987,Altretamine Regimen
+C150687,Carboplatin/Cetuximab Regimen
+C160570,R-CODOX-M Alternating with R-IVAC Regimen
+C191712,Albumin-bound Sirolimus Regimen
+C160531,Cisplatin/Temozolomide Regimen
+C181809,Carboplatin/Gemcitabine/Pembrolizumab Regimen
+C191374,mFOLFOX6-Panitumumab Regimen
+C160012,Cladribine Regimen
+C160116,Ruxolitinib Regimen
+C162220,Axitinib/Pembrolizumab Regimen
+C140657,BAC Regimen
+C160518,Apalutamide/Goserelin Regimen
+C160074,Larotrectinib Regimen
+C173972,Trastuzumab Deruxtecan Regimen
+C9653,Carmustine/Doxorubicin/Prednisone/Vincristine Regimen
+C192840,VIDE Regimen
+C203537,Carboplatin/Cemiplimab/Paclitaxel Regimen
+C160088,Mitotane Regimen
+C138043,Docetaxel/Pertuzumab/Trastuzumab Regimen
+C186766,Hydrocortisone/Ketoconazole Regimen
+C173101,VIVA Regimen
+C187228,Azacitidine/Sorafenib Regimen
+C161995,Bleomycin/Cisplatin/Cyclophosphamide/Dactinomycin/Doxorubicin/Methotrexate Regimen
+C9869,Asparaginase/Cyclophosphamide/Daunorubicin/Prednisone/Vincristine Regimen
+C187231,Selumetinib Regimen
+C160079,Leuprolide Acetate Regimen
+C203445,Abiraterone/Olaparib/Methylprednisolone Regimen
+C141506,Capecitabine/Cisplatin Regimen
+C161992,Cisplatin/Docetaxel/Fluorouracil/Panitumumab Regimen
+C161983,Mito-FLAG Regimen
+C192193,Dexamethasone/Vincristine Regimen
+C159560,GELOX Regimen
+C159982,Ado-trastuzumab Emtansine Regimen
+C140104,R-Hyper-CVAD Regimen
+C199212,Rituximab/Temozolomide Regimen
+C9556,CMFPT Regimen
+C12027,Anastrozole/Trastuzumab Regimen
+C191919,Ganciclovir/Vinblastine Regimen
+C203687,Cisplatin/Durvalumab/Pemetrexed/Tremelimumab Regimen
+C190722,Leuprolide Mesylate Regimen
+C181801,Paclitaxel/Pembrolizumab Regimen
+C160058,Intra-CSF Thiotepa Regimen
+C160115,Rituximab Regimen
+C201910,Oral Azacitidine Regimen
+C129579,CEV Regimen
+C63779,EPOCH Regimen
+C158387,mSMILE Regimen
+C160050,Hydroxyurea Regimen
+C186510,Dostarlimab Regimen
+C165606,Avelumab/Axitinib Regimen
+C156296,Everolimus/Fulvestrant Regimen
+C161977,MABOP Regimen
+C189676,Mitotane/Streptozocin Regimen
+C9619,MOPP Regimen
+C150690,Carboplatin/Cetuximab/Docetaxel Regimen
+C161934,BiRd Regimen
+C138051,Paclitaxel/Trastuzumab Regimen
+C185309,FOLFOX-Nivolumab Regimen
+C192824,Bevacizumab/Caroplatin/Liposomal Doxorubicin Regimen
+C181642,R-CHOP/Bortezomib Regimen
+C113826,Bortezomib/Cyclophosphamide/Dexamethasone Regimen
+C160108,Pembrolizumab Regimen
+C160137,Triptorelin Regimen
+C160128,Topical Imiquimod Regimen
+C160024,Docetaxel Regimen
+C188464,Cisplatin/Durvalumab/Gemcitabine Regimen
+C150707,Cetuximab/Cisplatin/Docetaxel Regimen
+C160504,Apalutamide/Degarelix Regimen
+C136261,Bendamustine/Bortezomib/Dexamethasone Regimen
+C9667,CVAD Regimen
+C160552,Bevacizumab/Carboplatin/Gemcitabine Regimen
+C160025,Doxorubicin Regimen
+C191702,Interferon Alfa-2b/Zidovudine Regimen
+C186514,Recombinant Human Hyaluronidase/Trastuzumab Regimen
+C188913,Pentostatin Regimen
+C181590,Carfilzomib/Daratumumab/Dexamethasone Regimen
+C203468,BV-ICE Regimen
+C198010,Bexarotene Regimen
+C161971,Hi-C-Daze Regimen
+C156376,Fulvestrant/Ribociclib Regimen
+C140093,AVD Regimen
+C198948,Modified FOLFOX Regimen
+C190530,Lurbinectedin Regimen
+C198552,Ibrutinib/High-dose Methotrexate/Rituximab Regimen
+C171041,Carboplatin/Durvalumab/Etoposide Regimen
+C192827,Bevacizumab/Carmustine Regimen
+C202672,Futibatinib Regimen
+C160505,Antithymocyte Globulin Rabbit/Tacrolimus Regimen
+C160801,Epoetin Alfa Regimen
+C160548,BR-Ibrutinib Regimen
+C198557,Brentuximab Vedotin/Dacarbazine Regimen
+C203685,Carboplatin/Dostarlimab/Paclitaxel Regimen
+C140099,R-ESHAP Regimen
+C9570,CHAD Regimen
+C159983,Afatinib Regimen
+C160048,High-Dose Methotrexate Regimen
+C160113,Regorafenib Regimen
+C189658,Octreotide Regimen
+C162004,DDP-MECY Regimen
+C37591,Capecitabine/Ixabepilone Regimen
+C67289,JEB Regimen
+C161993,PMF Regimen
+C160038,Fluorouracil Regimen
+C160090,Neratinib Regimen
+C192197,Cyclophosphamide/Daunorubicin/Dexamethasone/Pegaspargase/Vincristine Regimen
+C63497,Melphalan/Prednisone Regimen
+C63490,TIP Regimen
+C63491,PCV Regimen
+C63498,VAD Regimen
+C63499,TD Regimen
+C156374,Tamoxifen/Trastuzumab Regimen
+C9617,MOF-Strep Regimen
+C9723,MEC Regimen
+C198008,Brigatinib Regimen
+C181577,Bortezomib/Cyclophosphamide/Daratumumab/Dexamethasone Regimen
+C160503,Abiraterone/Prednisone Regimen
+C198551,Clofarabine/Idarubicin Regimen
+C156368,Exemestane/Palbociclib Regimen
+C197999,Belantamab Mafodotin Regimen
+C181213,FC/Ofatumumab Regimen
+C161928,BAPP Regimen
+C161980,Cyclophosphamide/Melphalan/Prednisone Regimen
+C160044,Goserelin Regimen
+C160127,Topical Fluorouracil Regimen
+C161975,LOMAC Regimen
+C161943,CEPP Regimen
+C67304,CE-PE Childhood Kidney Cancer Regimen
+C67303,DD-4A Regimen
+C67302,ID Rhabdomyosarcoma Regimen
+C67300,IE Rhabdomyosarcoma Regimen
+C201532,Cyclophosphamide/Rituximab Regimen
+C136244,Capecitabine/Cetuximab Regimen
+C160022,Degarelix Regimen
+C181653,VR-CAP Regimen
+C181578,Bortezomib/Dexamethasone/Selinexor Regimen
+C9509,ABVD Regimen
+C157396,Carboplatin/Paclitaxel/Pembrolizumab Regimen
+C154269,Bevacizumab/Everolimus Regimen
+C159999,Bicalutamide Regimen
+C191774,Adagrasib Regimen
+C161933,BIC Regimen
+C186765,Abiraterone/Methylprednisolone Regimen
+C156377,Abemaciclib/Letrozole Regimen
+C140113,SMILE Regimen
+C9586,EBAP Regimen
+C160080,Liposomal Doxorubicin Regimen
+C154213,G-CHOP Regimen
+C192028,mFOLFOX6-Bevacizumab Regimen
+C9878,Carboplatin/Cyclophosphamide/Etoposide Regimen
+C62634,Chemo/immuno/hormone Therapy Regimen
+C10201,Cytarabine/Hydrocortisone/Methotrexate Regimen
+C181771,AC Followed by Pembrolizumab Regimen
+C161950,CLAG-M Regimen
+C187238,Azacitidine/Ruxolitinib Regimen
+C160087,Mitomycin Regimen
+C181215,Cytarabine/Daunorubicin/Gemtuzumab Ozogamicin Regimen
+C181219,Azacitidine/Venetoclax Regimen
+C160123,Temsirolimus Regimen
+C160083,Megestrol Regimen
+C161962,Dacarbazine/Dactinomycin Regimen
+C140098,DeVIC Regimen
+C192198,Mercaptopurine/Methotrexate/Pegaspargase/Prednisone/Vincristine Regimen
+C156365,Cyclophosphamide/Trastuzumab Regimen
+C9702,CHOPE Regimen
+C161989,MVF Regimen
+C192196,Cyclophosphamide/Daunorubicin/Pegaspargase/Prednisone/Vincristine Regimen
+C181218,Low-dose Cytarabine/Venetoclax Regimen
+C181200,Bendamustine/Ofatumumab Regimen
+C166389,Atezolizumab/Carboplatin/Nab-paclitaxel Regimen
+C161914,BCMF Regimen
+C188467,Bortezomib/Rituximab Regimen
+C136269,VTD-PACE Regimen
+C187138,Everolimus/Sorafenib Regimen
+C160557,Dara-Pd Regimen
+C192152,CAPOX-Pembrolizumab Regimen
+C64368,A-T-C Regimen
+C64366,E-CMF Regimen
+C64365,A-CMF Regimen
+C187237,SKd Regimen
+C203694,Epcoritamab Regimen
+C9601,M-EI Regimen
+C190719,Lanreotide Regimen
+C181569,Daratumumab/Dexamethasone/Selinexor Regimen
+C11312,Doxorubicin/Gemcitabine Regimen
+C181792,Dose-dense AC Followed by Paclitaxel/Pertuzumab/Trastuzumab Regimen
+C192036,Cyclophosphamide/Epirubicin/Vincristine Regimen
+C9522,Bleomycin/Doxorubicin/Lomustine/Mechlorethamine/Vincristine Regimen
+C136263,Bortezomib/Liposomal Doxorubicin Regimen
+C160086,Midostaurin Regimen
+C198550,Ibrutinib/Lenalidomide/Rituximab Regimen
+C160529,Ibrutinib/Rituximab Regimen
+C150686,Carboplatin/Cetuximab/Fluorouracil Regimen
+C181654,Daunorubicin/Methotrexate/Pegaspargase/Prednisone/Vincristine Regimen
+C189662,Octreotide/Octreotide Long-acting Release/Prednisone Regimen
+C198531,Paclitaxel/Topotecan Regimen
+C181208,Reduced-dose PCR Regimen
+C160053,Ifosfamide Regimen
+C63761,Carboplatin/Vinorelbine Regimen
+C63763,TEC Regimen
+C63765,EVAP Regimen
+C199203,Cladribine/Rituximab Regimen
+C161954,ETPF Regimen
+C192823,Bendamustine/Carboplatin/Etoposide Regimen
+C156248,Anastrozole/Tamoxifen Regimen
+C9760,R-CHOP Regimen
+C64788,PVB Regimen
+C64787,PELF Regimen
+C64789,POMB/ACE Regimen
+C64786,ELF Regimen
+C191204,Bv-AVEPC Regimen
+C9964,Doxorubicin/Semustine/Streptozocin Regimen
+C203446,Abiraterone/Niraparib/Methylprednisolone Regimen
+C186503,Encorafenib Regimen
+C161929,BCAP Regimen
+C203699,Dexamethasone/Imatinib/Vincristine Regimen
+C198508,Mercaptopurine/Methotrexate/Tretinoin Regimen
+C187136,Sotorasib Regimen
+C161957,CYCLONE Regimen
+C156364,Eribulin/Trastuzumab Regimen
+C64190,CISCA Regimen
+C64191,IFL-FOLFIRI Regimen
+C157398,Pembrolizumab/Pemetrexed Regimen
+C161940,Cisplatin/Cyclophosphamide/Estramustine/Fluorouracil Regimen
+C161970,GEMOX-B Regimen
+C160796,Binimetinib Regimen
+C63469,CDE Regimen
+C63460,ProMACE Alternating with CytaBOM Regimen
+C63466,Rituximab/Thalidomide Regimen
+C63465,R-ICE Regimen
+C63463,R-FCM Regimen
+C63464,R-FM Regimen
+C63462,FR Regimen
+C63461,EPOCH-R Regimen
+C160122,Temozolomide Regimen
+C160045,High-dose Aldesleukin Regimen
+C9685,CTC Regimen
+C161981,Fluorouracil/Medroxyprogesterone/Melphalan Regimen
+C156306,Fulvestrant/Trastuzumab Regimen
+C181786,Cyclophosphamide/Epirubicin/Pembrolizumab Regimen
+C191748,Avapritinib Regimen
+C9602,LMF Regimen
+C140106,MATRix Regimen
+C162005,AVAD Regimen
+C159408,Atezolizumab/Nab-paclitaxel Regimen
+C63608,FOLFIRI-Bevacizumab Regimen
+C63600,AIDA Regimen
+C63606,Cetuximab/Irinotecan Regimen
+C63609,CAPOX-Bevacizumab Regimen
+C63601,Cytarabine/Idarubicin Regimen
+C63602,Cytarabine/Daunorubicin Regimen
+C63607,IFL-Bevacizumab Regimen
+C160081,Lomustine Regimen
+C191707,Olutasidenib Regimen
+C161999,VABCD Regimen
+C10030,Doxorubicin/Semustine Regimen
+C10036,ROAP Regimen
+C10031,Dactinomycin/Doxorubicin/Methotrexate/Vincristine Regimen
+C9531,Lomustine/Methotrexate/Procarbazine Regimen
+C198511,Cytarabine/Daunorubicin/Tretinoin Regimen
+C162003,CAV Alternating with EP Regimen
+C186499,Tazemetostat Regimen
+C186513,Trametinib Regimen
+C186515,Bevacizumab/Tipiracil/Trifluridine Regimen
+C10429,Cisplatin/Cyclophosphamide/Doxorubicin/Prednisone Regimen
+C161963,DVM Regimen
+C191775,Lomustine/Procarbazine/Thioguanine/Vincristine Regimen
+C140734,R-CHOP Alternating with R-DHAP Regimen
+C136242,Bevacizumab/Paclitaxel/Topotecan Regimen
+C198443,Arsenic Trioxide/Daunorubicin/Tretinoin Regimen
+C160521,Enzalutamide/Leuprolide Regimen
+C10083,FUVAC Regimen
+C160033,Etoposide Regimen
+C171194,Cetuximab/Encorafenib Regimen
+C190523,MDex Regimen
+C64791,Cetuximab/Cisplatin Regimen
+C64793,AV Regimen
+C64792,VIM-D Regimen
+C64790,Cisplatin/Doxorubicin Regimen
+C64795,COPP Alternating with ABVD Regimen
+C173971,Tagraxofusp Regimen
+C160143,Vinorelbine Regimen
+C203467,Binimetinib/Imatinib Regimen
+C9622,Mechlorethamine/Prednisone/Procarbazine/Vinblastine/Vincristine Regimen
+C180498,Fulvestrant/Letrozole Regimen
+C198435,Arsenic Trioxide/Idarubicin Regimen
+C162006,BVAM Regimen
+C9942,BAP Regimen
+C189865,Mitotane/Pembrolizumab Regimen
+C188870,Darolutamide/Docetaxel Regimen
+C160809,Pegfilgrastim Regimen
+C63424,TCH Regimen
+C63425,AC-T-T Regimen
+C63422,GT Regimen
+C63421,Cyclophosphamide/Epirubicin Regimen
+C63427,AC-T Regimen
+C10303,CDB Regimen
+C172134,Bevacizumab/Olaparib Regimen
+C160094,Obinutuzumab Regimen
+C136276,Carfilzomib/Panobinostat Regimen
+C203546,Topical Clobetasol Regimen
+C140673,R-CHOPE Regimen
+C198502,Intravesical Epirubicin Regimen
+C191710,Abiraterone/Docetaxel/Prednisone Regimen
+C9524,BCP Regimen
+C136275,Bortezomib/Dexamethasone/Panobinostat Regimen
+C192199,Cyclophosphamide/Cytarabine/Dexamethasone/Doxorubicin/Thioguanine/Vincristine Regimen
+C11764,Folfirinox Regimen
+C138039,FEC Followed by Pertuzumab/Trastuzumab/Paclitaxel Regimen
+C64770,TAD Regimen
+C9578,DATVP Regimen
+C160554,CCD Regimen
+C181788,Capecitabine/Margetuximab Regimen
+C9907,Bleomycin/Cyclophosphamide/Doxorubicin/Mitomycin Regimen
+C160069,Irinotecan Every 21 Days Regimen
+C160965,Cisplatin/Fluorouracil/Pembrolizumab Regimen
+C203454,Asparaginase Erwinia chrysanthemi Regimen
+C160131,Topotecan Regimen
+C140096,IVAC Regimen
+C157394,Atezolizumab/Bevacizumab/Carboplatin/Paclitaxel Regimen
+C189669,Bendamustine/Obinutuzumab Followed by Obinutuzumab Regimen
+C156372,Trastuzumab/Nab-paclitaxel Regimen
+C11956,M-CAVI Regimen
+C156379,Abemaciclib/Anastrozole Regimen
+C136267,Dara-Vd Regimen
+C157519,Drug Included in Regimen
+C160794,Abiraterone Regimen
+C9588,VOCA Regimen
+C198554,Brentuximab Vedotin/Nivolumab Regimen
+C156355,Docetaxel/Vandetanib Regimen
+C160530,Idelalisib/Rituximab Regimen
+C161946,GIP Regimen
+C187229,Decitabine/Sorafenib Regimen
+C9528,BIP Regimen
+C160513,Enzalutamide/Triptorelin Regimen
+C160512,Apalutamide/Triptorelin Regimen
+C203539,Carboplatin/Cemiplimab/Pemetrexed Regimen
+C185949,Isa-Kd Regimen
+C160138,Valrubicin Regimen
+C191918,Valganciclovir/High-dose Zidovudine Regimen
+C11414,Carboplatin/Gemcitabine/Paclitaxel Regimen
+C190536,Cisplatin/Lomustine/Vincristine Regimen
+C186508,Entrectinib Regimen
+C63419,Capecitabine/Docetaxel Regimen
+C63412,Gemcitabine/Vinorelbine Regimen
+C63415,AC Regimen
+C63416,Doxorubicin/Paclitaxel Regimen
+C63410,Carboplatin/Gemcitabine Regimen
+C63413,Bevacizumab/Carboplatin/Paclitaxel Regimen
+C9530,BCVPP Regimen
+C191917,Ganciclovir/High-dose Zidovudine Regimen
+C161952,CMFH Regimen
+C201147,R-maxi-CHOP Regimen
+C142863,Everolimus/Exemestane Regimen
+C160555,CaRD Regimen
+C154218,Chlorambucil/Rituximab Regimen
+C141433,Dose-dense AC Followed by Dose-Dense Paclitaxel Regimen
+C156353,Cisplatin/Fluorouracil Regimen
+C160142,Vincristine Liposomal Regimen
+C9959,Bleomycin/Mechlorethamine/Prednisone/Procarbazine/Vincristine Regimen
+C10254,MVT Regimen
+C10256,Mercaptopurine/Methotrexate Regimen
+C203466,Bendamustine/Dexamethasone Regimen
+C117523,Procedure Intended Dose Regimen
+C159436,Dose-dense MVAC-Growth Factor Regimen
+C156308,Letrozole/Trastuzumab Regimen
+C160117,Sirolimus Regimen
+C160124,Thalidomide Regimen
+C161969,FAMMe Regimen
+C138052,Carboplatin/Paclitaxel/Trastuzumab Regimen
+C201911,Daratumumab and Hyaluronidase/Dexamethasone/Pomalidomide Regimen
+C10176,VBMF Regimen
+C161594,Dabrafenib-Trametinib-Panitumumab Regimen
+C10897,Leuprolide/Tamoxifen Regimen
+C83222,Concomitant Medication Dose Regimen
+C161982,MINE-ESHAP Regimen
+C203545,CAPOX-Pembrolizumab-Trastuzumab Regimen
+C185951,Icd Regimen
+C198530,Cyclophosphamide/Cytarabine/Daunorubicin/Thioguanine Regimen
+C138042,Pertuzumab/Trastuzumab Regimen
+C9514,Cytarabine/Doxorubicin/Prednisone/Vincristine Regimen
+C9713,Cyclophosphamide/Etoposide Regimen
+C136257,Infusional Fluorouracil/Leucovorin/Bevacizumab Regimen
+C160110,Pomalidomide Regimen
+C160062,Intralesional Interferon Alfa-2b Regimen
+C202886,Ciltacabtagene Autoleucel Regimen
+C37808,Gemcitabine/Trastuzumab Regimen
+C159980,Abemaciclib Regimen
+C11823,Leucovorin Calcium/Methotrexate Regimen
+C11820,Irinotecan/Temozolomide Regimen
+C11826,FOLFOX/Trastuzumab Regimen
+C191703,Peginterferon Alfa-2b/Zidovudine Regimen
+C138041,Capecitabine/Lapatinib Regimen
+C162001,VMPT Regimen
+C173554,Encorafenib-Panitumumab Regimen
+C136414,EPOCH-O Regimen
+C160082,Lorlatinib Regimen
+C171375,Capecitabine/Trastuzumab/Tucatinib Regimen
+C181214,Cytarabine/Daunorubicin/Midostaurin Regimen
+C161966,ACFTOR-BCG Regimen
+C191733,Tocilizumab Regimen
+C150693,Cisplatin/Paclitaxel/Cetuximab Regimen
+C198710,FAS Regimen
+C158077,Fluorouracil/Liposomal Irinotecan/Leucovorin Regimen
+C138029,AC Followed by Docetaxel/Trastuzumab Regimen
+C198005,Cyclosporine/Prednisone Regimen
+C189680,EDP Regimen
+C191709,Abiraterone/Docetaxel/Methylprednisolone Regimen
+C161960,Mitolactol/Doxorubicin/Vincristine Regimen
+C160111,Ponatinib Regimen
+C159994,Axitinib Regimen
+C192056,Folfirinox-Bevacizumab Regimen
+C160545,BDR Regimen
+C161955,Bleomycin/Dexamethasone/Lomustine/Vinblastine Regimen
+C93799,Defined Substance Administration Dose Regimen
+C186507,Enasidenib Regimen
+C160056,Intra-CSF Interferon Alfa-2b Regimen
+C140112,R-Squared Regimen
+C181566,Dexamethasone/Venetoclax Regimen
+C188906,Pexidartinib Regimen
+C9701,PAVe Regimen
+C67512,EMA-CE Regimen
+C67511,EMA-CO Regimen
+C67510,MAC Regimen
+C67514,APE/Gestational Trophoblastic Tumor Regimen
+C67515,PEBA Regimen
+C160102,Paclitaxel Regimen
+C9915,MOAD Regimen
+C63618,Linker Regimen
+C63613,Cytarabine-Daunorubicin-Etoposide Regimen
+C63619,LMB-84 Regimen
+C63610,FU-LV-Bevacizumab Regimen
+C63617,Larson Regimen
+C9571,DVB Regimen
+C160519,Enzalutamide/Goserelin Regimen
+C137681,DCEP Regimen
+C203698,Isotretinoin Regimen
+C140731,R-GemOx Regimen
+C160542,Capecitabine/Oxaliplatin/Trastuzumab Regimen
+C140658,R-ACVBP Regimen
+C11197,FOLFOX Regimen
+C9666,ABDIC Regimen
+C136246,FOLFOX-Cetuximab Regimen
+C192740,N-AVD Regimen
+C160130,Topotecan Every 28 Days Regimen
+C160133,Toremifene Regimen
+C9812,Carboplatin/Cisplatin/Cyclophosphamide Regimen
+C160514,Docetaxel/Triptorelin Regimen
+C9647,Doxorubicin/Prednisone/Vincristine Regimen
+C160051,Ibrutinib Regimen
+C161987,MOP-BAP Regimen
+C37605,GCD Regimen
+C37606,Carboplatin/Dexamethasone/Gemcitabine/Rituximab Regimen
+C67339,MAP Regimen
+C160042,Gefitinib Regimen
+C203449,Adagrasib/Panitumumab Regimen
+C200666,Liposomal Doxorubicin/Pomalidomide Regimen
+C156263,AC-TAM Regimen
+C198529,TCP Regimen
+C189335,mFolfirinox-Panitumumab Regimen
+C192027,Bevacizumab/Carboplatin/Pemetrexed Followed by Bevacizumab Regimen
+C160509,Bicalutamide/Degarelix Regimen
+C160544,Abiraterone/Leuprolide/Prednisone Regimen
+C160563,AAVD Regimen
+C181600,Dexamethasone/Ixazomib/Pomalidomide Regimen
+C10149,BEMP Regimen
+C154325,Dabrafenib/Trametinib Regimen
+C10345,ICE Regimen
+C192057,mFolfirinox-Bevacizumab Regimen
+C162000,VAD/v Regimen
+C161926,Gemtuzumab Ozogamicin/Tretinoin Regimen
+C160032,Estradiol Regimen
+C198548,Tebentafusp Regimen
+C9625,Cyclophosphamide/Doxorubicin/Prednisone/Procarbazine/Vincristine Regimen
+C63689,CABO Regimen
+C63682,PF Regimen
+C63688,CyVADIC Regimen
+C63683,TPF Regimen
+C63687,Docetaxel/Gemcitabine Regimen
+C63686,AI Regimen
+C63685,Capecitabine/Gemcitabine Regimen
+C203441,Abiraterone/Olaparib/Prednisone Regimen
+C138100,CEF Regimen
+C162002,VNCOP-B Regimen
+C160109,Pemetrexed Regimen
+C202892,Naxitamab Regimen
+C11081,BOLD Regimen
+C9681,Asparaginase/Doxorubicin/Prednisone/Vincristine Regimen
+C136251,FOLFIRI-Ramucirumab Regimen
+C191752,Carboplatin/Vincristine Regimen
+C10533,VM Regimen
+C9564,BACOPP Regimen
+C9581,Cytarabine/Daunorubicin/Mercaptopurine/Prednisolone Regimen
+C63631,Carboplatin/Docetaxel Regimen
+C63632,Cisplatin/Vinblastine Regimen
+C9626,Bleomycin/Cisplatin/Cyclophosphamide/Doxorubicin Regimen
+C181640,R-CHOP/Ibrutinib Regimen
+C160039,Fluoxymesterone Regimen
+C192828,Carmustine/Thiotepa Regimen
+C160040,Flutamide Regimen
+C65071,Cisplatin/Topotecan Regimen
+C185953,XPd Regimen
+C192841,VAIA Regimen
+C198880,Docetaxel/Irinotecan Regimen
+C160547,Abemaciclib/Fulvestrant/Leuprolide Regimen
+C170466,Dexamethasone/Isatuximab/Pomalidomide Regimen
+C161959,DAP Regimen
+C160537,Rituximab/Venetoclax Regimen
+C9661,VMCP Regimen
+C191718,Anakinra Regimen
+C157618,Cisplatin/Nab-Paclitaxel/Pembrolizumab Regimen
+C192898,Gemcitabine/Oxaliplatin/Paclitaxel Regimen
+C136241,Bevacizumab/Cisplatin/Paclitaxel Regimen
+C159996,BCG Regimen
+C11134,Tamoxifen/Letrozole Regimen
+C160807,Niraparib Regimen
+C159981,Acalabrutinib Regimen
+C160030,Eribulin Regimen
+C156240,FUOX Regimen
+C160132,Topotecan Weekly Regimen
+C203541,Cladribine/High-dose Cytarabine/Idarubicin/Filgrastim Regimen
+C192178,Escalated-dose BEACOPP Regimen
+C160026,Durvalumab Regimen
+C190547,Lomustine/Temozolomide Regimen
+C161922,Cytarabine/Filgrastim/Methotrexate Regimen
+C9631,PRIME Regimen
+C160511,Horse Antithymocyte Globulin/Tacrolimus Regimen
+C203697,Topical Mechlorethamine Regimen
+C63500,Dexamethasone/Liposomal Doxorubicin/Vincristine Regimen
+C63503,Erlotinib/Gemcitabine Regimen
+C63501,DT-PACE Regimen
+C136279,KPD Regimen
+C160536,Bevacizumab/Topotecan Regimen
+C185948,Low-dose Cyclophosphamide/Vinorelbine Regimen
+C192030,Dose-adjusted EPOCH Regimen
+C191366,Vorinostat Regimen
+C9943,PFT Regimen
+C10879,Busulfan/Cyclophosphamide/Thiotepa Regimen
+C9675,Amsacrine/Azacitidine/Etoposide Regimen
+C12075,Bevacizumab/Interferon Alfa Regimen
+C161932,B-DOPA Regimen
+C136258,Bevacizumab/Irinotecan Regimen
+C160814,Talimogene Laherparepvec Regimen
+C160526,Bevacizumab/Lomustine Regimen
+C10136,TEMP Regimen
+C202976,Eflornithine Regimen
+C160549,Bendamustine/Idelalisib/Rituximab Regimen
+C186497,Gemtuzumab Ozogamicin Regimen
+C161951,CMC Alternating with VAP Regimen
+C138048,Docetaxel/Trastuzumab Regimen
+C67205,DCTER Regimen
+C67209,DECAL Regimen
+C67206,DAT Regimen
+C67202,Ifosfamide/Vinorelbine Regimen
+C160813,Sipuleucel-T Regimen
+C173975,Moxetumomab Pasudotox Regimen
+C63511,MAID Regimen
+C63515,AIM Regimen
+C63516,AD Regimen
+C9637,SCAB Regimen
+C160101,Oxaliplatin Regimen
+C136259,Irinotecan/Ziv-aflibercept Regimen
+C161917,Bleomycin/Dacarbazine/Doxorubicin/Lomustine Regimen
+C9614,Fluorouracil/Leucovorin Calcium/Methotrexate Regimen
+C160018,Dacarbazine Regimen
+C10234,VAB-6 Regimen
+C10239,CYVE Regimen
+C185950,Capecitabine/Temozolomide Regimen
+C160810,Pralatrexate Regimen
+C67190,DECA Regimen
+C67197,NHL-BFM-90 Regimen
+C67191,IEP-ABVD-COPP Regimen
+C67195,LMB-89 Regimen
+C160546,VTD Regimen
+C160532,Anastrozole/Leuprolide Regimen
+C185947,Carboplatin/Ipilimumab/Nivolumab/Paclitaxel Regimen
+C63794,VIP Regimen
+C63790,Flutamide/Leuprolide Regimen
+C63791,Flutamide/Goserelin Regimen
+C9863,Etoposide/Mitoxantrone Regimen
+C198671,SC-EPOCH-R Regimen
+C9936,OPP Regimen
+C141505,Cisplatin/Fluorouracil/Trastuzumab Regimen
+C138047,TCHP Regimen
+C188462,Cisplatin/Gemcitabine/Nab-paclitaxel Regimen
+C160027,Duvelisib Regimen
+C181202,High-dose Methylprednisolone/Rituximab Regimen
+C191722,Dose-dense AC Followed by Dose-Dense Paclitaxel/Trastuzumab Regimen
+C180910,Lenvatinib/Pembrolizumab Regimen
+C136265,Carfilzomib/Dexamethasone Regimen
+C156250,Carboplatin/Topotecan Regimen
+C9569,Cisplatin/Cyclophosphamide Regimen
+C9704,PCE Regimen
+C160100,Osimertinib Regimen
+C10019,DZAPO Regimen
+C161956,CVDD Regimen
+C9999,CMFPTH Regimen
+C160021,Decitabine Regimen
+C136270,Elo-Rd Regimen
+C161923,ASHAP Regimen
+C67163,OPPA Regimen
+C67165,OEPA Regimen
+C67166,OPPA-COPP Regimen
+C67161,VAMP Regimen
+C67162,ABVE Regimen
+C191701,Oral Cyclophosphamide/Trastuzumab Regimen
+C103161,Planned Treatment Regimen
+C161994,Etanidazole/Cisplatin Regimen
+C202062,Fruquintinib Regimen
+C160129,Topotecan Daily Regimen
+C160540,Abiraterone/Prednisone/Triptorelin Regimen
+C63660,Cytarabine/Thioguanine Regimen
+C181198,Acalabrutinib/Obinutuzumab Regimen
+C198019,Vinblastine Regimen
+C198020,Rituximab/Vinblastine Regimen
+C160139,Vandetanib Regimen
+C160071,Ixabepilone Regimen
+C9944,BAMON Regimen
+C140115,R-HyperCVAD Alternating with High-dose MTX AraC/Rituximab Regimen
+C198510,Cytarabine/Idarubicin/Tretinoin Regimen
+C161925,ATGO Regimen
+C160019,Daratumumab Regimen
+C160067,Ipilimumab Regimen
+C186424,Imatinib/Sirolimus Regimen
+C161944,CFAR Regimen
+C125601,Carboplatin/Etoposide/Melphalan Regimen
+C161937,Busulfan/Cyclophosphamide/Etoposide Regimen
+C160797,Cabazitaxel Regimen
+C161920,ADOC Regimen
+C160010,Chlorambucil Regimen
+C156258,Abemaciclib/Fulvestrant Regimen
+C191674,Lenalidomide/Rituximab/Venetoclax Regimen
+C9938,Bleomycin/Doxorubicin/Lomustine/Vincristine Regimen
+C9932,Bleomycin/Cytarabine/Prednisone/Vincristine Regimen
+C161935,Bleomycin/Cyclophosphamide/Fluorouracil/Methotrexate/Vincristine Regimen
+C160534,Letrozole/Leuprolide Regimen
+C191732,Siltuximab Regimen
+C181633,Dexamethasone/Melphalan Flufenamide Regimen
+C191761,R-CEOP Regimen
+C159989,Antithymocyte Globulin Equine Regimen
+C140092,AspaMetDex Regimen
+C160805,High-dose Methylprednisolone Regimen
+C191916,Liposomal Doxorubicin/Valganciclovir Regimen
+C173973,Sacituzumab Govitecan Regimen
+C162355,Dexamethasone/Selinexor Regimen
+C201936,Cisplatin/Gemcitabine/Toripalimab Regimen
+C160085,Methotrexate Regimen
+C158033,Cisplatin/Paclitaxel/Pembrolizumab Regimen
+C148284,VAC Alternating with VI Regimen
+C157051,Ipilimumab/Talimogene Laherparepvec Regimen
+C160125,Topical Alitretinoin Regimen
+C156247,Megestrol/Tamoxifen Regimen
+C9783,CBP Regimen
+C138036,Dose-dense AC Followed by Paclitaxel/Trastuzumab Regimen
+C9534,CAFVP Regimen
+C160034,Everolimus Regimen
+C9624,OAP Regimen
+C136280,PCD Regimen
+C154215,R-CDOP Regimen
+C161986,MOMP Regimen
+C166396,Vismodegib Regimen
+C161988,Cisplatin/Fluorouracil/Leucovorin/Methotrexate Regimen
+C160060,Aldesleukin Intralesional Regimen
+C11744,Pegylated Liposomal Doxorubicin/Trastuzumab Regimen
+C181221,CVP/Obinutuzumab Regimen
+C9771,ProMACE Regimen
+C192145,Cabazitaxel/Carboplatin/Prednisone Regimen
+C9573,CVP Regimen
+C199238,mFolfirinox-Cetuximab Regimen

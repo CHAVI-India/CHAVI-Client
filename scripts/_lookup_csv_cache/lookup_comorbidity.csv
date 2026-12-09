@@ -1,0 +1,64 @@
+code,label
+COM001,Myocardial Infarction
+COM002,Exertional Angina
+COM003,Congestive Heart Failure
+COM004,Unstable Angina
+COM005,Ventricular Arrythymia
+COM006,Sick Sinus Syndrome
+COM007,Paroxysmal Nocturnal Dyspnea
+COM008,Atrial Fibrillation
+COM009,Atrial Flutter
+COM010,Hypertension
+COM011,Deep Venous Thrombosis
+COM012,Pulmonary Embolism
+COM013,Peripheral Arterial Disease
+COM014,Aortic Aneurysm
+COM015,Intermittent Claudication
+COM016,Restrictive Lung Disease
+COM017,Interstitial Lung Disease
+COM018,COPD
+COM019,Asthma
+COM020,Emphysema
+COM021,Chronic Bronchitis
+COM022,Pulmonary Hypertension
+COM023,Pulmonary Insufficiency
+COM024,Portal Hypertension
+COM025,Cirrhosis
+COM026,Hepatic Encephalopathy
+COM027,Chronic Hepatitis
+COM028,Peptic Ulcer Disease
+COM029,Acute Pancreatitis
+COM030,Chronic Pancreatitis
+COM031,Pancreatic Abscess
+COM032,Pancreatic Pseudocyst
+COM033,Chronic Renal Disease
+COM034,Diabetes Mellitus
+COM035,Diabetic Retinopathy
+COM036,Diabetic Neuropathy
+COM037,Diabetic Nephropathy
+COM038,Stroke or Cerebrovascular Accident (CVA)
+COM039,Transient Ischemic Attacks
+COM040,Dementia
+COM041,Parkinson's Disease
+COM042,Paraplegia
+COM043,Hemiplegia
+COM044,Quadriplegia
+COM045,Myaesthenia Gravis
+COM046,Multiple Sclerosis
+COM047,Alzhiemer's Disease
+COM048,Schizophrenia
+COM049,Depression
+COM050,Bipolar Disorder
+COM051,Anxiety Disorder
+COM052,Systemic Lupus Erythematosus
+COM053,Rheumatoid Arthritis
+COM054,UIcerative Colitis
+COM055,Chron's Disease
+COM056,Sjorgen Syndrome
+COM057,Mixed Connective Tissue Disorder
+COM058,Systemic Sclerosis
+COM059,APLA Syndrome
+COM060,Polymyositis
+COM061,Rheumatic Polymyositis
+COM062,Acquired Immunodeficiency Syndrome
+COM063,Tuberculosis
