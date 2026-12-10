@@ -1,0 +1,166 @@
+/* Rendered-Markdown review views (markdown_render.py output).
+ *
+ * Loaded by:
+ *   - extractor/processed_text_view.html      (Processed File content card)
+ *   - extractor/processed_text_deid_review.html (preview + edit-tab panes)
+ *   - extractor/extraction_job_detail.html    (Source Document panel)
+ *
+ * Two concerns:
+ *   1. .md-rendered — typography + table styling for server-rendered HTML
+ *      (tables are the point: MinerU/Docling emit complex table layouts as
+ *      HTML blocks inside the Markdown).
+ *   2. .mdview-btn  — the Rendered/Raw toggle buttons (shared look; the
+ *      generic toggle behaviour lives in markdown_view.js, the deid review
+ *      page drives its own page-level panes from its inline script).
+ */
+
+/* ------------------------------------------------------------------ *
+ * Rendered markdown
+ * ------------------------------------------------------------------ */
+.md-rendered {
+    color: #374151; /* gray-700 */
+    font-size: 0.875rem; /* text-sm */
+    line-height: 1.625;
+    word-break: break-word;
+}
+
+.md-rendered > :first-child { margin-top: 0; }
+.md-rendered > :last-child { margin-bottom: 0; }
+
+.md-rendered h1, .md-rendered h2, .md-rendered h3,
+.md-rendered h4, .md-rendered h5, .md-rendered h6 {
+    font-weight: 700;
+    color: #1f2937; /* gray-800 */
+    margin: 1rem 0 0.5rem;
+}
+.md-rendered h1 { font-size: 1.25rem; }
+.md-rendered h2 { font-size: 1.125rem; }
+.md-rendered h3 { font-size: 1rem; }
+.md-rendered h4, .md-rendered h5, .md-rendered h6 { font-size: 0.875rem; }
+
+.md-rendered p { margin: 0.5rem 0; }
+
+.md-rendered ul, .md-rendered ol {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+}
+.md-rendered ul { list-style: disc; }
+.md-rendered ol { list-style: decimal; }
+.md-rendered li { margin: 0.125rem 0; }
+
+.md-rendered blockquote {
+    margin: 0.5rem 0;
+    padding: 0.25rem 0.75rem;
+    border-left: 3px solid #e5e7eb;
+    color: #6b7280; /* gray-500 */
+}
+
+.md-rendered hr {
+    border: 0;
+    border-top: 1px solid #e5e7eb;
+    margin: 1rem 0;
+}
+
+.md-rendered code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
+    background: #f3f4f6;
+    border-radius: 4px;
+    padding: 0.1rem 0.25rem;
+}
+.md-rendered pre {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    overflow-x: auto;
+    margin: 0.5rem 0;
+}
+.md-rendered pre code { background: transparent; padding: 0; }
+
+.md-rendered a {
+    color: #2563eb; /* blue-600 */
+    text-decoration: underline;
+}
+
+.md-rendered img { max-width: 100%; height: auto; }
+
+/* Deid tags inside rendered output reuse the global .deid-tag styles
+ * (chavi.css); just make sure table cells don't squash them. */
+.md-rendered .deid-tag { white-space: nowrap; }
+
+/* ------------------------------------------------------------------ *
+ * Tables — the core of this file.
+ * Converter table HTML may carry no layout attributes (presentational
+ * attributes are stripped by the sanitizer), so all layout is ours.
+ * display:block + overflow-x:auto lets wide tables scroll instead of
+ * breaking the pane.
+ * ------------------------------------------------------------------ */
+.md-rendered table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0;
+    font-size: 0.8125rem; /* text-xs, slightly larger than code blocks */
+}
+
+.md-rendered table table {
+    /* Nested tables (rare; some converters wrap cell content) size to
+     * their content instead of forcing a scroll region. */
+    display: table;
+    width: auto;
+    overflow: visible;
+}
+
+.md-rendered th, .md-rendered td {
+    border: 1px solid #e5e7eb;
+    padding: 0.375rem 0.5rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.md-rendered thead th {
+    background: #f9fafb;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.md-rendered tbody tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+.md-rendered caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 0.75rem;
+    color: #6b7280;
+    padding-bottom: 0.25rem;
+}
+
+/* ------------------------------------------------------------------ *
+ * Rendered/Raw toggle buttons (shared by all three views)
+ * ------------------------------------------------------------------ */
+.mdview-toggle {
+    display: inline-flex;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.mdview-btn {
+    padding: 0.125rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #6b7280;
+    background: #fff;
+    border: 0;
+    cursor: pointer;
+    line-height: 1.5;
+}
+.mdview-btn + .mdview-btn { border-left: 1px solid #d1d5db; }
+.mdview-btn:hover { background: #f9fafb; }
+.mdview-btn.mdview-btn-active {
+    background: #1f2937; /* charcoal-800, matches the app nav */
+    color: #fff;
+}
