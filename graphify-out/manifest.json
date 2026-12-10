@@ -7300,5 +7300,17 @@
     "seen": 1796868122.0844195,
     "ast_hash": "aa7e2eb8b197308690c515d6823f5d13",
     "semantic_hash": ""
+  },
+  "staticfiles/extractor/markdown_view.css": {
+    "mtime": 1796868163.8136585,
+    "seen": 1796868593.1154613,
+    "ast_hash": "e8cc457306371f8a37383e3a25f6f90d",
+    "semantic_hash": ""
+  },
+  "staticfiles/extractor/markdown_view.js": {
+    "mtime": 1796868163.8136585,
+    "seen": 1796868593.115463,
+    "ast_hash": "27a42c85b0c7f320aa19094dbd2b9f01",
+    "semantic_hash": ""
   }
 }
