@@ -2,7 +2,8 @@
 
 A PdfConversionMethod row (DB) selects a converter implementation by its
 `code` family: 'markitdown' -> markitdown, 'mineru_basic'/'mineru_standard'
--> MinerU (tier taken from the row's config, default 'basic').
+-> MinerU (tier taken from the row's config, default 'basic'), 'docling' ->
+Docling.
 
 Adding a new engine = write a converter function here and register its code
 family in _REGISTRY, then add a PdfConversionMethod row (a data migration
@@ -99,9 +100,53 @@ def convert_with_mineru(pdf_path, method) -> str:
     return result.markdown()
 
 
+_DOCLING_CONVERTER = None
+
+
+def _docling_converter():
+    """One shared DocumentConverter per process (models load once)."""
+    global _DOCLING_CONVERTER
+    if _DOCLING_CONVERTER is None:
+        try:
+            from docling.document_converter import DocumentConverter
+        except ImportError as e:
+            raise PdfConversionError(
+                "Docling is not installed in this environment "
+                f"({e}). Install it with: pip install docling. In Docker, "
+                "rebuild the image so requirements.txt is reinstalled."
+            ) from e
+        _DOCLING_CONVERTER = DocumentConverter()
+    return _DOCLING_CONVERTER
+
+
+def convert_with_docling(pdf_path, method) -> str:
+    """Docling (IBM): layout model + TableFormer table structure + OCR.
+
+    Output is Markdown; simple tables come out as pipe tables, tables with
+    merged cells are flattened (Docling behaviour) — both render correctly
+    in the review views. Layout/table/OCR models download to
+    ~/.cache/docling on first use (prefetch: `docling-tools models
+    download`; the cache dir is overridable via DOCLING_CACHE_DIR, which
+    the Docker image sets to the pre-seeded store).
+    """
+    converter = _docling_converter()
+    try:
+        result = converter.convert(str(pdf_path))
+    except Exception as e:
+        raise PdfConversionError(
+            f"Docling failed to parse the PDF: {e}. The models download to "
+            "~/.cache/docling on first use (prefetch with `docling-tools "
+            "models download`); in Docker they are pre-seeded and "
+            "DOCLING_CACHE_DIR points at the store. Check the server log "
+            "for details."
+        ) from e
+    return result.document.export_to_markdown()
+
+
 _REGISTRY = {
     'markitdown': convert_with_markitdown,
     'mineru': convert_with_mineru,
+    'docling': convert_with_docling,
 }
 
 #: Registry families that are known but need no per-method config checks.

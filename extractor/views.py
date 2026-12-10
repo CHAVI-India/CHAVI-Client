@@ -28,6 +28,7 @@ from extractor.services.schema_discovery import SchemaDiscoveryService
 from extractor.services.model_hierarchy import ancestor_tables, identity_field_names
 from extractor.services.pydantic_builder import PydanticModelBuilder
 from extractor.services.file_processor import FileProcessorService
+from extractor.services.markdown_render import render_markdown_for_review
 from extractor.services.instructor_extractor import InstructorExtractionService
 from extractor.services.review import (
     ReviewConflictError, ReviewValidationError, approve_review,
@@ -1429,10 +1430,12 @@ def processed_text_view(request, processed_id):
     processed_text = get_object_or_404(ProcessedText, id=processed_id)
     
     content = FileProcessorService.get_processed_content(processed_text)
-    
+
     context = {
         'processed_text': processed_text,
         'content': content,
+        # Rendered copy for human review (None → raw-only fallback).
+        'content_html': render_markdown_for_review(content),
     }
     
     return render(request, 'extractor/processed_text_view.html', context)
@@ -1732,6 +1735,11 @@ def processed_text_deid_review(request, processed_id):
         'processed_text': processed_text,
         'content': content,
         'original_content': original_content,
+        # Rendered copies for the read-only review panes (preview + the
+        # Edit tab's original pane). None → raw-only fallback; the editable
+        # deidentified textarea always works on raw content.
+        'content_html': render_markdown_for_review(content),
+        'original_html': render_markdown_for_review(original_content),
         'tag_counts': tag_counts,
         'deid_map': deid_map,
         'redactions': redactions,
@@ -2154,6 +2162,10 @@ def extraction_job_detail(request, job_id, review_errors=None, review_field_erro
         'data_tree': data_tree,
         'processed_content': content,
         'deid_content': deid_content,
+        # Rendered copies for the Source Document panel (None → raw-only
+        # fallback); the raw text stays the canonical copy shown in Raw mode.
+        'processed_content_html': render_markdown_for_review(content),
+        'deid_content_html': render_markdown_for_review(deid_content),
         'total_results': extraction_results.count(),
         'stage_entries': stage_entries,
         'stage_running': extraction_job.extraction_status in (

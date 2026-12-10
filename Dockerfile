@@ -106,6 +106,20 @@ PY
 ENV MINERU_HOME=/opt/mineru-home
 RUN mineru-kit models download --tier basic
 
+# Pre-download the Docling models (layout + TableFormer + OCR, ~0.5 GB) so
+# PDF conversion with Docling works offline at runtime. Same rationale as
+# the MinerU store above: the download happens once per build layer and the
+# runtime image only receives finished files. The runtime sets
+# DOCLING_CACHE_DIR to this directory so the default Docling pipeline
+# (layout + TableFormer table structure + OCR) finds the weights instead of
+# downloading them on first use. To slim the image, delete this block and
+# the matching COPY/ENV in the production stage — the Docling option then
+# needs a one-time model download on the server
+# (`docling-tools models download layout tableformer rapidocr easyocr`).
+ENV DOCLING_CACHE_DIR=/opt/docling-cache
+RUN docling-tools models download layout tableformer rapidocr easyocr \
+    -o /opt/docling-cache/models
+
 # Stage 2: Production stage
 FROM python:3.14-slim-bookworm
 
@@ -144,6 +158,11 @@ ENV MINERU_HOME=/opt/mineru-home
 # which works in every container. Set to 'torch' on GPU-reserved workers to
 # use CUDA (the torch build in requirements.txt must match the GPU arch).
 ENV MINERU_MODEL_SMALL_BACKEND=onnx
+
+# Docling model store seeded in the builder stage; DOCLING_CACHE_DIR points
+# here so Docling PDF conversion never attempts a runtime model download.
+COPY --from=builder --chown=appuser:appuser /opt/docling-cache /opt/docling-cache
+ENV DOCLING_CACHE_DIR=/opt/docling-cache
 
 # Set the working directory
 WORKDIR /app

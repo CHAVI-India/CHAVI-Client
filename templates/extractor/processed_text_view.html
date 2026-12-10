@@ -1,9 +1,12 @@
 {% extends 'base.html' %}
 {% load extractor_filters %}
+{% load static %}
 
 {% block title %}Processed File - CHAVI Client{% endblock %}
 
 {% block content %}
+<link rel="stylesheet" href="{% static 'extractor/markdown_view.css' %}">
+<script src="{% static 'extractor/markdown_view.js' %}"></script>
 <div class="max-w-7xl mx-auto px-4 py-8">
     {% url 'extractor:file_upload_detail' processed_text.file_upload.id as file_url %}
     {% with subtitle_text=processed_text.processed_file_path|basename %}
@@ -89,9 +92,21 @@
         {% endfill %}
         {% fill "body" %}
             {% if content %}
-            {# Keep the id + pre>code markup: copyContent() queries '#content-display pre code' #}
-            <div id="content-display" class="prose max-w-none">
-                {% component "code_block" max_height="max-h-none" %}<code>{{ content }}</code>{% endcomponent %}
+            {# Rendered/Raw pair: copyContent() always copies the raw Markdown #}
+            <div id="content-display" data-mdview-root class="prose max-w-none">
+                {% if content_html %}
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="mdview-toggle" role="group" aria-label="Content view mode">
+                        <button type="button" class="mdview-btn" data-mdview-btn data-mode="rendered">Rendered</button>
+                        <button type="button" class="mdview-btn" data-mdview-btn data-mode="raw">Raw</button>
+                    </span>
+                    <span class="text-xs text-gray-500">Raw is the Markdown sent to deid/extraction.</span>
+                </div>
+                <div data-mdview-pane="rendered" class="md-rendered bg-white p-4 rounded-lg border border-gray-200 max-h-[70vh] overflow-auto">{{ content_html|safe }}</div>
+                {% endif %}
+                <div data-mdview-pane="raw" class="{% if content_html %}hidden{% endif %}">
+                    {% component "code_block" max_height="max-h-none" %}<code>{{ content }}</code>{% endcomponent %}
+                </div>
             </div>
             {% else %}
             {% component "empty_state" icon="fas fa-file-excel" title="No content to display" description="The processed file may be empty or could not be read" %}{% endcomponent %}
@@ -115,7 +130,11 @@
 
 <script>
 function copyContent() {
-    const content = document.querySelector('#content-display pre code').textContent;
+    // Always copy the raw Markdown (the canonical pipeline input), even
+    // when the rendered view is on screen.
+    const rawPane = document.querySelector('#content-display [data-mdview-pane="raw"]');
+    const pre = rawPane ? rawPane.querySelector('pre') : null;
+    const content = pre ? pre.textContent : '';
 
     navigator.clipboard.writeText(content).then(() => {
         // Show success message

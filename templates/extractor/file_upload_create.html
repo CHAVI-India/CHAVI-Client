@@ -1,6 +1,11 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block title %}Upload File - CHAVI Client{% endblock %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'admin/css/vendor/select2/select2.min.css' %}">
+{% endblock %}
 
 {% block content %}
 <div class="max-w-3xl mx-auto px-4 py-8">
@@ -11,7 +16,7 @@
         {% fill "title" %}Supported formats:{% endfill %}
         {% fill "default" %}
         <ul class="list-disc list-inside mt-1">
-            <li><strong>PDF</strong> - Will be converted to Markdown with the conversion method you choose below (MarkItDown or MinerU)</li>
+            <li><strong>PDF</strong> - Will be converted to Markdown with the conversion method you choose below (MarkItDown, MinerU or Docling)</li>
             <li><strong>CSV</strong> - Used directly without conversion</li>
             <li><strong>Excel (.xlsx)</strong> - Each sheet will be converted to a separate CSV file</li>
         </ul>
@@ -60,7 +65,21 @@
         </form>
     {% endfill %}
     {% endcomponent %}
-</div>
+<script src="{% static 'admin/js/vendor/jquery/jquery.min.js' %}"></script>
+<script src="{% static 'admin/js/vendor/select2/select2.full.min.js' %}"></script>
+<script>
+$(document).ready(function () {
+    // Selectable/filterable patient picker (same Select2 pattern as the
+    // extraction review and DICOM retrieve forms).
+    if ($.fn.select2) {
+        $('#patient_id').select2({
+            placeholder: '-- No patient selected --',
+            allowClear: true,
+            width: '100%',
+        });
+    }
+});
+</script>
 
 <script>
 function updateFileName(input) {

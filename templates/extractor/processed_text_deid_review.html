@@ -1,9 +1,11 @@
 {% extends 'base.html' %}
 {% load extractor_filters %}
+{% load static %}
 
 {% block title %}Deidentified Text Review - CHAVI Client{% endblock %}
 
 {% block content %}
+<link rel="stylesheet" href="{% static 'extractor/markdown_view.css' %}">
 <div class="max-w-7xl mx-auto px-4 py-8">
     {% with subtitle_text=processed_text.processed_file_path|basename|add:" · version "|add:processed_text.version %}
     {% component "page_header" title="Deidentified Text Review" icon="fas fa-user-shield" subtitle=subtitle_text back_url=next back_text="Back" %}
@@ -120,15 +122,30 @@
         </div>
         {% endfill %}
         {% fill "body" %}
-        {# Preview tab — original + deidentified side by side (always) #}
+        {# Preview tab — original + deidentified side by side (always). #}
+        {# Each pane has a rendered (md-rendered) and a raw variant; the     #}
+        {# page-level View toggle below decides which is visible. Raw markup #}
+        {# is byte-identical to the pre-change <pre> views.                 #}
         <div id="pane-preview">
+            {% if content_html or original_html %}
+            <div class="flex items-center gap-2 mb-2 flex-wrap">
+                <span class="mdview-toggle" role="group" aria-label="Preview view mode">
+                    <button type="button" id="view-btn-rendered" class="mdview-btn" onclick="setViewMode('rendered')">Rendered</button>
+                    <button type="button" id="view-btn-raw" class="mdview-btn" onclick="setViewMode('raw')">Raw</button>
+                </span>
+                <span class="text-xs text-gray-500">Rendered shows the formatted layout (tables etc.); Raw is the Markdown sent to deid/extraction. Applies to both panes and the Edit tab's original pane.</span>
+            </div>
+            {% endif %}
             <div class="grid grid-cols-2 gap-4">
                 <div class="min-w-0">
                     <h4 class="text-xs font-semibold text-gray-600 mb-1">
                         <i class="fas fa-file mr-1"></i>Original (unredacted)
                     </h4>
                     {% if original_content %}
-                    <pre id="original-content" class="bg-white p-4 rounded-lg overflow-auto text-sm border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5">{{ original_content }}</pre>
+                    {% if original_html %}
+                    <div id="original-rendered" class="md-rendered bg-white p-4 rounded-lg border border-gray-200 max-h-[70vh] overflow-auto">{{ original_html|safe }}</div>
+                    {% endif %}
+                    <pre id="original-raw" class="bg-white p-4 rounded-lg overflow-auto text-sm border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5{% if original_html %} hidden{% endif %}">{{ original_content }}</pre>
                     {% else %}
                     <div class="bg-white p-4 rounded-lg border border-dashed border-gray-300 text-sm text-gray-400 max-h-[70vh]">
                         Original source version not available.
@@ -140,7 +157,10 @@
                         <i class="fas fa-user-shield mr-1"></i>Deidentified (this version)
                     </h4>
                     {% if content %}
-                    <pre id="deid-content" class="bg-gray-50 p-4 rounded-lg overflow-auto text-sm border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5">{{ content }}</pre>
+                    {% if content_html %}
+                    <div id="deid-rendered" class="md-rendered bg-gray-50 p-4 rounded-lg border border-gray-200 max-h-[70vh] overflow-auto">{{ content_html|safe }}</div>
+                    {% endif %}
+                    <pre id="deid-raw" class="bg-gray-50 p-4 rounded-lg overflow-auto text-sm border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5{% if content_html %} hidden{% endif %}">{{ content }}</pre>
                     {% else %}
                     {% component "empty_state" icon="fas fa-file-excel" title="No content to display" %}{% endcomponent %}
                     {% endif %}
@@ -170,7 +190,13 @@
                             <i class="fas fa-file mr-1"></i>Original (unredacted)
                         </h4>
                         {% if original_content %}
-                        <div id="edit-original-content" class="bg-white p-4 rounded-lg overflow-auto text-sm font-mono border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5">{{ original_content }}</div>
+                        {# Read-only pane: rendered by default (a human edits the #}
+                        {# deidentified text against this reference), same page-  #}
+                        {# level View toggle as the preview; raw stays available. #}
+                        {% if original_html %}
+                        <div id="edit-original-rendered" class="md-rendered bg-white p-4 rounded-lg border border-gray-200 max-h-[70vh] overflow-auto">{{ original_html|safe }}</div>
+                        {% endif %}
+                        <div id="edit-original-raw" class="bg-white p-4 rounded-lg overflow-auto text-sm font-mono border border-gray-200 whitespace-pre-wrap max-h-[70vh] leading-5{% if original_html %} hidden{% endif %}">{{ original_content }}</div>
                         {% else %}
                         <div class="bg-white p-4 rounded-lg border border-dashed border-gray-300 text-sm text-gray-400 max-h-[70vh]">
                             Original source version not available.
@@ -226,24 +252,61 @@
 <script>
 // --- Highlight <TAG> tokens in the deidentified preview ---
 const TAG_RE_HTML = /&lt;([A-Z_]+(?:_\d+)?)&gt;/g;
-const DEID_PRE = document.getElementById('deid-content');
-const ORIG_PRE = document.getElementById('original-content');
+// Read-only panes each have a rendered (md-rendered) and a raw variant.
+// The page-level View toggle (setViewMode) picks the active one; search and
+// tag highlighting always operate on the active panes only. Raw markup is
+// unchanged from the pre-rendering UI, so Raw mode behaves exactly as before.
+const DEID_R = document.getElementById('deid-rendered');
+const DEID_RAW = document.getElementById('deid-raw');
+const ORIG_R = document.getElementById('original-rendered');
+const ORIG_RAW = document.getElementById('original-raw');
+const EDIT_ORIG_R = document.getElementById('edit-original-rendered');
+const EDIT_ORIG_RAW = document.getElementById('edit-original-raw');
+let viewMode = (DEID_R || ORIG_R || EDIT_ORIG_R) ? 'rendered' : 'raw';
+function deidPane() { return (viewMode === 'rendered' && DEID_R) ? DEID_R : DEID_RAW; }
+function origPane() { return (viewMode === 'rendered' && ORIG_R) ? ORIG_R : ORIG_RAW; }
+function editOrigPane() { return (viewMode === 'rendered' && EDIT_ORIG_R) ? EDIT_ORIG_R : EDIT_ORIG_RAW; }
 
 function paintTags() {
-    if (!DEID_PRE) return;
+    const pre = deidPane();
+    if (!pre) return;
     // Unwrap existing deid-tag spans so repeated paints don't nest.
-    DEID_PRE.querySelectorAll('span.deid-tag').forEach(
+    pre.querySelectorAll('span.deid-tag').forEach(
         s => s.replaceWith(document.createTextNode(s.textContent)));
-    DEID_PRE.normalize();
-    DEID_PRE.innerHTML = DEID_PRE.innerHTML.replace(
+    pre.normalize();
+    pre.innerHTML = pre.innerHTML.replace(
         TAG_RE_HTML,
         (m, t) => `<span class="deid-tag deid-tag-${t.replace(/_\d+$/, '')}">${m}</span>`);
 }
 paintTags();
 
 function searchPanes() {
-    return [DEID_PRE, ORIG_PRE].filter(Boolean);
+    return [deidPane(), origPane()].filter(Boolean);
 }
+
+// --- View toggle: rendered vs raw, all read-only panes (preview + Edit tab
+//     original). The editable deidentified textarea is never affected. ---
+function setViewMode(mode) {
+    viewMode = (mode === 'raw') ? 'raw' : 'rendered';
+    const show = (el, on) => { if (el) el.classList.toggle('hidden', !on); };
+    show(DEID_R, viewMode === 'rendered');
+    show(DEID_RAW, viewMode === 'raw');
+    show(ORIG_R, viewMode === 'rendered');
+    show(ORIG_RAW, viewMode === 'raw');
+    show(EDIT_ORIG_R, viewMode === 'rendered');
+    show(EDIT_ORIG_RAW, viewMode === 'raw');
+    const btnR = document.getElementById('view-btn-rendered');
+    const btnRaw = document.getElementById('view-btn-raw');
+    if (btnR) btnR.classList.toggle('mdview-btn-active', viewMode === 'rendered');
+    if (btnRaw) btnRaw.classList.toggle('mdview-btn-active', viewMode === 'raw');
+    // Re-highlight tags in the active deid pane; re-run an in-progress search
+    // so the review state survives the toggle.
+    paintTags();
+    const box = document.getElementById('search-box');
+    if (box && box.value.length >= 2) highlightSearch();
+}
+// Initialize the toggle's visual state (rendered by default when available).
+setViewMode(viewMode);
 
 // --- Tabs ---
 // Tab buttons are rendered by the `tabs` component (ids tab-preview / tab-edit);
@@ -402,11 +465,11 @@ function scrollPaneToOffset(pane, offset) {
 }
 
 function syncOtherPane(activeMark) {
-    const inDeid = DEID_PRE && DEID_PRE.contains(activeMark);
-    const inOrig = ORIG_PRE && ORIG_PRE.contains(activeMark);
+    const inDeid = deidPane() && deidPane().contains(activeMark);
+    const inOrig = origPane() && origPane().contains(activeMark);
     if (!inDeid && !inOrig) return;
-    const srcPane = inDeid ? DEID_PRE : ORIG_PRE;
-    const dstPane = inDeid ? ORIG_PRE : DEID_PRE;
+    const srcPane = inDeid ? deidPane() : origPane();
+    const dstPane = inDeid ? origPane() : deidPane();
     if (!dstPane) return;
     const srcLen = srcPane.textContent.length;
     const dstLen = dstPane.textContent.length;
