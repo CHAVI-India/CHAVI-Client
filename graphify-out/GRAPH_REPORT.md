@@ -1,7 +1,7 @@
 # Graph Report - CHAVI-Client  (2026-12-10)
 
 ## Corpus Check
-- 725 files · ~1,543,303 words
+- 725 files · ~1,543,436 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 279 file(s) not represented in the graph (top: .doctree 152, .csv 69, (none) 24)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `12c072fb`
+- Built from commit: `9da3ef87`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -531,16 +531,16 @@
 10. `RemoteDICOMNode` - 83 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Current state (verified)` --references--> `PdfConversionMethod`  [INFERRED]
+  docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/models.py
+- `3.2 Seed migration `extractor/migrations/0042_seed_docling_conversion_method.py`` --references--> `PdfConversionMethod`  [INFERRED]
+  docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/models.py
+- `4. Implementation order` --references--> `extraction_job_detail()`  [INFERRED]
+  docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/views.py
 - `5.1 Automated (implemented)` --references--> `PdfConversionError`  [INFERRED]
   docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/services/pdf_converters.py
 - `Recommendation` --references--> `ClientConfiguration`  [INFERRED]
   docs/superpowers/plans/2026-10-17-deid-pipeline-test.md → extractor/models.py
-- `3.2 Seed migration `extractor/migrations/0042_seed_docling_conversion_method.py`` --references--> `PdfConversionMethod`  [INFERRED]
-  docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/models.py
-- `Current state (verified)` --references--> `PdfConversionMethod`  [INFERRED]
-  docs/plans/2026-12-10-docling-and-markdown-review-rendering.md → extractor/models.py
-- `Environment` --references--> `LookupEmbedding`  [INFERRED]
-  README.md → extractor/models.py
 
 ## Import Cycles
 - None detected.
@@ -1708,15 +1708,15 @@ Nodes (3): A(), et(), W()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Ei()` connect `url_policy.py` to `Li`, `Li`, `Patient`?**
-  _High betweenness centrality (0.051) - this node is a cross-community bridge._
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **Are the 85 inferred relationships involving `Patient` (e.g. with `PatientForm` and `UnifiedClinicalDataResource`) actually correct?**
   _`Patient` has 85 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `RFC-2046`, `Card (page)`, `403 (page)` to the rest of the system?**
   _39 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `xregexp.js` be split into smaller, more focused modules?**
   _Cohesion score 0.009259259259259259 - nodes in this community are weakly interconnected._
-- **Why does `l()` connect `c` to `z`, `jedison.js`, `draw`, `PatientAssessmentImportSerializer`, `EmbeddingIndexTests`, `is`?**
-  _High betweenness centrality (0.047) - this node is a cross-community bridge._
+- **Why does `Me()` connect `_e` to `n`, `jquery.min.js`, `LlmDeidEndToEndTests`, `EmbeddingIndexTests`?**
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Are the 82 inferred relationships involving `DICOMStudy` (e.g. with `DiagnosisUpdateView` and `ForeignKeyInitMixin`) actually correct?**
   _`DICOMStudy` has 82 INFERRED edges - model-reasoned connections that need verification._
 - **Should `extractor/tasks.py` be split into smaller, more focused modules?**
