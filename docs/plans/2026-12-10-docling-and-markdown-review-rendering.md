@@ -383,6 +383,19 @@ default PDF pipeline — layout, table structure, and both OCR engines
 lighter ONNX fallback). The method's description still notes that bare-metal
 installs download on first use.)
 
+**System libraries (learned from the first build):** the rapidocr prefetch
+imports `rapidocr` → `cv2` (OpenCV) during model validation, and the slim
+base image lacks OpenCV's X11/GL shared libraries — the build failed with
+`ImportError: libxcb.so.1: cannot open shared object file`. Fix: an apt
+layer (`libgl1 libglib2.0-0 libxcb1 libx11-6 libxext6 libxrender1`) added
+to *both* stages — the builder (so the prefetch can import cv2) and the
+runtime (the same import happens at runtime whenever Docling selects the
+rapidocr OCR engine for a scanned page; this also future-proofs the EasyOCR
+pixel-scrubbing path, which imports cv2 too). Verified against the dev
+host: `libxcb.so.1` is provided by the `libxcb1` package, and `ldd` on the
+cv2 native lib shows exactly this system-library set (the xcb sub-libs are
+bundled inside the OpenCV wheel, so apt only needs the bases).
+
 ### 3.4 requirements.txt
 
 Nothing to do: `docling==2.157.0` (+ `docling-core`, `docling-ibm-models`,

@@ -106,6 +106,23 @@ PY
 ENV MINERU_HOME=/opt/mineru-home
 RUN mineru-kit models download --tier basic
 
+# X11/GL system libraries required by OpenCV (`import cv2`). The docling model
+# prefetch below imports rapidocr -> cv2 during model validation, and the
+# runtime needs the same when Docling uses the rapidocr OCR engine. The
+# python:slim base image ships none of these; without them the import fails
+# with "libxcb.so.1: cannot open shared object file". libgl1/libglib2.0-0 are
+# also listed in the production stage's apt install.
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+        libgl1 \
+        libglib2.0-0 \
+        libxcb1 \
+        libx11-6 \
+        libxext6 \
+        libxrender1 \
+    && \
+    rm -rf /var/lib/apt/lists/*
+
 # Pre-download the Docling models (layout + TableFormer + OCR, ~0.5 GB) so
 # PDF conversion with Docling works offline at runtime. Same rationale as
 # the MinerU store above: the download happens once per build layer and the
@@ -129,12 +146,19 @@ RUN useradd -m -r appuser && \
 
 # Install system packages required by pytesseract / Presidio / pydicom
 # tesseract-ocr: OCR engine; poppler-utils: pdftoppm (pdf2image PDF→image rendering)
+# libgl1/libglib2.0-0/libxcb1/libx11-6/libxext6/libxrender1: OpenCV (cv2)
+# system libraries — needed by EasyOCR (deid pixel-scrubbing) and by Docling's
+# rapidocr OCR engine; without libxcb1 `import cv2` fails in the slim image.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
         tesseract-ocr \
         poppler-utils \
         libgl1 \
         libglib2.0-0 \
+        libxcb1 \
+        libx11-6 \
+        libxext6 \
+        libxrender1 \
     && \
     rm -rf /var/lib/apt/lists/*
 
