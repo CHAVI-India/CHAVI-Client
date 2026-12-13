@@ -65,7 +65,7 @@ django-celery-beat==2.9.0
 django-cleanup==9.0.0
 django-colorfield==0.14.0
 django-crispy-forms==2.7
-django-encrypted-model-fields==0.6.5
+django-encrypted-model-fields==1.2.0
 django-extensions==4.1
 django-import-export==4.4.7
 django-ordered-model==3.7.4
@@ -79,26 +79,26 @@ django_components==1.0.0
 djangorestframework==3.18.3
 djc_core==1.4.0
 doclang==0.11.0
-docling==2.157.0
+docling==2.158.0
 docling-core==2.110.0
 docling-ibm-models==4.0.5
-docling-parse==7.29.0
-docling-slim==2.157.0
+docling-parse==7.29.1
+docling-slim==2.158.0
 docopt==0.6.2
 docstring_parser==0.18.0
 docutils==0.22.4
-docvortex==0.8.3
+docvortex==0.8.8
 easyocr==1.7.2
 en_core_web_lg @ https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl#sha256=293e9547a655b25499198ab15a525b05b9407a75f10255e405e8c3854329ab63
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85
 et_xmlfile==2.0.0
 Faker==40.69.0
-fastapi==0.166.0
+fastapi==0.168.0
 fastapi_offline==1.7.7
 fido2==2.3.0
-filelock==4.4.2
+filelock==4.5.3
 filetype==1.2.0
-flatbuffers==25.12.19
+flatbuffers==26.12.11
 fonttools==4.69.1
 frozenlist==1.8.0
 fsspec==2026.9.0
@@ -118,8 +118,8 @@ httpcore2==2.18.1
 httpx==0.29.0
 httpx-retries==0.6.0
 httpx2==2.18.1
-huggingface_hub==2.6.0
-idna==3.21
+huggingface_hub==2.7.0
+idna==3.22
 ImageIO==2.38.2
 imagesize==2.0.1
 instructor==1.18.0
@@ -152,7 +152,7 @@ mathml2omml==0.0.2
 matplotlib==3.11.2
 mdurl==0.1.2
 metafile-render==0.4.2
-mineru==4.4.1
+mineru==4.4.6
 mineru-llama-cpp==0.2.3
 mineru-magika==1.0.3
 mineru_vl_utils==2.0.10
@@ -224,7 +224,7 @@ psycopg2-binary==2.9.13
 py-cpuinfo==9.0.0
 pyclipper==1.4.0
 pycparser==3.12
-pycryptodome==4.7.0
+pycryptodome==4.8.0
 pydantic==2.14.4
 pydantic-settings==2.16.4
 pydantic_core==2.50.5
@@ -258,7 +258,7 @@ qrcode==8.2
 RapidFuzz==3.14.7
 rapidocr==3.10.1
 referencing==0.37.0
-regex==2026.12.8
+regex==2026.12.10
 reportlab==5.1.3
 requests==2.34.2
 requests-file==3.0.1
@@ -285,10 +285,10 @@ shapely==2.2.0
 shellingham==1.5.4
 six==1.17.0
 slippers==0.6.3
-smart_open==10.0.3
+smart_open==10.0.4
 sniffio==1.3.1
 snowballstemmer==3.2.1
-soupsieve==4.1.4
+soupsieve==4.1.5
 spacy==3.8.21
 spacy-legacy==3.0.12
 spacy-loggers==1.0.5
@@ -314,7 +314,7 @@ terminaltables==3.1.10
 text-unidecode==1.3
 thinc==10.0.0
 threadpoolctl==3.8.0
-tifffile==2026.11.26
+tifffile==2026.12.12
 tinycss2==1.5.1
 tldextract==5.4.0
 tokenizers==0.23.3
@@ -325,7 +325,7 @@ torch==2.15.0
 torchvision==0.29.2
 tqdm==4.70.1
 tqdm-loggable==0.4.1
-transformers==5.27.0
+transformers==5.27.1
 tree-sitter==0.25.2
 tree-sitter-bash==0.25.1
 tree-sitter-c==0.24.2
@@ -362,7 +362,7 @@ tzdata==2026.6
 tzlocal==5.4.5
 ujson==6.1.0
 urllib3==2.8.0
-uv==0.13.13
+uv==0.13.15
 uvicorn==0.56.0
 vine==5.1.0
 wasabi==1.1.3
@@ -372,7 +372,7 @@ weasel==1.1.0
 webencodings==0.6.1
 websockets==17.4
 wrapt==2.5.2
-xlsxwriter==3.3.5
+xlsxwriter==3.3.6
 yarl==1.25.1
 ziafont==0.11
 ziamath==0.13
