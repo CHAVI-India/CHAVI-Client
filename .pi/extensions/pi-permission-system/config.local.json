@@ -1,0 +1,66 @@
+{
+  "permission": {
+    "path_write": {
+      "/dev/*": "allow",
+      "/tmp/*": "allow"
+    },
+    "bash": {
+      "cd /mnt/share/CHAVI-Client*": "allow",
+      "./venv/bin/graphify *": "allow",
+      "sed *": "allow",
+      "tail *": "allow",
+      "echo *": "allow",
+      "grep *": "allow",
+      "cat *": "allow",
+      "./venv/bin/python *": "allow",
+      "cut *": "allow",
+      "find *": "allow",
+      "timeout 300 ./venv/bin/python *": "allow",
+      "timeout 900 ./venv/bin/python *": "allow",
+      "cd /mnt/share/CHAVI-Client *": "allow",
+      "od *": "allow",
+      "timeout 1500 env DJANGO_SETTINGS_MODULE=chavi_client.test_settings_netstub ./venv/bin/python *": "allow"
+    },
+    "read": {
+      "/mnt/share/CHAVI-Client/extractor/services/*": "allow",
+      "/mnt/share/CHAVI-Client/extractor/*": "allow"
+    },
+    "web_search": {
+      "*": "allow"
+    },
+    "fetch_content": {
+      "*": "allow"
+    },
+    "get_search_content": {
+      "*": "allow"
+    },
+    "todo": {
+      "*": "allow"
+    },
+    "edit": {
+      "/mnt/share/CHAVI-Client/*": "allow"
+    },
+    "write": {
+      "/mnt/share/CHAVI-Client/*": "allow",
+      "/tmp/*": "allow"
+    },
+    "external_directory_read": {
+      "/home/santam/.cache/*": "allow",
+      "/home/santam/*": "allow",
+      "/opt/*": "allow"
+    },
+    "path_read": {
+      "/home/santam/.cache/*": "allow"
+    },
+    "external_directory": {
+      "/mnt/share/CHAVI-Client/venv/bin/*": "allow",
+      "/tmp/*": "allow"
+    },
+    "external_directory_write": {
+      "/tmp/*": "allow"
+    },
+    "path": {
+      "/tmp/*": "allow"
+    }
+  }
+}

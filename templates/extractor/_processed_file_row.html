@@ -33,6 +33,9 @@
                 {% if processed.ocr_applied %}
                     {% component "badge" style="accent" extra_class="ml-2" %}OCR{% endcomponent %}
                 {% endif %}
+                {% if processed.structured_file_path %}
+                    <span class="ml-2 text-gray-500" title="Lossless structured JSON sidecar available for this version">JSON</span>
+                {% endif %}
                 {% if deid_enabled %}
                     {% if processed.deidentified %}
                         {% if processed.deid_review_pending %}

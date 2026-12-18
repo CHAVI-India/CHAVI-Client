@@ -10,8 +10,7 @@
     {% component "page_header" title="File Details" icon="fas fa-file-alt" subtitle=subtitle_text back_url=list_url back_text="Back to List" %}
         {% fill "actions" %}
             {% if perms.extractor.change_fileupload %}
-            {% if file_upload.processing_status == 'pending' or file_upload.processing_status == 'failed' %}
-            {% if file_upload.file_type != 'csv' %}
+            {% if file_upload.processing_status != 'processing' and file_upload.file_type != 'csv' %}
             <form method="post" action="{% url 'extractor:file_upload_process' file_upload.id %}" class="inline-flex items-center gap-2">
                 {% csrf_token %}
                 {% if file_upload.file_type == 'pdf' and conversion_methods %}
@@ -25,8 +24,10 @@
                     {% endfor %}
                 </select>
                 {% endif %}
-                {% component "button" style="primary" type="submit" icon="fas fa-cogs" %}Process File{% endcomponent %}
+                {% component "button" style="primary" type="submit" icon="fas fa-cogs" %}{% if file_upload.processing_status == 'completed' %}Reprocess{% else %}Process File{% endif %}{% endcomponent %}
             </form>
+            {% if file_upload.processing_status == 'completed' and file_upload.file_type == 'pdf' %}
+            <p class="text-xs text-gray-500 mt-1">Reprocessing runs the selected engine and stores a new version; earlier versions stay available below for side-by-side comparison.</p>
             {% endif %}
             {% endif %}
             {% endif %}

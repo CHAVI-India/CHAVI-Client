@@ -13,6 +13,77 @@ The extractor app provides a wizard-based interface for configuring LLM-powered 
 
 ## Completed Features
 
+### 0. PDF Conversion Method Registry (multi-engine)
+
+**Purpose:** Selectable PDF -> Markdown engines, chosen per upload and stored in
+the DB (`PdfConversionMethod`), so the same file can be reprocessed with a
+different engine (a new versioned output per engine, kept side by side for
+comparison).
+
+**Engines** (`extractor/services/pdf_converters.py`, registry):
+- `markitdown` — fast text-layer extraction (built-in default); text-only,
+  no structured sidecar
+- `mineru_basic` / `mineru_standard` — MinerU layout models (tier in row
+  config; `parse_mode`, `image_analysis` also configurable)
+- `docling` — Docling layout + TableFormer V1 + OCR (data-preserving
+  default)
+- `docling_v2` — Docling with TableFormer V2 (opt-in: on the regression
+  fixtures it currently drops merged top-header bands)
+- `pymupdf` — PyMuPDF via pymupdf4llm; no model weights, fully offline
+  (config: `use_ocr`, `table_output`)
+
+**Docling pipeline options** (per method-row `config`, applied in
+`_docling_pipeline_options`): TableFormer `tableformer: v1|v2` (default
+v1 — v2 drops the merged header band of a two-level table on the bundled
+fixtures), `do_cell_matching` (default true), `do_table_structure`
+(default true), `heading_hierarchy` (default **true** — infers heading
+levels from bookmarks/numbering/style so the markdown carries a section
+hierarchy for human review and LLM section awareness).
+
+**Uniform table representation:** every engine's output passes through
+`pdf_converters.postprocess_markdown()` — HTML table cells are normalized
+(in-cell newlines become `<br>` so a cell never re-reads as a new row) and a
+per-document table fidelity report is produced. Degraded structure (uneven
+pipe rows, stray/mismatched table tags) sets the version's
+`processing_warning='table_degraded'` and an operator-facing detail, instead
+of silently flowing into deid/LLM extraction. Tables are carried as HTML
+`<table>` blocks (with `colspan`/`rowspan`) so merged/nested structure
+survives for the review UI (already allow-listed in markdown_render).
+
+**Structured JSON sidecars:** every engine with a lossless structured form
+persists it next to the markdown (`<upload_id>.json` in the versioned
+directory, recorded on `ProcessedText.structured_file_path` — migration
+0044): Docling → `DoclingDocument` dict, MinerU → middle JSON, PyMuPDF →
+layout JSON (parsed once, both artifacts from the same `ParsedDocument`).
+MarkItDown produces none. A "JSON" marker appears on version rows that have
+one.
+
+**Uniform table representation:** every engine's output passes through
+`pdf_converters.postprocess_markdown()` — HTML table cells are normalized
+(in-cell newlines become `<br>` so a cell never re-reads as a new row) and a
+per-document table fidelity report is produced. Degraded structure (uneven
+pipe rows, stray/mismatched table tags) sets the version's
+`processing_warning='table_degraded'` and an operator-facing detail, instead
+of silently flowing into deid/LLM extraction. Tables are carried as HTML
+`<table>` blocks (with `colspan`/`rowspan`) so merged/nested structure
+survives for the review UI (already allow-listed in markdown_render).
+
+**Regression fixtures:** `extractor/services/table_fixtures.py` generates nine
+complex-table PDFs (merged two-level headers, vertical rowspans, multi-line
+cells, nested tables, empty/irregular rows, cross-page tables, narrative +
+numeric mix, borderless grids, and Crystal-Reports 'Key : value' label-value
+rows with four colon-placement variants). `ScenarioRegressionTests`
+(asserts ground-truth cell survival for every installed engine, plus the
+calibrated per-engine structure expectations and the label-value pairing
+checker — see its docstring for the measured behaviour per engine).
+
+**UI:** the file detail page now always offers the engine picker for PDFs
+(pending/failed/completed), with "Reprocess" creating a new version; the
+processed-files list shows version + engine per row for comparison.
+
+Migrations: 0040 (schema), 0041 (built-in methods), 0042 (docling seed),
+0043 (pymupdf seed), 0044 (structured_file_path), 0045 (docling_v2 seed).
+
 ### 1. File Upload & Processing System
 
 **Purpose:** Upload and process documents (PDF, CSV, Excel) for LLM-powered data extraction.

@@ -517,7 +517,9 @@ class ProcessedText(models.Model):
     This model stores information about processed file from an uploaded text file.
     '''
     file_upload = models.ForeignKey(FileUpload, on_delete=models.CASCADE)
-    processed_file_path = models.CharField(max_length = 512, null=True, blank=True)
+    processed_file_path = models.CharField(max_length=512, null=True, blank=True)
+    structured_file_path = models.CharField(max_length=512, null=True, blank=True,
+        help_text="Lossless structured sidecar (DoclingDocument / MinerU middle JSON / PyMuPDF layout JSON) saved alongside processed_file_path when the conversion engine produces one; null for text-only engines such as MarkItDown.")
     processed_by_user = models.ForeignKey('auth.User', on_delete=models.CASCADE, null=True, blank=True, help_text="The user who processed this file.")
     source_sheet = models.CharField(max_length=255, blank=True, help_text="Worksheet name when derived from an Excel workbook; 'row-NNNN' for CSV row documents.")
     patient_id = models.ForeignKey('client_app.Patient', null=True, blank=True, on_delete=models.SET_NULL, related_name='processed_texts', help_text="Patient this document belongs to. Set per-row for CSV row documents (exact match on the patient-id column); falls back to the upload's patient for whole-file documents.")

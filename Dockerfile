@@ -128,13 +128,15 @@ RUN apt-get update && \
 # the MinerU store above: the download happens once per build layer and the
 # runtime image only receives finished files. The runtime sets
 # DOCLING_CACHE_DIR to this directory so the default Docling pipeline
-# (layout + TableFormer table structure + OCR) finds the weights instead of
-# downloading them on first use. To slim the image, delete this block and
-# the matching COPY/ENV in the production stage — the Docling option then
-# needs a one-time model download on the server
-# (`docling-tools models download layout tableformer rapidocr easyocr`).
+# (layout + TableFormer V1 table structure + OCR) finds the weights instead
+# of downloading them on first use. tableformerv2 is pre-seeded too so the
+# opt-in 'docling_v2' method row also works offline. To slim the image,
+# delete this block and the matching COPY/ENV in the production stage — the
+# Docling option then needs a one-time model download on the server
+# (`docling-tools models download layout tableformer tableformerv2 rapidocr
+# easyocr`).
 ENV DOCLING_CACHE_DIR=/opt/docling-cache
-RUN docling-tools models download layout tableformer rapidocr easyocr \
+RUN docling-tools models download layout tableformer tableformerv2 rapidocr easyocr \
     -o /opt/docling-cache/models
 
 # Stage 2: Production stage
@@ -176,6 +178,11 @@ COPY --from=builder --chown=appuser:appuser /opt/easyocr-model /opt/easyocr-mode
 
 # MinerU model store seeded in the builder stage; MINERU_HOME points here so
 # the "basic" tier PDF conversion never attempts a runtime model download.
+# Only 'basic' is pre-seeded: the opt-in 'mineru_standard' row's bundle
+# (VLM included, several GB) downloads on first use where MINERU_HOME is
+# writable — pre-seed it by adding `mineru-kit models download --tier
+# standard` to the builder stage if standard-tier conversion is a regular
+# part of your workflow.
 COPY --from=builder --chown=appuser:appuser /opt/mineru-home /opt/mineru-home
 ENV MINERU_HOME=/opt/mineru-home
 # MinerU's small-model backend: 'onnx' (default) runs the basic tier on CPU,

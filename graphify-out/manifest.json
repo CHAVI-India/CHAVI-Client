@@ -1464,9 +1464,9 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "extractor/models.py": {
-    "mtime": 1796843622.382869,
-    "seen": 1796843635.7428217,
-    "ast_hash": "937e069ab076d70d6cb190f0f40c75ea",
+    "mtime": 1797536367.5458932,
+    "seen": 1797537619.6376166,
+    "ast_hash": "c1b1d600d2ac5c73cdc50016d602c6aa",
     "semantic_hash": ""
   },
   "extractor/scripts/deid_meddeid_ab.py": {
@@ -1512,9 +1512,9 @@
     "semantic_hash": "f5e14ed567d5b438b67e779c9f6489dc"
   },
   "extractor/services/file_processor.py": {
-    "mtime": 1796843622.382869,
-    "seen": 1796843635.7428303,
-    "ast_hash": "6d17ddf247df4ff32f873f42c5adfd4b",
+    "mtime": 1797536337.3497956,
+    "seen": 1797537619.6376255,
+    "ast_hash": "6b0874c0ba6b908c290d4d6b315c768b",
     "semantic_hash": ""
   },
   "extractor/services/instructor_extractor.py": {
@@ -1674,10 +1674,10 @@
     "semantic_hash": "e191877dd2edda890ac9cb620dee03c4"
   },
   "extractor/PROGRESS.md": {
-    "mtime": 1791897543.3774753,
-    "seen": 1796843635.7434661,
-    "ast_hash": "7f932c444ed3cad9ea2b971b2896ba34",
-    "semantic_hash": "7f932c444ed3cad9ea2b971b2896ba34"
+    "mtime": 1797537314.5370538,
+    "seen": 1797537619.6382992,
+    "ast_hash": "92cf8a37ea3f6630708bfb9d4ccf1007",
+    "semantic_hash": ""
   },
   "extractor/data/indian_locations.txt": {
     "mtime": 1790693935.5325725,
@@ -2286,9 +2286,9 @@
     "semantic_hash": ""
   },
   "templates/extractor/file_upload_detail.html": {
-    "mtime": 1796843622.4668694,
-    "seen": 1796843635.7435725,
-    "ast_hash": "e9cd01346fb2ed1ee6ee9fe192222e9b",
+    "mtime": 1797528249.1593618,
+    "seen": 1797532958.3671608,
+    "ast_hash": "bf002f37342d1caf7c073f8c36921723",
     "semantic_hash": ""
   },
   "templates/extractor/file_upload_list.html": {
@@ -6450,9 +6450,9 @@
     "semantic_hash": ""
   },
   "requirements.txt": {
-    "mtime": 1797169552.7591972,
-    "seen": 1797169558.5046897,
-    "ast_hash": "e420529104de7f3f263f920eaa79e15f",
+    "mtime": 1797519932.6872637,
+    "seen": 1797532958.3670478,
+    "ast_hash": "0adf9b3524a84b44b7d51ebca834eab5",
     "semantic_hash": ""
   },
   "scripts/README.md": {
@@ -6870,9 +6870,9 @@
     "semantic_hash": ""
   },
   "templates/extractor/_processed_file_row.html": {
-    "mtime": 1796843622.4668694,
-    "seen": 1796843635.7435615,
-    "ast_hash": "caf114f37cdc356dde6129c56ea80e91",
+    "mtime": 1797536425.4700806,
+    "seen": 1797537619.6383996,
+    "ast_hash": "e709ff2d11f3f6a15c1b65671f1d5a72",
     "semantic_hash": ""
   },
   "docs/_build/_static/basic.css": {
@@ -7254,9 +7254,9 @@
     "semantic_hash": ""
   },
   "extractor/services/pdf_converters.py": {
-    "mtime": 1796847656.2318125,
-    "seen": 1796868122.0837197,
-    "ast_hash": "a3a91e56d1b570ad59c384ee4fa37129",
+    "mtime": 1797537443.3735135,
+    "seen": 1797537619.637633,
+    "ast_hash": "6fbcec2c56af73263f0f817b35e17685",
     "semantic_hash": ""
   },
   "extractor/migrations/0042_seed_docling_conversion_method.py": {
@@ -7278,9 +7278,9 @@
     "semantic_hash": ""
   },
   "extractor/tests_pdf_converters.py": {
-    "mtime": 1796848358.419376,
-    "seen": 1796868122.083735,
-    "ast_hash": "a4a66ecc74ddd0853b8b04d91d3551cb",
+    "mtime": 1797537406.4613817,
+    "seen": 1797537619.6376476,
+    "ast_hash": "ea18427ee00bbf0240f39a744f89708e",
     "semantic_hash": ""
   },
   "static/extractor/markdown_view.css": {
@@ -7311,6 +7311,36 @@
     "mtime": 1796868163.8136585,
     "seen": 1796868593.115463,
     "ast_hash": "27a42c85b0c7f320aa19094dbd2b9f01",
+    "semantic_hash": ""
+  },
+  ".pi/extensions/pi-permission-system/config.local.json": {
+    "mtime": 1797531379.4193985,
+    "seen": 1797532958.3658593,
+    "ast_hash": "7dcd8a66c5125b4397d844b7b004d33b",
+    "semantic_hash": ""
+  },
+  "extractor/migrations/0043_seed_pymupdf_conversion_method.py": {
+    "mtime": 1797528189.4312155,
+    "seen": 1797532958.366265,
+    "ast_hash": "9cb128fd8fb463e2cbe8a33bd810c8b9",
+    "semantic_hash": ""
+  },
+  "extractor/services/table_fixtures.py": {
+    "mtime": 1797531497.3636997,
+    "seen": 1797532958.3662965,
+    "ast_hash": "855bab49ade49bf7b4ab42b969832c99",
+    "semantic_hash": ""
+  },
+  "extractor/migrations/0044_structured_file_path.py": {
+    "mtime": 1797536383.6859455,
+    "seen": 1797537619.6376123,
+    "ast_hash": "1755e369c24455009dcad8c573378b4a",
+    "semantic_hash": ""
+  },
+  "extractor/migrations/0045_seed_docling_v2_conversion_method.py": {
+    "mtime": 1797536413.4260416,
+    "seen": 1797537619.637614,
+    "ast_hash": "f59df2e4827b139b72f5b9fe1f16e0e4",
     "semantic_hash": ""
   }
 }

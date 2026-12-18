@@ -160,11 +160,23 @@ class FileProcessorService:
             # Convert PDF to Markdown via the selected engine. Migrations
             # 0040/0041 guarantee method rows exist, but a manually purged
             # DB should still degrade to the built-in engine, not fail.
+            # All engines pass through the uniform table post-processor
+            # (extractor.services.pdf_converters.postprocess_markdown), which
+            # normalizes table cells and reports structural problems so
+            # degraded tables are flagged instead of silently flowing into
+            # deid and LLM extraction.
+            table_report = {'issues': [], 'degraded': False}
+            structured_json = None
             try:
                 if chosen is None:
-                    text_content = pdf_converters.convert_with_markitdown(pdf_path, None)
+                    out = pdf_converters.convert_with_markitdown(pdf_path, None)
+                    text_content, table_report = (
+                        pdf_converters.postprocess_markdown(out.markdown))
+                    structured_json = out.structured_json
                 else:
-                    text_content = pdf_converters.convert_pdf(pdf_path, chosen)
+                    text_content, table_report = (
+                        pdf_converters.convert_pdf_with_report(pdf_path, chosen))
+                    structured_json = table_report.get('structured_json')
             except pdf_converters.PdfConversionError as e:
                 result['errors'].append(str(e))
                 log.error(f"PDF conversion failed for upload {file_upload.id}: {e}")
@@ -181,17 +193,41 @@ class FileProcessorService:
             with open(output_path, 'w', encoding='utf-8') as f:
                 f.write(text_content)
 
+            # Structured (lossless) sidecar, when the engine produced one.
+            # Saved next to the markdown in the same versioned directory so
+            # machines can consume the table/cell semantics markdown cannot
+            # fully carry. MarkItDown has none (structured_json is None).
+            structured_relative_path = None
+            if structured_json:
+                structured_path = output_dir / f"{file_upload.id}.json"
+                with open(structured_path, 'w', encoding='utf-8') as f:
+                    f.write(structured_json)
+                structured_relative_path = os.path.relpath(
+                    structured_path, settings.MEDIA_ROOT)
+
             # Usable-text gate: empty or near-empty conversion is flagged, not silently accepted
             warning = ''
             if len(text_content.strip()) == 0:
                 warning = 'no_text'
             elif page_count > 0 and len(text_content.strip()) < page_count * 10:
                 warning = 'low_text'
+            elif table_report.get('degraded'):
+                # Table structure cannot be trusted (uneven pipe rows, stray
+                # tags...). Stored on the version so reviewers can tell a
+                # structurally-suspect conversion apart at a glance.
+                warning = 'table_degraded'
+            if table_report.get('degraded'):
+                details = '; '.join(table_report.get('issues', [])[:2])
+                result['warnings'].append(
+                    f"Table structure check flagged this version "
+                    f"({len(table_report.get('issues', []))} issue(s)): {details}"
+                )
 
             relative_path = os.path.relpath(output_path, settings.MEDIA_ROOT)
             processed_text = ProcessedText.objects.create(
                 file_upload=file_upload,
                 processed_file_path=relative_path,
+                structured_file_path=structured_relative_path,
                 processed_by_user=user,
                 content_length=len(text_content.strip()),
                 processing_warning=warning,
