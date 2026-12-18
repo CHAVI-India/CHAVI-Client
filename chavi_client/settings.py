@@ -800,6 +800,48 @@ CACHES = {
 FIELD_ENCRYPTION_KEY = os.environ.get('DJANGO_FIELD_ENCRYPTION_KEY', 'FUXVBYgTzPS0fYQt_3mzVIart6sHxGiiANCIFnfK0T8=')
 
 
+# --- Model store (shared local model weights) --------------------------------
+# Every model this app runs locally (EasyOCR, MinerU, Docling, and the
+# HuggingFace NER + embedding models) reads its weights from ONE shared
+# store, so all Django workers, Celery workers and the beat process see
+# the same files — downloaded once (manage.py prefetch_models) and never
+# re-downloaded per container, per worker or per process. The Docker
+# image ships no weights: bind-mount ./model-store at /app/model-store in
+# docker-compose (see docker_install/example_docker-compose.yml).
+#
+# CHAVI_MODEL_STORE          base dir (default: /app/model-store inside the
+#                            container, ~/.chavi-model-store in dev)
+#   /easyocr   EasyOCR weights          (DEID_EASYOCR_MODEL_STORE)
+#   /mineru    MinerU model store       (MINERU_HOME)
+#   /docling   Docling model cache      (DOCLING_CACHE_DIR)
+#   /hf        HuggingFace hub cache    (HF_HOME — NER + embedding models,
+#                            incl. OpenMed, all land here)
+# An optional HF_TOKEN in .env is used by every HuggingFace download
+# (blank = anonymous, as before). Per-config tokens (deid hf_token,
+# embedding api_key) still override it where set.
+_IN_CONTAINER = os.path.exists('/.dockerenv')
+CHAVI_MODEL_STORE = Path(os.environ.get(
+    'CHAVI_MODEL_STORE',
+    '/app/model-store' if _IN_CONTAINER else str(Path.home() / '.chavi-model-store'),
+))
+
+# Derived store dirs. Explicit env vars win (deployments that already pin
+# one of these keep their value); otherwise the env var is set for this
+# process so in-process libraries and subprocess CLIs (mineru-kit,
+# docling-tools) resolve the shared store identically.
+def _setdefault_model_env(name, value):
+    os.environ.setdefault(name, str(value))
+
+MINERU_HOME_DIR = Path(os.environ.get(
+    'MINERU_HOME', str(CHAVI_MODEL_STORE / 'mineru')))
+DOCLING_CACHE_DIR = Path(os.environ.get(
+    'DOCLING_CACHE_DIR', str(CHAVI_MODEL_STORE / 'docling')))
+HF_HOME_DIR = Path(os.environ.get(
+    'HF_HOME', str(CHAVI_MODEL_STORE / 'hf')))
+_setdefault_model_env('MINERU_HOME', MINERU_HOME_DIR)
+_setdefault_model_env('DOCLING_CACHE_DIR', DOCLING_CACHE_DIR)
+_setdefault_model_env('HF_HOME', HF_HOME_DIR)
+
 # Deidentification Settings
 DEID_SKIP_PIXEL_SCRUB_MODALITIES = {'MR', 'RTIMAGE', 'RTPLAN', 'RTDOSE', 'RTSTRUCT', 'REG'}
 DEID_LOG_PIXEL_REDACTION_BBOXES = True
@@ -812,14 +854,14 @@ DEID_SUB_BATCH_SIZE = 50
 # so keep it installed even when easyocr is the engine.
 # Pixel scrubbing redacts ALL text the OCR detects — no NER/PII detection.
 DEID_PIXEL_OCR_ENGINE = "easyocr"
-# Pre-seeded EasyOCR model dir (keeps the weight download off the box at
-# runtime). Defaults to the on-prem location the Docker image bakes models
-# into (/opt/easyocr-model — see Dockerfile); override via env to seed
-# elsewhere, e.g. local (non-container) dev: point it at a dir containing
-# craft_mlt_25k.pth + english_g2.pth (flat layout): python
-# scripts/seed_easyocr_models.py <dir>.
+# EasyOCR weight dir (keeps the weight download off the box at runtime).
+# Defaults to the shared model store (CHAVI_MODEL_STORE/easyocr — see above);
+# override via env for legacy layouts, e.g. the old baked image path
+# /opt/easyocr-model. Seed a dir (flat: craft_mlt_25k.pth + english_g2.pth)
+# with `python manage.py prefetch_models` or `python
+# scripts/seed_easyocr_models.py <dir>`.
 DEID_EASYOCR_MODEL_STORE = os.environ.get(
-    'DEID_EASYOCR_MODEL_STORE', '/opt/easyocr-model'
+    'DEID_EASYOCR_MODEL_STORE', str(CHAVI_MODEL_STORE / 'easyocr')
 )
 # Torch CPU-thread cap while EasyOCR runs without a GPU (the worker
 # auto-detects CUDA and uses the GPU when the container can see one —

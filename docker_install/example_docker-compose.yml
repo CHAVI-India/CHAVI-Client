@@ -80,6 +80,14 @@ services:
       - ./media:/app/media
       - ./static:/app/static
       - ./logs:/app/logs
+      # Shared model store (EasyOCR/MinerU/Docling/HF NER + embeddings).
+      # Populated on-demand: each Celery worker prepares its own scoped
+      # subset at startup (CHAVI_MODEL_SCOPE), or set CHAVI_PREFETCH_ON_BOOT=1
+      # to have this container pre-warm the full store at deploy. Must
+      # exist on the host (create it before first start; the container runs
+      # as uid 1000 — on a Linux host `mkdir -p model-store` as a normal
+      # user is usually enough).
+      - ./model-store:/app/model-store
       # DICOM archive (optional — same mount path as the worker; needed for
       # the location write-probe and the "Test location" button. Uncomment
       # together with one of the chaviclient_archive definitions in the
@@ -110,10 +118,18 @@ services:
       - ./media:/app/media
       - ./static:/app/static
       - ./logs:/app/logs
+      # Shared model store — see the same mount in chaviclient-django.
+      - ./model-store:/app/model-store
       # DICOM archive (optional — uncomment together with one of the
       # chaviclient_archive definitions in the top-level volumes: section):
       # - chaviclient_archive:/archive/dicom
     command: ["celery", "-A", "chavi_client", "worker", "-l", "info", "-Q", "default", "--concurrency=2"]
+    # On-demand model preparation at worker start (before any task runs):
+    # 'conversion' = EasyOCR + the docling/mineru engines that are enabled
+    # in the conversion-method catalog. A deployment that only uses
+    # markitdown/pymupdf downloads nothing.
+    environment:
+      - CHAVI_MODEL_SCOPE=conversion
     # Retrieval/ZIP jobs: CPU-moderate, memory-hungry for large studies.
     cpus: 2
     mem_limit: 8g
@@ -152,12 +168,19 @@ services:
       - ./media:/app/media
       - ./static:/app/static
       - ./logs:/app/logs
+      # Shared model store — see the same mount in chaviclient-django.
+      - ./model-store:/app/model-store
       # DICOM archive (optional — same mount path as the other workers;
       # de-archival restore runs in-process inside deid tasks, so this
       # worker needs it too. Uncomment together with one of the
       # chaviclient_archive definitions in the top-level volumes: section):
       # - chaviclient_archive:/archive/dicom
     command: ["celery", "-A", "chavi_client", "worker", "-l", "info", "-Q", "deid", "--concurrency=1"]
+    # On-demand model preparation at worker start (before any task runs):
+    # 'deid' = EasyOCR + the NER model (the OpenMed PII model downloads on
+    # first use into the same shared HF cache).
+    environment:
+      - CHAVI_MODEL_SCOPE=deid
     # Biggest caps in the stack: one study at a time, but each study OCRs
     # every non-skipped image and decompresses JPEG-2000 to raw pixels.
     # With the GPU reservation below the OCR runs on the GPU; without it
@@ -247,6 +270,11 @@ volumes:
   chaviclient_postgres_data:
   chaviclient_app_data:
   chaviclient_rabbitmq_data:
+
+  # NOTE: the model store is a HOST bind mount (./model-store), not a named
+  # volume — create it before the first `docker compose up` (see the
+  # chaviclient-django service comment). It holds every locally-run model
+  # and is shared by all app containers, so back it up like patient data.
 
   # --- DICOM archive storage (optional) -------------------------------------
   # Uncomment ONE of the two chaviclient_archive definitions below, fill in

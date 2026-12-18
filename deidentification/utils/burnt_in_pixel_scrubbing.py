@@ -48,11 +48,12 @@ def _get_ocr():
     if engine == 'easyocr':
         try:
             from deidentification.utils.ocr_engines import EasyOCROCR
-            # Weights are served from the on-prem model store configured in
-            # settings (DEID_EASYOCR_MODEL_STORE, default /opt/easyocr-model,
-            # baked into the Docker image). Any EasyOCR failure — e.g. store
-            # missing on an offline box — falls back to Tesseract, so deid
-            # jobs keep running instead of failing the series.
+            # Weights are served from the shared model store configured in
+            # settings (DEID_EASYOCR_MODEL_STORE, default
+            # CHAVI_MODEL_STORE/easyocr — see chavi_client/settings.py).
+            # Any EasyOCR failure — e.g. store missing on an offline box —
+            # falls back to Tesseract, so deid jobs keep running instead of
+            # failing the series.
             # Device auto-detects: CUDA when the container can see the GPU
             # (compose GPU reservation + nvidia-container-toolkit), else
             # CPU with a capped torch thread count.

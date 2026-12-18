@@ -111,9 +111,11 @@ def convert_with_mineru(pdf_path, method) -> ConversionOutput:
     add a VLM for tables/formulas/complex regions — they run on CPU too
     (bundled llama.cpp) but are the slow tiers, and want a GPU for
     practical use. parse_mode ('auto'|'txt'|'ocr') and image_analysis
-    are configurable in the row's config. Model weights live in
-    MINERU_HOME (default ~/.mineru) and are seeded into the Docker
-    image; on a bare install they download from HuggingFace on first use.
+    are configurable in the row's config. Model weights live in the
+    shared model store (MINERU_HOME, default CHAVI_MODEL_STORE/mineru —
+    see chavi_client/settings.py) and are prepared by
+    `manage.py prefetch_models`; on a bare install they download from
+    HuggingFace on first use.
 
     Returns the markdown plus the MinerU middle JSON (the lossless
     structured intermediate) as structured_json.
@@ -134,9 +136,9 @@ def convert_with_mineru(pdf_path, method) -> ConversionOutput:
         raise PdfConversionError(
             f"MinerU (tier={tier}) failed to parse the PDF: {e}. "
             "Check the server log for details; the model weights live in "
-            "MINERU_HOME (seeded into the Docker image) — if they are "
-            "missing, re-run the model download step (e.g. "
-            f"`mineru-kit models download --tier {tier}`). Falling back to "
+            "the shared model store (MINERU_HOME) — if they are missing, "
+            "run `python manage.py prefetch_models` (add 'standard' to "
+            f"CHAVI_MINERU_TIERS for the standard tier). Falling back to "
             "MarkItDown may work for text-layer PDFs."
         ) from e
     return ConversionOutput(result.markdown(), result.to_json())
@@ -214,24 +216,29 @@ def _docling_converter(config=None):
 def convert_with_docling(pdf_path, method) -> ConversionOutput:
     """Docling (IBM): layout model + TableFormer table structure + OCR.
 
-    Output is Markdown; simple tables come out as pipe tables, tables with
-    merged cells are flattened (Docling behaviour) — both render correctly
-    in the review views. The DoclingDocument is also exported as lossless
-    JSON (structured_json) for machine consumers. Layout/table/OCR models
-    download to ~/.cache/docling on first use (prefetch: `docling-tools
-    models download`; the cache dir is overridable via DOCLING_CACHE_DIR,
-    which the Docker image sets to the pre-seeded store).
+    Output is Markdown with HTML <table> blocks; simple tables come out
+    as pipe tables. Merged-cell handling depends on the table model
+    (config {'tableformer': 'v1' | 'v2'}): V1 (default) preserves merged
+    bands but duplicates spanned values; V2 is cleaner but currently drops
+    merged top-header bands on the regression fixtures (see the seeded
+    'docling_v2' method row). The DoclingDocument is also exported as
+    lossless JSON (structured_json) for machine consumers. Layout/table/
+    OCR models live in the shared model store (DOCLING_CACHE_DIR, default
+    CHAVI_MODEL_STORE/docling — see chavi_client/settings.py) and are
+    prepared by `manage.py prefetch_models`; on a bare install they
+    download on first use. An optional HF_TOKEN in the environment is
+    used for the download (blank = anonymous).
     """
     converter = _docling_converter(getattr(method, 'config', None))
     try:
         result = converter.convert(str(pdf_path))
     except Exception as e:
         raise PdfConversionError(
-            f"Docling failed to parse the PDF: {e}. The models download to "
-            "~/.cache/docling on first use (prefetch with `docling-tools "
-            "models download`); in Docker they are pre-seeded and "
-            "DOCLING_CACHE_DIR points at the store. Check the server log "
-            "for details."
+            f"Docling failed to parse the PDF: {e}. The models live in "
+            "the shared model store (DOCLING_CACHE_DIR) — if they are "
+            "missing, run `python manage.py prefetch_models` (an optional "
+            "HF_TOKEN in the environment is used for the HuggingFace "
+            "download). Check the server log for details."
         ) from e
     doc = result.document
     markdown = doc.export_to_markdown()

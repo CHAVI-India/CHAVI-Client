@@ -45,6 +45,49 @@ RABBITMQ_DEFAULT_PASS=chavipassword
 RABBITMQ_DEFAULT_VHOST=chavi_vhost
 ```
 
+### Model store (model weights)
+
+No model weights are baked into the image. Every locally-run model — EasyOCR,
+MinerU, Docling, and the HuggingFace NER + embedding models — lives in a single
+shared **model store** that all app containers bind-mount from the host at
+`./model-store` → `/app/model-store` (the `CHAVI_MODEL_STORE` env var).
+
+- **On-demand, per-worker**: models are NOT all downloaded up front. Each
+  Celery worker prepares only its own scoped subset at startup (before any
+  task runs) via `CHAVI_MODEL_SCOPE` (set per service in the compose file):
+  the default queue gets `conversion` (EasyOCR + the docling/mineru engines
+  that are **enabled** in the conversion-method catalog), the deid queue gets
+  `deid` (EasyOCR + the NER model). A deployment that only uses
+  markitdown/pymupdf downloads nothing at all; nothing unused is ever
+  fetched, and no worker ever re-downloads a model another already fetched.
+  Because the download happens at worker start — not inside a task — no
+  patient's job ever waits on it, and a network failure shows up in the
+  worker log, not mid-batch. If the download fails, the app still boots and
+  only the affected engine reports an actionable error on first use.
+- **Pre-warm instead (optional)**: set `CHAVI_PREFETCH_ON_BOOT=1` in `.env`
+  and the Django entrypoint runs `manage.py prefetch_models` (full store)
+  at deploy, so the workers find it already ready. Useful before the first
+  patient document on a fresh install.
+- **Create the host dir first**: `mkdir -p model-store` (the container runs as
+  uid 1000, so a normal-user-owned dir is writable; on a locked-down host,
+  `chown 1000:1000 model-store`).
+- **HuggingFace token (optional)**: set `HF_TOKEN` once in `.env` and it is used
+  by every HuggingFace download (NER, embeddings, Docling, MinerU). Leave blank
+  for the public models used by default. Per-config tokens in the UI (deid "HF
+  token", embedding "API key") still take precedence where set.
+- **MinerU tiers**: only `basic` is prepared by default. To also prepare the
+  opt-in `standard` tier (multi-GB VLM bundle), set `CHAVI_MINERU_TIERS=
+  basic,standard` in `.env` (and keep the `mineru_standard` method enabled in
+  the conversion-method catalog).
+
+You can (re)run or pre-warm the download any time from any app container with:
+
+```bash
+docker compose exec chaviclient-django python manage.py prefetch_models
+# ...or just one scope, e.g. only the deid models:
+docker compose exec chaviclient-django python manage.py prefetch_models --scope deid
+```
+
 ### GPU Acceleration (Optional)
 
 Lookup-table embeddings (semantic search) are computed by the Celery worker and

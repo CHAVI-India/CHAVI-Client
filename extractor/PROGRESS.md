@@ -58,16 +58,6 @@ layout JSON (parsed once, both artifacts from the same `ParsedDocument`).
 MarkItDown produces none. A "JSON" marker appears on version rows that have
 one.
 
-**Uniform table representation:** every engine's output passes through
-`pdf_converters.postprocess_markdown()` — HTML table cells are normalized
-(in-cell newlines become `<br>` so a cell never re-reads as a new row) and a
-per-document table fidelity report is produced. Degraded structure (uneven
-pipe rows, stray/mismatched table tags) sets the version's
-`processing_warning='table_degraded'` and an operator-facing detail, instead
-of silently flowing into deid/LLM extraction. Tables are carried as HTML
-`<table>` blocks (with `colspan`/`rowspan`) so merged/nested structure
-survives for the review UI (already allow-listed in markdown_render).
-
 **Regression fixtures:** `extractor/services/table_fixtures.py` generates nine
 complex-table PDFs (merged two-level headers, vertical rowspans, multi-line
 cells, nested tables, empty/irregular rows, cross-page tables, narrative +
@@ -82,7 +72,59 @@ checker — see its docstring for the measured behaviour per engine).
 processed-files list shows version + engine per row for comparison.
 
 Migrations: 0040 (schema), 0041 (built-in methods), 0042 (docling seed),
-0043 (pymupdf seed), 0044 (structured_file_path), 0045 (docling_v2 seed).
+0043 (pymupdf seed), 0044 (structured_file_path), 0045 (docling_v2 seed),
+0046 (mineru_standard seed), 0047 (token help-text).
+
+### 0b. Shared Model Store (no baked weights, one HF token)
+
+**Purpose:** the image used to bake ~2 GB of model weights (EasyOCR, MinerU
+basic, Docling). That bloated every image and the HF NER + embedding models
+were still re-downloaded per container into per-user `~/.cache/huggingface`.
+All locally-run models now live in ONE shared store that every app container
+mounts, downloaded once and never re-downloaded per container/worker.
+
+**The store** (`chavi_client/settings.py`): `CHAVI_MODEL_STORE` (default
+`/app/model-store` in the container, `~/.chavi-model-store` in dev) with
+derived sub-stores, exported to the process env so in-process libraries and
+subprocess CLIs resolve identically:
+- `<store>/easyocr` → `DEID_EASYOCR_MODEL_STORE`
+- `<store>/mineru` → `MINERU_HOME`
+- `<store>/docling` → `DOCLING_CACHE_DIR` (docling's pydantic
+  `DOCLING_`-prefixed settings read this; models land in `<store>/docling/models`)
+- `<store>/hf` → `HF_HOME` (HF NER, embedding, OpenMed models)
+
+**First-run download — on-demand, per-scope:** `manage.py prefetch_models`
+(prepared for a scope: `all` | `conversion` | `deid`), idempotent and
+flock-serialised. Only what the caller actually runs is downloaded:
+- `conversion` — EasyOCR + the docling/mineru families **enabled in the
+  PdfConversionMethod catalog** (families are derived from `code`;
+  markitdown/pymupdf need no weights; DB unavailable → prepare everything,
+  i.e. fail loud-side)
+- `deid` — EasyOCR + the NER model (`DEID_HF_NER_MODEL`); OpenMed has no
+  stable short-name→repo API and downloads on first use into the same
+  shared HF cache
+
+Triggers: (1) **Celery `worker_ready`** (`chavi_client/celery.py`) reads
+`CHAVI_MODEL_SCOPE` from the environment — set per service in
+`example_docker-compose.yml` (`conversion` on the default queue, `deid` on
+the deid queue; unset elsewhere → no download, so beat/web never fetch).
+The download happens at worker start, **before any task runs**: no
+first-task latency, network failures visible in the worker log, and a
+deployment that only uses markitdown/pymupdf downloads nothing. (2)
+**Optional pre-warm** at deploy: `CHAVI_PREFETCH_ON_BOOT=1` makes the
+django entrypoint run the full-store prefetch (step 3/6); or manually:
+`docker compose exec chaviclient-django python manage.py prefetch_models
+[--scope deid] [--no-db-filter]`. docker-compose bind-mounts `./model-store`
+into the django and both worker services.
+
+**One HuggingFace token, set once, used everywhere:** optional `HF_TOKEN` in
+`.env` (all three env examples) is inherited by every HF download (docling-
+tools / mineru-kit CLIs, huggingface_hub, transformers, sentence-transformers
+— none of the CLIs takes a `--token` flag, but all fall back to the
+`HF_TOKEN` env var). Blank = anonymous (the default models are public).
+Per-config UI tokens (deid `hf_token`, embedding `api_key`) still take
+precedence where set (0047 updates their help texts to point at the env
+var). The web (gunicorn) tier holds no models — only the Celery workers do.
 
 ### 1. File Upload & Processing System
 

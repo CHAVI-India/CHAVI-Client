@@ -192,12 +192,15 @@ class TextDeidentificationPipelineConfig(models.Model):
                   "you must also update the 'HF label map' below to match "
                   "the new model's labels.")
     hf_token = EncryptedCharField(max_length=255, blank=True,
-        help_text="HuggingFace access token, only needed for private or "
-                  "gated models. Create one at "
+        help_text="Optional HuggingFace access token for THIS pipeline. "
+                  "Recommended: leave blank and set HF_TOKEN once in the "
+                  "environment file (.env) — it is used by every model "
+                  "download in the app. Fill this only for a private/gated "
+                  "model that needs a different token than the rest; it "
+                  "takes precedence over the environment token for this "
+                  "pipeline. Create a token at "
                   "https://huggingface.co/settings/tokens (a 'Read' token "
-                  "is enough) and paste it here. Leave blank for public "
-                  "models — the recommended clinical models are public and "
-                  "need no token. Stored encrypted.")
+                  "is enough). Stored encrypted.")
     hf_label_map = models.JSONField(default=deid_rules.default_hf_label_map,
         blank=True,
         help_text="JSON that translates the NER model's own entity labels "
@@ -1112,7 +1115,9 @@ class EmbeddingConfiguration(models.Model):
         max_length=512,
         blank=True,
         null=True,
-        help_text="Provider credential: API key for OpenAI endpoints, or a Hugging Face access token (hf_..., created at hf.co/settings/tokens) for local sentence-transformers models"
+        help_text="Provider credential: API key for OpenAI endpoints, or a Hugging Face access token (hf_..., created at hf.co/settings/tokens) for local sentence-transformers models. "
+                  "Recommended for HF: leave blank and set HF_TOKEN once in the environment file (.env) — it is used by every model download in the app. "
+                  "A value here takes precedence for this configuration."
     )
     base_url = models.CharField(
         max_length=512,

@@ -20,10 +20,11 @@ _EASYOCR_READER = None
 def _get_easyocr_reader():
     """Lazily-initialized, shared EasyOCR reader (loaded once per process).
 
-    Loads weights from settings.DEID_EASYOCR_MODEL_STORE (on-prem store, baked
-    into the Docker image — see the seed step in Dockerfile) so PDF OCR never
-    attempts a runtime download. Returns None (instead of raising) when the
-    reader cannot be built, so the caller can fall back to Tesseract.
+    Loads weights from settings.DEID_EASYOCR_MODEL_STORE (the shared model
+    store, default CHAVI_MODEL_STORE/easyocr — see chavi_client/settings.py;
+    populated by `manage.py prefetch_models`) so PDF OCR never attempts a
+    runtime download. Returns None (instead of raising) when the reader
+    cannot be built, so the caller can fall back to Tesseract.
     """
     global _EASYOCR_READER
     if _EASYOCR_READER is None:

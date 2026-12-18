@@ -28,90 +28,20 @@ COPY requirements.txt /app/
 RUN --mount=type=cache,target=/root/.cache/uv \
     uv pip install -r requirements.txt
 
-# Pre-download the EasyOCR detection + recognition weights into a dedicated,
-# on-prem model store so the deid pipeline can use them offline at runtime
-# instead of hitting storage.googleapis.com (which is blocked on many
-# corporates' proxies). Runs in the builder stage: the download happens
-# exactly once per layer, is cached by Docker, and the runtime image only
-# receives the finished files. If the build host has no internet the build
-# fails fast here (with a clear error) rather than every deid job failing
-# at runtime. Uses EasyOCR's own download+unzip+md5-check so the files are
-# byte-identical to what the runtime verifies against.
-ENV EASYOCR_MODEL_STORE=/opt/easyocr-model
-RUN mkdir -p "$EASYOCR_MODEL_STORE" && \
-    python - <<'PY'
-import os
-import time
-import urllib.request
-from zipfile import ZipFile
+# No model weights are baked into the image. All locally-run models
+# (EasyOCR, MinerU, Docling, HuggingFace NER + embedding models) live in a
+# shared model store that docker-compose bind-mounts at /app/model-store
+# (CHAVI_MODEL_STORE); `manage.py prefetch_models` downloads them once on
+# first run (see entrypoint.docker.sh). An optional HF_TOKEN in the
+# environment is used for HuggingFace downloads (blank = anonymous).
+# This keeps the image slim and makes every worker share ONE copy of each
+# model instead of the image carrying them (and no per-container copies).
 
-# EasyOCR ships its weights as GitHub release zips (github.com/JaidedAI/...).
-# CI hosts have variable egress — retry each download a few times with
-# backoff, verify the archive before unzipping, and fail with a message that
-# names the exact URL (so the next failure is diagnosable from the log).
-import hashlib
-
-URLS = [
-    ("craft_mlt_25k.pth",
-     "https://github.com/JaidedAI/EasyOCR/releases/download/pre-v1.1.6/craft_mlt_25k.zip",
-     "2f8227d2def4037cdb3b34389dcf9ec1"),
-    ("english_g2.pth",
-     "https://github.com/JaidedAI/EasyOCR/releases/download/v1.3/english_g2.zip",
-     "5864788e1821be9e454ec108d61b887d"),
-]
-
-store = os.environ["EASYOCR_MODEL_STORE"]
-for filename, url, md5 in URLS:
-    dest = os.path.join(store, filename)
-    if os.path.isfile(dest):
-        continue
-    last_err = None
-    for attempt in range(1, 5):
-        try:
-            tmp = os.path.join(store, f".tmp-{filename}")
-            urllib.request.urlretrieve(url, tmp)
-            with ZipFile(tmp) as z:
-                # fail fast on a truncated/corrupt download before unzipping
-                bad = z.testzip()
-                assert bad is None, f"corrupt zip member {bad}"
-                z.extract(filename, store)
-            os.remove(tmp)
-            break
-        except Exception as e:
-            last_err = e
-            print(f"download attempt {attempt}/4 failed for {filename}: {e}")
-            time.sleep(5 * attempt)
-    else:
-        raise SystemExit(
-            f"easyocr model download failed after 4 attempts: {filename} from {url} "
-            f"(last error: {last_err}). Re-run the build or set up a proxy. "
-            f"The runtime falls back to Tesseract OCR if this store is missing, "
-            f"but EasyOCR is the preferred engine."
-        )
-    with open(dest, "rb") as f:
-        got = hashlib.md5(f.read()).hexdigest()
-    assert got == md5, f"md5 mismatch {dest}: {got} != {md5}"
-    print(f"seeded {filename} ({os.path.getsize(dest)} bytes)")
-print("easyocr models seeded into", store)
-PY
-
-# Pre-download the MinerU "basic" tier models (ONNX, ~0.8 GB) so PDF
-# conversion with MinerU works offline at runtime. Same rationale as the
-# EasyOCR store above: the download happens once per build layer and the
-# runtime image only receives finished files. The runtime sets MINERU_HOME
-# to this directory so the parser finds the weights instead of downloading
-# them. To slim the image, delete this block and the matching COPY/ENV in
-# the production stage — the MinerU option then needs one-time model
-# download on the server (e.g. `mineru-kit models download --tier basic`).
-ENV MINERU_HOME=/opt/mineru-home
-RUN mineru-kit models download --tier basic
-
-# X11/GL system libraries required by OpenCV (`import cv2`). The docling model
-# prefetch below imports rapidocr -> cv2 during model validation, and the
-# runtime needs the same when Docling uses the rapidocr OCR engine. The
-# python:slim base image ships none of these; without them the import fails
-# with "libxcb.so.1: cannot open shared object file". libgl1/libglib2.0-0 are
-# also listed in the production stage's apt install.
+# X11/GL system libraries required by OpenCV (`import cv2`). EasyOCR and
+# Docling's rapidocr OCR engine both need them at runtime. The
+# python:slim base image ships none of these; without them the import
+# fails with "libxcb.so.1: cannot open shared object file".
+# libgl1/libglib2.0-0 are also listed in the production stage's apt install.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
         libgl1 \
@@ -122,22 +52,6 @@ RUN apt-get update && \
         libxrender1 \
     && \
     rm -rf /var/lib/apt/lists/*
-
-# Pre-download the Docling models (layout + TableFormer + OCR, ~0.5 GB) so
-# PDF conversion with Docling works offline at runtime. Same rationale as
-# the MinerU store above: the download happens once per build layer and the
-# runtime image only receives finished files. The runtime sets
-# DOCLING_CACHE_DIR to this directory so the default Docling pipeline
-# (layout + TableFormer V1 table structure + OCR) finds the weights instead
-# of downloading them on first use. tableformerv2 is pre-seeded too so the
-# opt-in 'docling_v2' method row also works offline. To slim the image,
-# delete this block and the matching COPY/ENV in the production stage — the
-# Docling option then needs a one-time model download on the server
-# (`docling-tools models download layout tableformer tableformerv2 rapidocr
-# easyocr`).
-ENV DOCLING_CACHE_DIR=/opt/docling-cache
-RUN docling-tools models download layout tableformer tableformerv2 rapidocr easyocr \
-    -o /opt/docling-cache/models
 
 # Stage 2: Production stage
 FROM python:3.14-slim-bookworm
@@ -170,30 +84,16 @@ COPY --from=builder /opt/venv /opt/venv
 ENV VIRTUAL_ENV=/opt/venv \
     PATH="/opt/venv/bin:$PATH"
 
-# Copy the pre-downloaded EasyOCR model store seeded in the builder stage.
-# settings.DEID_EASYOCR_MODEL_STORE defaults to this path (see
-# chavi_client/settings.py), so the pixel-scrubbing OCR never attempts a
-# runtime download; override the env var to seed models elsewhere.
-COPY --from=builder --chown=appuser:appuser /opt/easyocr-model /opt/easyocr-model
-
-# MinerU model store seeded in the builder stage; MINERU_HOME points here so
-# the "basic" tier PDF conversion never attempts a runtime model download.
-# Only 'basic' is pre-seeded: the opt-in 'mineru_standard' row's bundle
-# (VLM included, several GB) downloads on first use where MINERU_HOME is
-# writable — pre-seed it by adding `mineru-kit models download --tier
-# standard` to the builder stage if standard-tier conversion is a regular
-# part of your workflow.
-COPY --from=builder --chown=appuser:appuser /opt/mineru-home /opt/mineru-home
-ENV MINERU_HOME=/opt/mineru-home
+# Model store: docker-compose bind-mounts the host's ./model-store here.
+# chavi_client/settings.py derives the per-engine stores from this
+# (CHAVI_MODEL_STORE/easyocr, /mineru, /docling, /hf) and sets
+# DEID_EASYOCR_MODEL_STORE, MINERU_HOME, DOCLING_CACHE_DIR and HF_HOME for
+# the process; `manage.py prefetch_models` populates it on first run.
+ENV CHAVI_MODEL_STORE=/app/model-store
 # MinerU's small-model backend: 'onnx' (default) runs the basic tier on CPU,
 # which works in every container. Set to 'torch' on GPU-reserved workers to
 # use CUDA (the torch build in requirements.txt must match the GPU arch).
 ENV MINERU_MODEL_SMALL_BACKEND=onnx
-
-# Docling model store seeded in the builder stage; DOCLING_CACHE_DIR points
-# here so Docling PDF conversion never attempts a runtime model download.
-COPY --from=builder --chown=appuser:appuser /opt/docling-cache /opt/docling-cache
-ENV DOCLING_CACHE_DIR=/opt/docling-cache
 
 # Set the working directory
 WORKDIR /app
