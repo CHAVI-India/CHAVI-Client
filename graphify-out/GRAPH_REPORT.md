@@ -6,12 +6,12 @@
 - Unclassified: 279 file(s) not represented in the graph (top: .doctree 152, .csv 69, (none) 24)
 
 ## Summary
-- 14256 nodes · 32665 edges · 721 communities (305 shown, 416 thin omitted)
-- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 3827 edges (avg confidence: 0.91)
+- 14256 nodes · 32667 edges · 721 communities (305 shown, 416 thin omitted)
+- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 3829 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3660c404`
+- Built from commit: `5b35dfa1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -577,14 +577,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `Query/Retrieve networking` --references--> `InboundDICOMInstance`  [INFERRED]
   docker_install/README.md → dicom_server/models.py
-- `Environment` --references--> `LookupEmbedding`  [INFERRED]
-  README.md → extractor/models.py
 - `Recommendation` --references--> `ClientConfiguration`  [INFERRED]
   docs/superpowers/plans/2026-10-17-deid-pipeline-test.md → extractor/models.py
 - ``TextDeidentificationPipelineConfig` (new)` --references--> `TextDeidentificationPipelineConfig`  [INFERRED]
   docs/superpowers/plans/2026-10-17-deid-pipeline-config.md → extractor/models.py
-- ``data-*` attributes` --references--> `KwargComponent`  [INFERRED]
-  docs/ui-styleguide.md → components/ui.py
+- ``ProcessedText` delta` --references--> `ProcessedText`  [INFERRED]
+  docs/superpowers/plans/2026-10-17-deid-pipeline-config.md → extractor/models.py
+- `OCR (scanned PDFs)` --references--> `ProcessedText`  [INFERRED]
+  README.md → extractor/models.py
 
 ## Import Cycles
 - None detected.
@@ -1820,15 +1820,15 @@ Nodes (3): A(), et(), W()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Ei()` connect `url_policy.py` to `yi`, `Li`, `Patient`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Are the 85 inferred relationships involving `Patient` (e.g. with `PatientForm` and `UnifiedClinicalDataResource`) actually correct?**
   _`Patient` has 85 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `RFC-2046`, `Card (page)`, `403 (page)` to the rest of the system?**
   _39 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `xregexp.js` be split into smaller, more focused modules?**
   _Cohesion score 0.009259259259259259 - nodes in this community are weakly interconnected._
-- **Why does `Patient` connect `logging` to `test_bulk_schedule.py`, `extractor/views.py`, `README.md`, `dicom_server/views.py`, `qr_client.py`, `ArchiveViewTestCase`, `data_import/models.py`, `Data Import Model Writers`, `Bulk Patient Study Query`, `resources.py`, `BulkScheduleForm`, `make_test_dataset`, `_serialize_patient_clinical_data`, `RoleGroupTests`, `DeidPatientListView`, `RetrievalJob`, `StuckBatchRecoveryTests`, `ArchivedStudy`, `tests_task_resume.py`, `MigrationBase`, `RemoteDICOMNode`, `LiveDicomServerTest`, `test_frontend.py`, `ArchivePermissionRequiredMixin`, `client_app/forms.py`, `PatientReportedOutcomeImportSerializer`, `extractor/tests.py`, `LookupAbstract`, `_auto_retrieve_patient_node`, `FolderPathMigrationTests`, `re`, `PatientListFilterTests`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+- **Why does `l()` connect `c` to `InstructorExtractionService`, `jedison.js`, `PatientAssessmentImportSerializer`, `EmbeddingIndexTests`, `is`, `django_db_models_deletion`?**
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **Are the 82 inferred relationships involving `DICOMStudy` (e.g. with `DiagnosisUpdateView` and `ForeignKeyInitMixin`) actually correct?**
   _`DICOMStudy` has 82 INFERRED edges - model-reasoned connections that need verification._
 - **Should `extractor/views.py` be split into smaller, more focused modules?**

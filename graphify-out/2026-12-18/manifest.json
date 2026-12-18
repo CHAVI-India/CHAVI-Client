@@ -1674,9 +1674,9 @@
     "semantic_hash": "e191877dd2edda890ac9cb620dee03c4"
   },
   "extractor/PROGRESS.md": {
-    "mtime": 1797566423.317969,
-    "seen": 1797566437.1971164,
-    "ast_hash": "aeeb9aa91d8d5526dbfae3f76a1714cd",
+    "mtime": 1797568039.6700222,
+    "seen": 1797568057.169935,
+    "ast_hash": "a3f7c1a7ca8591dd0e8e8b6cdf84a339",
     "semantic_hash": ""
   },
   "extractor/data/indian_locations.txt": {
@@ -2472,9 +2472,9 @@
     "semantic_hash": ""
   },
   "chavi_client/celery.py": {
-    "mtime": 1797565380.6354058,
-    "seen": 1797566437.1960394,
-    "ast_hash": "a06f7ef96b8c7a6cc6197402530430ff",
+    "mtime": 1797567428.172499,
+    "seen": 1797568057.1688557,
+    "ast_hash": "23fd5b7aa03628bc8c89d943facbde18",
     "semantic_hash": ""
   },
   "chavi_client/settings.py": {
@@ -2754,9 +2754,9 @@
     "semantic_hash": ""
   },
   "docker_install/example_docker-compose.yml": {
-    "mtime": 1797565270.2951393,
-    "seen": 1797566437.1962883,
-    "ast_hash": "bf174360f554dcd6631108dbb82e9b13",
+    "mtime": 1797567505.4566915,
+    "seen": 1797568057.169113,
+    "ast_hash": "502422a05c57e8873d0e10c342dbcff2",
     "semantic_hash": ""
   },
   "docs/_build/_static/base-stemmer.js": {
@@ -2880,9 +2880,9 @@
     "semantic_hash": ""
   },
   "entrypoint.docker.sh": {
-    "mtime": 1797565296.6552029,
-    "seen": 1797566437.196325,
-    "ast_hash": "131c939dcfc1bda1e59a6974210dde14",
+    "mtime": 1797567467.552597,
+    "seen": 1797568057.1691494,
+    "ast_hash": "f45df285e0668e130a4e7f4d12760537",
     "semantic_hash": ""
   },
   "gunicorn.conf.py": {
@@ -4632,9 +4632,9 @@
     "semantic_hash": ""
   },
   "docker_install/README.md": {
-    "mtime": 1797565347.9033267,
-    "seen": 1797566437.196795,
-    "ast_hash": "6e0a6aea19bd26bc3780ce5147e9a3b5",
+    "mtime": 1797567553.6248116,
+    "seen": 1797568057.1696217,
+    "ast_hash": "151720877906a742744e4df15cfd4bc9",
     "semantic_hash": ""
   },
   "docs/README.md": {
@@ -7350,9 +7350,9 @@
     "semantic_hash": ""
   },
   "extractor/management/commands/prefetch_models.py": {
-    "mtime": 1797564781.4499543,
-    "seen": 1797566437.1963394,
-    "ast_hash": "8def25cf109b5e572e1ab172c41048ec",
+    "mtime": 1797567878.18962,
+    "seen": 1797568057.1691635,
+    "ast_hash": "b17abcd07df01e868550175e618331a2",
     "semantic_hash": ""
   },
   "extractor/migrations/0047_alter_embeddingconfiguration_api_key_and_more.py": {
@@ -7362,9 +7362,9 @@
     "semantic_hash": ""
   },
   "extractor/tests_model_store.py": {
-    "mtime": 1797565937.3487508,
-    "seen": 1797566437.1964235,
-    "ast_hash": "05cdbc3b4573250ef9b69b71a7b898ee",
+    "mtime": 1797567927.0337417,
+    "seen": 1797568057.1692472,
+    "ast_hash": "e343de4ff09d7df518f305fe6a8b06c1",
     "semantic_hash": ""
   }
 }
